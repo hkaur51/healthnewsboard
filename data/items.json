@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T21:35:45.598753+00:00",
+ "generated_at": "2026-12-20T22:22:25.547629+00:00",
  "sources": [
   {
    "name": "STAT",
@@ -8,8 +8,9 @@
   },
   {
    "name": "Fierce Healthcare",
-   "ok": true,
-   "count": 15
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.fiercehealthcare.com/rss/xml"
   },
   {
    "name": "Fierce Biotech",
@@ -139,21 +140,18 @@
   },
   {
    "name": "Health API Guy (Brendan Keeley)",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://healthapiguy.substack.com/feed"
+   "ok": true,
+   "count": 20
   },
   {
    "name": "Ground Truths (Eric Topol)",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://erictopol.substack.com/feed"
+   "ok": true,
+   "count": 20
   },
   {
    "name": "Doctor Penguin (AI in medicine papers)",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://doctorpenguin.substack.com/feed"
+   "ok": true,
+   "count": 20
   },
   {
    "name": "The Health Care Blog",
@@ -189,22 +187,22 @@
   {
    "name": "Google News: (healthcare OR hospital OR pharma OR medtech) (a…",
    "ok": true,
-   "count": 34
+   "count": 30
   },
   {
    "name": "Google News: (\"FDA clearance\" OR \"FDA clears\" OR \"510(k)\" OR …",
    "ok": true,
-   "count": 8
+   "count": 10
   },
   {
    "name": "Google News: CMS (rule OR reimbursement OR payment) (AI OR di…",
    "ok": true,
-   "count": 20
+   "count": 22
   },
   {
    "name": "Google News: (dental OR dentistry) (AI OR startup OR funding …",
    "ok": true,
-   "count": 15
+   "count": 14
   },
   {
    "name": "Google News: (\"General Catalyst\" OR \"a16z\" OR \"Andreessen\" OR…",
@@ -218,6 +216,36 @@
   }
  ],
  "items": [
+  {
+   "id": "c99eedfd9a34f900",
+   "title": "Congress Grants Pharmacists Medicare Pay To ‘Test And Treat’ In Win For CVS, Walgreens",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTmxGaDRHSE9abHFhRS1LTDVndkRiM1BSQnRKQUx4Y05sTGxJZkNxTkhBYzFqWDFoRFh0S09jeTVGSFhsaFV0d1RoSDZuQUJpYXRCTldwalQtZl9uN0VjcnJQOC0yaVVMSXB5NW81UEdHaFJrNkViZUVNZUphV1AxUU94eWoxRFlwczl1U3h3aE5VdDlpNVhyQXpLbnJFdjNfUXQxeGJ6aWxHVndJcmhrNUx1ODNOWEJ1clRoY0FKV1lnQzBPUEItd3JiOEZhY3h5ZlE?oc=5",
+   "source": "Forbes",
+   "lane": "regulatory",
+   "published": "2026-12-20T22:02:21+00:00",
+   "tier": 0,
+   "first_seen": "2026-12-20T22:22:25.547629+00:00",
+   "cluster": "c99eedfd9a34f900",
+   "coverage": 1,
+   "heat": 1,
+   "dental": false
+  },
+  {
+   "id": "acb9b8080f3d933e",
+   "title": "FDA Clears 5-Minute Urine Test For 'Tranq', A Dangerous Sedative Often Found Mixed With Fentanyl",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNOEEydHBXWk1xV1IxWHB0MjZfWnp3ZFFBclJfT045bHdBelE4NmxaVENKdlE2QzdwcFM2U1dWNXkwTU52dklPSDdYX2Nvdl9lenlDaXNlZ2RFY3BURno4bVRiXzFOcFZoTnFockVZc09ZQTNESE9QVGlBam5ucG0tSXVkemdVRjJ4OTV3cXFjdk9iZUFyN2FmYUNFTWxZaDk1QmdmUkltbjluTE5XVVUtN1VfRmljZlU2V3pSS3puV1luVUZfY1N6UUdaZDJMY2plOE5TYW1fSnZNM0k1RE9SeGNETjdqUQ?oc=5",
+   "source": "Health and Me",
+   "lane": "regulatory",
+   "published": "2026-12-20T21:52:35+00:00",
+   "tier": 0,
+   "first_seen": "2026-12-20T18:20:59.154169+00:00",
+   "cluster": "acb9b8080f3d933e",
+   "coverage": 1,
+   "heat": 1,
+   "dental": false
+  },
   {
    "id": "f4b4432415728207",
    "title": "FDA Clears Trial Injecting Chlorine Dioxide Into Cancer Patients’ Tumors",
@@ -424,21 +452,6 @@
    "tier": 0,
    "first_seen": "2026-12-20T18:20:59.154169+00:00",
    "cluster": "84225d37faff5044",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "acb9b8080f3d933e",
-   "title": "FDA Clears 5-Minute Urine Test For 'Tranq', A Dangerous Sedative Often Found Mixed With Fentanyl",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNOEEydHBXWk1xV1IxWHB0MjZfWnp3ZFFBclJfT045bHdBelE4NmxaVENKdlE2QzdwcFM2U1dWNXkwTU52dklPSDdYX2Nvdl9lenlDaXNlZ2RFY3BURno4bVRiXzFOcFZoTnFockVZc09ZQTNESE9QVGlBam5ucG0tSXVkemdVRjJ4OTV3cXFjdk9iZUFyN2FmYUNFTWxZaDk1QmdmUkltbjluTE5XVVUtN1VfRmljZlU2V3pSS3puV1luVUZfY1N6UUdaZDJMY2plOE5TYW1fSnZNM0k1RE9SeGNETjdqUQ?oc=5",
-   "source": "Health and Me",
-   "lane": "regulatory",
-   "published": "2026-12-20T15:46:33+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-20T18:20:59.154169+00:00",
-   "cluster": "acb9b8080f3d933e",
    "coverage": 1,
    "heat": 1,
    "dental": false
@@ -1016,6 +1029,21 @@
    "dental": false
   },
   {
+   "id": "5a878e3a03dbca16",
+   "title": "India Adds 45,000 Medical Seats; AIIMS Scales AI Care: Nadda",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLODdCSGZkVEhJSW53ZmxaVGJSOHlpVENmWU9fZ1JyVFptaWVvZTV3SzB0Q3ZFTWJpUGtzai1yaGZBSkQwaUFkQkdzYjVOWGdxVkRvYlpfSTBUbTFmSnhNejZHZUFxZlcybDAzel9oVVF3SVU2NFhjREFCMS0?oc=5",
+   "source": "eHealth Magazine",
+   "lane": "deals",
+   "published": "2026-12-20T10:53:02+00:00",
+   "tier": 0,
+   "first_seen": "2026-12-20T22:22:25.547629+00:00",
+   "cluster": "5a878e3a03dbca16",
+   "coverage": 1,
+   "heat": 2,
+   "dental": false
+  },
+  {
    "id": "678ab3fcc761a81c",
    "title": "Sugar.fit Raises $17 Million Series B Led by Bertelsmann",
    "summary": "",
@@ -1027,6 +1055,21 @@
    "first_seen": "2026-12-20T13:17:35.665651+00:00",
    "cluster": "61d454cec51f20c7",
    "coverage": 3,
+   "heat": 2,
+   "dental": false
+  },
+  {
+   "id": "827657455bee04de",
+   "title": "Reported OpenAI revenue shortfall and IPO chatter follow the model launch",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1CZmFjUGhwa3AxdDBSV1VWMDRYdTBPV3FuZExJVTl0QUJCTld4bDV3NTVBckVOenhGd0dOUWZuajZ1UWll?oc=5",
+   "source": "Digg",
+   "lane": "deals",
+   "published": "2026-12-20T10:23:17+00:00",
+   "tier": 0,
+   "first_seen": "2026-12-13T02:52:48.558155+00:00",
+   "cluster": "827657455bee04de",
+   "coverage": 1,
    "heat": 2,
    "dental": false
   },
@@ -10358,7 +10401,7 @@
    "first_seen": "2026-12-18T06:34:13.798070+00:00",
    "cluster": "82e526988f0c6666",
    "coverage": 1,
-   "heat": 2,
+   "heat": 1,
    "dental": false
   },
   {
@@ -10388,7 +10431,7 @@
    "first_seen": "2026-12-18T13:51:28.521440+00:00",
    "cluster": "e9e0ce9550bcbacf",
    "coverage": 1,
-   "heat": 2,
+   "heat": 1,
    "dental": true
   },
   {
@@ -10403,7 +10446,7 @@
    "first_seen": "2026-12-18T06:34:13.798070+00:00",
    "cluster": "33ab0433b7d40bee",
    "coverage": 2,
-   "heat": 2,
+   "heat": 1,
    "dental": false
   },
   {
@@ -10418,7 +10461,7 @@
    "first_seen": "2026-12-18T13:51:28.521440+00:00",
    "cluster": "49aa69ee16c017be",
    "coverage": 1,
-   "heat": 2,
+   "heat": 1,
    "dental": false
   },
   {
@@ -10463,7 +10506,7 @@
    "first_seen": "2026-12-18T00:33:38.177892+00:00",
    "cluster": "1b468ed21e3c7a37",
    "coverage": 2,
-   "heat": 2,
+   "heat": 1,
    "dental": false
   },
   {
@@ -10478,7 +10521,7 @@
    "first_seen": "2026-12-18T06:34:13.798070+00:00",
    "cluster": "1b468ed21e3c7a37",
    "coverage": 2,
-   "heat": 2,
+   "heat": 1,
    "dental": false
   },
   {
@@ -20035,21 +20078,6 @@
    "tier": 0,
    "first_seen": "2026-12-16T21:42:55.230670+00:00",
    "cluster": "adf58295ddb902bb",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "827657455bee04de",
-   "title": "Reported OpenAI revenue shortfall and IPO chatter follow the model launch",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1CZmFjUGhwa3AxdDBSV1VWMDRYdTBPV3FuZExJVTl0QUJCTld4bDV3NTVBckVOenhGd0dOUWZuajZ1UWll?oc=5",
-   "source": "Digg",
-   "lane": "deals",
-   "published": "2026-12-16T07:09:02+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-13T02:52:48.558155+00:00",
-   "cluster": "827657455bee04de",
    "coverage": 1,
    "heat": 1,
    "dental": false
