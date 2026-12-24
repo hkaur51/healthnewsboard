@@ -1,15 +1,16 @@
 {
- "generated_at": "2026-12-24T17:43:26.218182+00:00",
+ "generated_at": "2026-12-24T22:52:45.117620+00:00",
  "sources": [
   {
    "name": "STAT",
    "ok": true,
-   "count": 5
+   "count": 6
   },
   {
    "name": "Fierce Healthcare",
-   "ok": true,
-   "count": 15
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.fiercehealthcare.com/rss/xml"
   },
   {
    "name": "Fierce Biotech",
@@ -120,8 +121,9 @@
   },
   {
    "name": "FDA press releases",
-   "ok": true,
-   "count": 20
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.fda.gov/apology_objects/abuse-detection-apology.html"
   },
   {
    "name": "Out-Of-Pocket (Nikhil Krishnan)",
@@ -140,21 +142,18 @@
   },
   {
    "name": "Health API Guy (Brendan Keeley)",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://healthapiguy.substack.com/feed"
+   "ok": true,
+   "count": 20
   },
   {
    "name": "Ground Truths (Eric Topol)",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://erictopol.substack.com/feed"
+   "ok": true,
+   "count": 20
   },
   {
    "name": "Doctor Penguin (AI in medicine papers)",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://doctorpenguin.substack.com/feed"
+   "ok": true,
+   "count": 20
   },
   {
    "name": "The Health Care Blog",
@@ -184,33 +183,39 @@
   },
   {
    "name": "Google News: (\"digital health\" OR healthtech OR \"health tech\"…",
-   "ok": true,
-   "count": 22
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28%22digital+health%22+OR+healthtech+OR+%22health+tech%"
   },
   {
    "name": "Google News: (healthcare OR hospital OR pharma OR medtech) (a…",
-   "ok": true,
-   "count": 62
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28healthcare+OR+hospital+OR+pharma+OR+medtech%29+%28acq"
   },
   {
    "name": "Google News: (\"FDA clearance\" OR \"FDA clears\" OR \"510(k)\" OR …",
-   "ok": true,
-   "count": 24
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28%22FDA+clearance%22+OR+%22FDA+clears%22+OR+%22510%28k"
   },
   {
    "name": "Google News: CMS (rule OR reimbursement OR payment) (AI OR di…",
-   "ok": true,
-   "count": 35
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=CMS+%28rule+OR+reimbursement+OR+payment%29+%28AI+OR+digi"
   },
   {
    "name": "Google News: (dental OR dentistry) (AI OR startup OR funding …",
-   "ok": true,
-   "count": 38
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28dental+OR+dentistry%29+%28AI+OR+startup+OR+funding+OR"
   },
   {
    "name": "Google News: (\"General Catalyst\" OR \"a16z\" OR \"Andreessen\" OR…",
-   "ok": true,
-   "count": 4
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28%22General+Catalyst%22+OR+%22a16z%22+OR+%22Andreessen"
   },
   {
    "name": "FDA 510(k) database",
@@ -219,6 +224,51 @@
   }
  ],
  "items": [
+  {
+   "id": "4e0628faa12787c3",
+   "title": "New Legislation Aims to Get Breakthrough Medtech to Patients Faster",
+   "summary": "The House and Senate approved legislation earlier this week which would allow for faster Medicare coverage approval for new medical technologies, meaning that patients could benefit sooner. The post New Legislation Aims to Get Breakthrough Medtech to Patients Faster appeared first on MedCity News .",
+   "url": "https://medcitynews.com/2026/12/new-legislation-aims-to-get-breakthrough-medtech-to-patients-faster/",
+   "source": "MedCity News",
+   "lane": "industry",
+   "published": "2026-12-24T21:01:06+00:00",
+   "tier": 0,
+   "first_seen": "2026-12-24T22:52:45.117620+00:00",
+   "cluster": "4e0628faa12787c3",
+   "coverage": 1,
+   "heat": 2,
+   "dental": false
+  },
+  {
+   "id": "bd7390139303b042",
+   "title": "Newly Public Oak Hill Bio Aims to Succeed Where a Rival Failed in a Rare Genetic Disease",
+   "summary": "Oak Hill Bio calls its drug, rugonersen, potentially best in its class of medicines in development for Angelman syndrome. The ongoing Phase 3 trial will be financed with $176 million secured following the SPAC merger that took the young biotech public. The post Newly Public Oak Hill Bio Aims to Succeed Where a Rival…",
+   "url": "https://medcitynews.com/2026/12/oak-hill-bio-spac-merger-angelman-syndrome-rugonersen-aso-racc-oakh/",
+   "source": "MedCity News",
+   "lane": "deals",
+   "published": "2026-12-24T20:01:56+00:00",
+   "tier": 0,
+   "first_seen": "2026-12-24T22:52:45.117620+00:00",
+   "cluster": "bd7390139303b042",
+   "coverage": 1,
+   "heat": 2,
+   "dental": false
+  },
+  {
+   "id": "8dafaf022f1fb80a",
+   "title": "STAT+: AI chatbots can give safe medical advice — until they get pushback",
+   "summary": "Chatbots abandoned safe medical advice when users pushed back, researchers found, exposing a critical flaw in a technology used by millions.",
+   "url": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/?utm_campaign=rss",
+   "source": "STAT",
+   "lane": "industry",
+   "published": "2026-12-24T19:00:00+00:00",
+   "tier": 1,
+   "first_seen": "2026-12-24T22:52:45.117620+00:00",
+   "cluster": "8dafaf022f1fb80a",
+   "coverage": 1,
+   "heat": 3,
+   "dental": false
+  },
   {
    "id": "9c55d0e243d765d0",
    "title": "HeyGears shows the G1X for full-colour desktop printing and the A3D for dental labs at Formnext",
@@ -12487,7 +12537,7 @@
    "first_seen": "2026-12-22T01:23:43.895480+00:00",
    "cluster": "61de3607b9be3976",
    "coverage": 1,
-   "heat": 3,
+   "heat": 2,
    "dental": true
   },
   {
@@ -12547,7 +12597,7 @@
    "first_seen": "2026-12-22T01:23:43.895480+00:00",
    "cluster": "55437765a4926272",
    "coverage": 1,
-   "heat": 2,
+   "heat": 1,
    "dental": false
   },
   {
@@ -12562,7 +12612,7 @@
    "first_seen": "2026-12-22T01:23:43.895480+00:00",
    "cluster": "95d5b19b35313151",
    "coverage": 2,
-   "heat": 2,
+   "heat": 1,
    "dental": false
   },
   {
@@ -12592,7 +12642,7 @@
    "first_seen": "2026-12-22T08:52:26.429442+00:00",
    "cluster": "363f5c8db589767e",
    "coverage": 3,
-   "heat": 3,
+   "heat": 2,
    "dental": false
   },
   {
@@ -12607,7 +12657,7 @@
    "first_seen": "2026-12-22T08:52:26.429442+00:00",
    "cluster": "7cc71d9f5011eb11",
    "coverage": 1,
-   "heat": 2,
+   "heat": 1,
    "dental": true
   },
   {
@@ -12622,7 +12672,7 @@
    "first_seen": "2026-12-22T01:23:43.895480+00:00",
    "cluster": "9743b26217e25d53",
    "coverage": 1,
-   "heat": 3,
+   "heat": 2,
    "dental": false
   },
   {
@@ -12637,7 +12687,7 @@
    "first_seen": "2026-12-22T08:52:26.429442+00:00",
    "cluster": "6205a237d7f46788",
    "coverage": 3,
-   "heat": 3,
+   "heat": 2,
    "dental": false
   },
   {
@@ -12652,7 +12702,7 @@
    "first_seen": "2026-12-22T01:23:43.895480+00:00",
    "cluster": "457fbe2dad9316e1",
    "coverage": 5,
-   "heat": 3,
+   "heat": 2,
    "dental": false
   },
   {
@@ -12682,7 +12732,7 @@
    "first_seen": "2026-12-22T01:23:43.895480+00:00",
    "cluster": "cef5ee393cdf0a67",
    "coverage": 1,
-   "heat": 2,
+   "heat": 1,
    "dental": true
   },
   {
@@ -12712,7 +12762,7 @@
    "first_seen": "2026-12-22T01:23:43.895480+00:00",
    "cluster": "6205a237d7f46788",
    "coverage": 3,
-   "heat": 3,
+   "heat": 2,
    "dental": false
   },
   {
@@ -12727,7 +12777,7 @@
    "first_seen": "2026-12-22T01:23:43.895480+00:00",
    "cluster": "241175d0091c83d7",
    "coverage": 1,
-   "heat": 2,
+   "heat": 1,
    "dental": false
   },
   {
@@ -12772,7 +12822,7 @@
    "first_seen": "2026-12-22T08:52:26.429442+00:00",
    "cluster": "21d7784384034a22",
    "coverage": 3,
-   "heat": 2,
+   "heat": 1,
    "dental": false
   },
   {
@@ -12847,7 +12897,7 @@
    "first_seen": "2026-12-21T18:55:52.209360+00:00",
    "cluster": "15b71f378593a895",
    "coverage": 1,
-   "heat": 2,
+   "heat": 1,
    "dental": false
   },
   {
@@ -12892,7 +12942,7 @@
    "first_seen": "2026-12-22T01:23:43.895480+00:00",
    "cluster": "d34595acc662e9d4",
    "coverage": 1,
-   "heat": 2,
+   "heat": 1,
    "dental": true
   },
   {
@@ -12907,7 +12957,7 @@
    "first_seen": "2026-12-22T01:23:43.895480+00:00",
    "cluster": "893631458f9f46e5",
    "coverage": 1,
-   "heat": 2,
+   "heat": 1,
    "dental": true
   },
   {
@@ -12937,7 +12987,7 @@
    "first_seen": "2026-12-22T01:23:43.895480+00:00",
    "cluster": "630ac2804d8450cd",
    "coverage": 1,
-   "heat": 2,
+   "heat": 1,
    "dental": true
   },
   {
@@ -12982,7 +13032,7 @@
    "first_seen": "2026-12-22T08:52:26.429442+00:00",
    "cluster": "cf28ba8a7ea32ccd",
    "coverage": 2,
-   "heat": 3,
+   "heat": 2,
    "dental": true
   },
   {
@@ -12997,7 +13047,7 @@
    "first_seen": "2026-12-22T01:23:43.895480+00:00",
    "cluster": "5051df41b41d7d36",
    "coverage": 1,
-   "heat": 3,
+   "heat": 2,
    "dental": false
   },
   {
@@ -13042,7 +13092,7 @@
    "first_seen": "2026-12-22T01:23:43.895480+00:00",
    "cluster": "46ccf0b5a70ce6cf",
    "coverage": 4,
-   "heat": 3,
+   "heat": 2,
    "dental": false
   },
   {
@@ -13057,7 +13107,7 @@
    "first_seen": "2026-12-22T01:23:43.895480+00:00",
    "cluster": "6db7682ae8ed4dc2",
    "coverage": 1,
-   "heat": 2,
+   "heat": 1,
    "dental": false
   },
   {
@@ -13102,7 +13152,7 @@
    "first_seen": "2026-12-22T01:23:43.895480+00:00",
    "cluster": "b75fb699ef426429",
    "coverage": 1,
-   "heat": 2,
+   "heat": 1,
    "dental": false
   },
   {
@@ -13117,7 +13167,7 @@
    "first_seen": "2026-12-21T18:55:52.209360+00:00",
    "cluster": "11152a853616afca",
    "coverage": 1,
-   "heat": 2,
+   "heat": 1,
    "dental": false
   },
   {
@@ -13132,7 +13182,7 @@
    "first_seen": "2026-12-18T13:51:28.521440+00:00",
    "cluster": "96cd4d03bab2d826",
    "coverage": 3,
-   "heat": 2,
+   "heat": 1,
    "dental": false
   },
   {
@@ -13177,7 +13227,7 @@
    "first_seen": "2026-12-21T18:55:52.209360+00:00",
    "cluster": "471510cb64831a7e",
    "coverage": 8,
-   "heat": 4,
+   "heat": 3,
    "dental": true
   },
   {
@@ -13192,7 +13242,7 @@
    "first_seen": "2026-12-22T01:23:43.895480+00:00",
    "cluster": "b6c2bd9627b924af",
    "coverage": 1,
-   "heat": 2,
+   "heat": 1,
    "dental": false
   },
   {
@@ -13207,7 +13257,7 @@
    "first_seen": "2026-12-21T18:55:52.209360+00:00",
    "cluster": "c54949de84705949",
    "coverage": 2,
-   "heat": 2,
+   "heat": 1,
    "dental": false
   },
   {
@@ -13222,7 +13272,7 @@
    "first_seen": "2026-12-21T18:55:52.209360+00:00",
    "cluster": "d1e16a0b372983af",
    "coverage": 1,
-   "heat": 3,
+   "heat": 2,
    "dental": false
   },
   {
@@ -13267,7 +13317,7 @@
    "first_seen": "2026-12-22T16:44:28.353828+00:00",
    "cluster": "eeefc994e99c506c",
    "coverage": 2,
-   "heat": 3,
+   "heat": 2,
    "dental": false
   },
   {
@@ -13297,7 +13347,7 @@
    "first_seen": "2026-12-22T01:23:43.895480+00:00",
    "cluster": "25188b58c2ff4106",
    "coverage": 1,
-   "heat": 3,
+   "heat": 2,
    "dental": false
   },
   {
@@ -13342,7 +13392,7 @@
    "first_seen": "2026-12-21T18:55:52.209360+00:00",
    "cluster": "01b97d29a84088e1",
    "coverage": 1,
-   "heat": 2,
+   "heat": 1,
    "dental": false
   },
   {
@@ -13417,7 +13467,7 @@
    "first_seen": "2026-12-22T01:23:43.895480+00:00",
    "cluster": "49c335c5cab40e2c",
    "coverage": 15,
-   "heat": 3,
+   "heat": 2,
    "dental": false
   },
   {
@@ -20440,6 +20490,21 @@
    "cluster": "61ed61e8ab60a01f",
    "coverage": 2,
    "heat": 3,
+   "dental": false
+  },
+  {
+   "id": "ed43c4f8cf152b72",
+   "title": "Healthcare is a US jobs program that’s now wobbling | Out-Of-Pocket",
+   "summary": "Healthcare is the #1 employer, but that will need to change",
+   "url": "https://www.outofpocket.health/p/healthcare-jobs-program",
+   "source": "Out-Of-Pocket (Nikhil Krishnan)",
+   "lane": "takes",
+   "published": "2026-12-19T20:52:11+00:00",
+   "tier": 1,
+   "first_seen": "2026-12-24T22:52:45.117620+00:00",
+   "cluster": "ed43c4f8cf152b72",
+   "coverage": 1,
+   "heat": 1,
    "dental": false
   },
   {
@@ -85539,6 +85604,21 @@
    "tier": 0,
    "first_seen": "2026-12-17T21:12:20.204209+00:00",
    "cluster": "3c474837497edc2e",
+   "coverage": 1,
+   "heat": 1,
+   "dental": false
+  },
+  {
+   "id": "2acc1b0161ff51c3",
+   "title": "🏥 Primary care has a math problem",
+   "summary": "Tom Health takes on the primary care crisis",
+   "url": "https://hospitalogy.com/p/primary-care-has-a-math-problem",
+   "source": "Hospitalogy (Blake Madden)",
+   "lane": "takes",
+   "published": "2026-12-02T20:10:09+00:00",
+   "tier": 0,
+   "first_seen": "2026-12-24T22:52:45.117620+00:00",
+   "cluster": "2acc1b0161ff51c3",
    "coverage": 1,
    "heat": 1,
    "dental": false
