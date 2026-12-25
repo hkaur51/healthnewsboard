@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T17:44:36.033371+00:00",
+ "generated_at": "2026-12-25T22:53:33.342902+00:00",
  "sources": [
   {
    "name": "STAT",
@@ -8,9 +8,8 @@
   },
   {
    "name": "Fierce Healthcare",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.fiercehealthcare.com/rss/xml"
+   "ok": true,
+   "count": 15
   },
   {
    "name": "Fierce Biotech",
@@ -142,18 +141,21 @@
   },
   {
    "name": "Health API Guy (Brendan Keeley)",
-   "ok": true,
-   "count": 20
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://healthapiguy.substack.com/feed"
   },
   {
    "name": "Ground Truths (Eric Topol)",
-   "ok": true,
-   "count": 20
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://erictopol.substack.com/feed"
   },
   {
    "name": "Doctor Penguin (AI in medicine papers)",
-   "ok": true,
-   "count": 20
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://doctorpenguin.substack.com/feed"
   },
   {
    "name": "The Health Care Blog",
@@ -184,32 +186,32 @@
   {
    "name": "Google News: (\"digital health\" OR healthtech OR \"health tech\"…",
    "ok": true,
-   "count": 7
+   "count": 6
   },
   {
    "name": "Google News: (healthcare OR hospital OR pharma OR medtech) (a…",
    "ok": true,
-   "count": 53
+   "count": 51
   },
   {
    "name": "Google News: (\"FDA clearance\" OR \"FDA clears\" OR \"510(k)\" OR …",
    "ok": true,
-   "count": 4
+   "count": 5
   },
   {
    "name": "Google News: CMS (rule OR reimbursement OR payment) (AI OR di…",
    "ok": true,
-   "count": 12
+   "count": 9
   },
   {
    "name": "Google News: (dental OR dentistry) (AI OR startup OR funding …",
    "ok": true,
-   "count": 20
+   "count": 19
   },
   {
    "name": "Google News: (\"General Catalyst\" OR \"a16z\" OR \"Andreessen\" OR…",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "name": "FDA 510(k) database",
@@ -218,6 +220,111 @@
   }
  ],
  "items": [
+  {
+   "id": "e42b1fbd462a4498",
+   "title": "Data Chimp Labs and EcomIndustries unveil healthcare AI firm KanziOS",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE50NlFGb1owOXg2VGJsY2QycnZRQXlhN3Z4d3hlTDJNZk1NY1U1cjVYaklXZ3NKcHVnYXVPX3o5Y3FLamJ1R1BSTC1xSWR2TDlVcTBjYWttM1dSQUs0UHV6LXFBTUhNVnVjV0JhWkdjbmZMYU5GMGc?oc=5",
+   "source": "Outsource Accelerator",
+   "lane": "deals",
+   "published": "2026-12-25T22:00:00+00:00",
+   "tier": 0,
+   "first_seen": "2026-12-25T22:53:33.342902+00:00",
+   "cluster": "e42b1fbd462a4498",
+   "coverage": 1,
+   "heat": 2,
+   "dental": false
+  },
+  {
+   "id": "fda6b7d70aba303f",
+   "title": "Echo IQ’s acquisition of HeartLab targeted for Q1 2027",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNVdfVXY2blM3QUg2WktXVU1CMnVFTjhBdU9qVWp1WkFQQzROenFBNG1HSFp6ZHc0c1pXWXhOVThScXNZN0tfMDlUZnEwYXJKbHdrbk9fUHRCTnhDb2JwZW9CNWE2ZXY5bnp0M2hMaFg5QzJGVE4zUktCTDh6RWItVWNpOVlwczBGNlE?oc=5",
+   "source": "National Business Review",
+   "lane": "deals",
+   "published": "2026-12-25T20:38:59+00:00",
+   "tier": 0,
+   "first_seen": "2026-12-25T22:53:33.342902+00:00",
+   "cluster": "d9cf806507e9c6f4",
+   "coverage": 2,
+   "heat": 2,
+   "dental": false
+  },
+  {
+   "id": "c44ccb4d6bb0a463",
+   "title": "Straive Files Draft Papers For Up To Rs 3,000 Cr IPO",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSmp4V2JjS1R0SXVBSVRVNl95NUdBVmdNMVdoY214SWM5YXRPSlEzbDlkTldzYlpteVdBTnBJNEVScGpBREtUVUN1SFhscGk1bk00SThyUWlrdGlFUnBiVTljWjcxOEdETm5xMExrZmNFWS02Z1FZY1JFVWZ0NUJsN2ZtQ0F6ZHowNkY4MmpyWVBDTzFXSzVKQy0zU2c?oc=5",
+   "source": "BW Businessworld",
+   "lane": "deals",
+   "published": "2026-12-25T19:44:51+00:00",
+   "tier": 0,
+   "first_seen": "2026-12-25T10:29:23.266681+00:00",
+   "cluster": "3ffe850157de5751",
+   "coverage": 6,
+   "heat": 3,
+   "dental": false
+  },
+  {
+   "id": "f2b728dcae754d1f",
+   "title": "FDA Clears Grail's $799 Galleri Blood Test To Screen Dozens Of Cancers In One Draw — But Doctors Warn It Cannot Replace Routine Checks",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdUhTdGQ2a2szZGM0YkYyNGN5OWFiRTdJYWNMRHZwTExyT2FsUWhxaF9RbUk0dWJaaDlISl9JNlR1V3RhdGdVVDhmTkxYNUdSSm1fQkxZY3BxUm10UVphSHdsaWtWQmc3aGZ0dkJvZHNJbUNjZExHZk5vdks1Qjg3cjB1RU45WmVSeERlVlQ4RmdEOFJvMTQxQmVtdDRhNnU4M2JPeUgwNVhMUnNEbnJlT3FpaXpDU2pINmdYbzZpS1BKZk1kbmpIbk02eFNkY2N5Skdqa1E5TXM1SEN0ZlYwVTZmdlNSMkR6c0VMYg?oc=5",
+   "source": "www.mcgoo.com.au",
+   "lane": "regulatory",
+   "published": "2026-12-25T19:02:22+00:00",
+   "tier": 0,
+   "first_seen": "2026-12-25T22:53:33.342902+00:00",
+   "cluster": "f2b728dcae754d1f",
+   "coverage": 1,
+   "heat": 1,
+   "dental": false
+  },
+  {
+   "id": "def290c9fc647022",
+   "title": "Call to give free dental care to young Kiwis",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSlhnazR3aGdSQUpDaTlKNURpZ21kMGlsVF96amtBQVZXYU1MblUyMXlBZUVmejBHbEhLaVNYcDdwZ2NVeHloNi1QTktmZHNvZkVZa1RNSjdzU3I5VndFTkhOb1pERllxV0YzZ0ZqczJvWjBiZ1oyaDFaTjJ4VnY2NTFGWVFrNFNya2lMNmZ4MA?oc=5",
+   "source": "RNZ",
+   "lane": "industry",
+   "published": "2026-12-25T18:29:05+00:00",
+   "tier": 0,
+   "first_seen": "2026-12-25T22:53:33.342902+00:00",
+   "cluster": "def290c9fc647022",
+   "coverage": 1,
+   "heat": 2,
+   "dental": true
+  },
+  {
+   "id": "a9bcfb0c529f260d",
+   "title": "Hamilton County, Indiana husband challenged mortgage payments ordered during his divorce, judges found dou",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxOXzZodDFmT0xadWNJNEZ6ZmkxVHdwcVFBU0JhTmRrRHNQVE11Q2ZRV2l6amtBaVU1cnBlbzRPb3BXdXUya2ZOUU8wdmNQSnNKOUNtYTZPS281ajJVR1RYUUpDZnhqUy1yU19NamJUZ2ZVR3NKd0N2RE5QaS1tYXZYNnRmYWFITmxqbXp3VG5jRm9uWWxxOFdOQkxvLWF5TmtXbTl0OUNWbi15NFVmQm9BM2JoRXJ5bUVicU1kMHNjNzUxLWwxcHN2VzJaNHBMNXA2Y05IbFc2c2JrTmViUjhodVVxVXpNdjBPekttbHY1UC16VjhVdnN3LXJTLTdPU2p1ZmJfNkN0aWJ1VFFKZmdGM3J6QUFVZTMxaXZyS0Z4SzFnM19teC12Unc2T0F2S2ZGc1J4SXhjTWZPTUxrS25DdVlsdU9OaVh1TXVJczNMVkFkZm5FQUNvSlIyWEZ5TjBHTzRGQ1Z2Zi1tb2Vo0gHyAkFVX3lxTE50a3lXNmpLaWNEaFpKNEhYa0kwOUZZS2JpQVhOUkg5bFpSUDhweDRkSTFuc1U2NnhqWUc4SFlaRF91NGVhOXBkMWgweHc2QW95dnVOV0RvX29iLUZqbm9fZWVveU9UbHV2eWs2TVY2bXBHOFJQamFKa1EzQ2hkU09Ra1Fudnp4NHpVQk1Eck4zQjFpQUR5Nkw0Q09qbzVObXVmVVdrVlc4QzVzMDFNbG9KVDR5VzNBSVc1MEdEX1NYRXZkNGFGVHRGTVBWN2JVYjhBcVJrOGxrVzZSWWt6QnU2bGZOMGtXT215eUJuR1ljLXdxZU5tMTNsRm9MN2xnWDdnaFJZN2ZvX056TFFlRUNzMHNiUXpuMWRldURCUFByTm1RdVc3U3FwcnhhRm80NktNbXU1X0drN0Rta3A2WE44LXN3aXlBNXd2RUVCYTVsTmpVaVg2c1FMYWNoaVd2NkZ6T3h6M3VuOXNvWHJmWmNNbUE?oc=5",
+   "source": "The Economic Times",
+   "lane": "regulatory",
+   "published": "2026-12-25T18:03:21+00:00",
+   "tier": 0,
+   "first_seen": "2026-12-25T22:53:33.342902+00:00",
+   "cluster": "a9bcfb0c529f260d",
+   "coverage": 1,
+   "heat": 1,
+   "dental": false
+  },
+  {
+   "id": "e35a867abcbbcb80",
+   "title": "ET Now Swadesh Live TV: Business News Live TV Online in Hindi",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1UQVMxd2k5UmI2V0Z6QktlQkxXRkJUdklmdjhUOUt3U2M4dHpZSXQyXzh5NzdEQy1Qdl9xT0tpTjNFcWppMlYzeXJpek5qeGNzb2lDQlpkakFGZ2NK0gFiQVVfeXFMT2ZweHoyYzktMDhYZjlfRVZOZVZlQjN5Z2JKMW1vR3haR0VUUFpTd1N3Skx2dWNNRWpwS3NKRGFqZWQ3MU9yZkhoYllGaHlBdnV3c19BaEFWS0dpT0k3MHRnUEE?oc=5",
+   "source": "ET Now",
+   "lane": "deals",
+   "published": "2026-12-25T17:26:05+00:00",
+   "tier": 0,
+   "first_seen": "2026-12-24T10:20:03.574789+00:00",
+   "cluster": "a84422d5503d139e",
+   "coverage": 1,
+   "heat": 1,
+   "dental": false
+  },
   {
    "id": "7026fc0846d0897a",
    "title": "SoftBank’s $500B Ohio data center bet tested by unit IPO pause: Bloomberg (SFTBY)",
@@ -234,6 +341,36 @@
    "dental": false
   },
   {
+   "id": "53f4cfb72ab19220",
+   "title": "California Health Plans Issued or Renewed After Jan. 1 Must Cover Fluoride Varnish for Kids With No Copay or Deductible, Even if It's Billed as Dental Care",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQQUItVEVGZVFSRnV0aTNaaklKUkRSVDBEZnhtNHh3Q0lLTmFkcVdpeFNsQUI2MHJZQTFDWE1KMHhsT2ZnNTNXVTdpTzlaazBhWDZQbE9Gd1ZPdC1wR0VMb04xQ1pQUEpIX2c3WGlnYmdxNjF0VEk3dFRITU1QZTFWcWc4T3R3elJXa2dYTUlWd2RqNHpncGE2SDFUdVhUUjQybjZGMlNQZzc4SDA0ai1pY1dLaW5pV25CNkVWUU9nN0ZPa0hJRHI2c0VRUWJydW80aHlhbmVLWFRPbFV4Y2ZaQk1RRWJDdFhSTUQxb3pBVFVMQUV1VG5hdFZ3Q3VoaWRONTExdkphZzVuTkFyMTlqOTR6UzRYWWh6YWpfQlBYaWJ4eHFsVkRwa2hKM2Q4em5FVm5IbDJNMzRUc25wRGxr?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "lane": "industry",
+   "published": "2026-12-25T17:21:56+00:00",
+   "tier": 0,
+   "first_seen": "2026-12-25T22:53:33.342902+00:00",
+   "cluster": "53f4cfb72ab19220",
+   "coverage": 1,
+   "heat": 2,
+   "dental": true
+  },
+  {
+   "id": "382583f132a01d66",
+   "title": "Scripbox wealth managers files IPO papers with Sebi via confidential route",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaDJtUWtvaDJrVTJQNUlfaWRVQzRTSUtKM1kxMDFLUG9DTmstcDV3VUJEOG5wbmlJUHEzaUtGWlo0RThtMjVLLWFZM09YMXpNbTl5RFhFWU1zNU9oTzBUY05mdmFUNWFnUG5XMXdCZ0xfNVB3SUdId2FjVllYTE9aV3JNdU5oNU9UR2lBVmhZNVFLbVYxaEMxMnBNeF9lVTdQNGRvMm1melplMnJoX3R6V3liNWtxSUdZWl9CWm9RWHNFSXdlX3Uwa25TcndVSjQz0gHWAUFVX3lxTE5lMkZIbjVjSGNZZ1U2b2dVX1BTbXVaUGlERDhXQTRqWnlNUTFrOE5sT0hSVVItS0x6QXNYdFRzQWU2cjBiaG1ZdW1CVW13aVRSRFpTYkRrU2s0S2tLYUszbkxJWWRCdlhEYzVITE9DMFJjbHpQQ2V4cXNQNlNzWko2VkZsUWU3UTlpaWlQbXFDV0tkZzZEMGFheFo0MUtBakc3RFRsSjZyU1M2RklMWkJETmI4YWVrTnpmbElyUjVVazlBMUVCUnRWb254Q0M2RUlvem1IcFE?oc=5",
+   "source": "bfsi.economictimes.indiatimes.com",
+   "lane": "deals",
+   "published": "2026-12-25T16:26:15+00:00",
+   "tier": 0,
+   "first_seen": "2026-12-25T22:53:33.342902+00:00",
+   "cluster": "382583f132a01d66",
+   "coverage": 1,
+   "heat": 1,
+   "dental": false
+  },
+  {
    "id": "a84422d5503d139e",
    "title": "ET Now Live TV: Business News Live TV Online, Finance & Market News Live Streaming",
    "summary": "",
@@ -243,7 +380,7 @@
    "published": "2026-12-25T15:59:57+00:00",
    "tier": 0,
    "first_seen": "2026-12-22T08:52:26.429442+00:00",
-   "cluster": "e35a867abcbbcb80",
+   "cluster": "a84422d5503d139e",
    "coverage": 1,
    "heat": 1,
    "dental": false
@@ -309,6 +446,21 @@
    "dental": false
   },
   {
+   "id": "4538d5ab59bec71c",
+   "title": "One Buyer, Six Sellers, and the February Print",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObVVOWVpxRGZ2eUZOZW1BeDZmQ0kyNVdURFpBMWd0ZUZ5Z29iUkhkbHU4UFNHTVU4SG5NQmEzN2x0ZllqWXc3cWZKNFdGVzE2NDV2OW5ZSE5NbnptSVdGc0RUNmsxdklEbzFLZWpTNjd0SGxuQnV0enptcnFWN3Q4ZlVCZ3pKRkNKX3RFdjktejJ4T2F6QXhta3hDMVhfOWs0S0hoWVJrNkw?oc=5",
+   "source": "Quantisnow",
+   "lane": "industry",
+   "published": "2026-12-25T14:29:17+00:00",
+   "tier": 0,
+   "first_seen": "2026-12-25T17:44:36.033371+00:00",
+   "cluster": "4538d5ab59bec71c",
+   "coverage": 1,
+   "heat": 1,
+   "dental": false
+  },
+  {
    "id": "a80c925d832281ef",
    "title": "Tripura to add 216 dental surgeon posts and weigh separate directorate — TrendKia",
    "summary": "",
@@ -339,18 +491,18 @@
    "dental": false
   },
   {
-   "id": "4538d5ab59bec71c",
-   "title": "One Buyer, Six Sellers, and the February Print",
+   "id": "a3e85f0c7c5c90a3",
+   "title": "EQT-backed Straive files for $323m India IPO as AI services revenue grows, but profit declines",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObVVOWVpxRGZ2eUZOZW1BeDZmQ0kyNVdURFpBMWd0ZUZ5Z29iUkhkbHU4UFNHTVU4SG5NQmEzN2x0ZllqWXc3cWZKNFdGVzE2NDV2OW5ZSE5NbnptSVdGc0RUNmsxdklEbzFLZWpTNjd0SGxuQnV0enptcnFWN3Q4ZlVCZ3pKRkNKX3RFdjktejJ4T2F6QXhta3hDMVhfOWs0S0hoWVJrNkw?oc=5",
-   "source": "Quantisnow",
-   "lane": "industry",
-   "published": "2026-12-25T14:14:35+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNVJFa04zWXVyOEJFZkpaR2tSMVduSm1STmR4aFRZZFVfaHdTNUlrcmROMkJkUFRYblRqRnVacldrQl9UZE56Y2Fjek1lWWYteHpEX0FVaV9XQlkzLVN6UW9zcDJobDZZX3JPbW42ZkpwY05ZWDRiRThqY1dQQVRPMFZNNHZSeHhDWE5pSmlTeUhESEw2TDJXZzdTM3ZMOHVrQ0l5X1ZvZjFfUG1kdTJuTUJYZGNEMUl5?oc=5",
+   "source": "Tekedia",
+   "lane": "deals",
+   "published": "2026-12-25T14:09:17+00:00",
    "tier": 0,
-   "first_seen": "2026-12-25T17:44:36.033371+00:00",
-   "cluster": "4538d5ab59bec71c",
+   "first_seen": "2026-12-25T22:53:33.342902+00:00",
+   "cluster": "a3e85f0c7c5c90a3",
    "coverage": 1,
-   "heat": 1,
+   "heat": 4,
    "dental": false
   },
   {
@@ -489,6 +641,21 @@
    "dental": true
   },
   {
+   "id": "8efb06de1b08379f",
+   "title": "90 New Startups Created in 2026: Is This The Year of Unicorns?",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQakk0ZmpLSTZPN21OdG5zWVZEY2l2dHRqaEVJcTI0QzM2bW1Fdjl4ZE9WZXRYbXp0enk4aHB6a3Mwd3pRb003OW1yUVRibURfemZTb3pzLUtmMHpQc0JpUlJ5YnR5LXNfSDVjalhDN3N0ZnpadzlNcGZnZVlMTHVIeUV5bWg3a0ZVY0FMblBPbw?oc=5",
+   "source": "TechJuice",
+   "lane": "takes",
+   "published": "2026-12-25T11:58:23+00:00",
+   "tier": 0,
+   "first_seen": "2026-12-25T22:53:33.342902+00:00",
+   "cluster": "8efb06de1b08379f",
+   "coverage": 1,
+   "heat": 1,
+   "dental": false
+  },
+  {
    "id": "97f1a18bb3d5a28c",
    "title": "Healthcare IT M&A Shifted from Software Ownership to Operating Capabilities in 2026, Black Book Finds",
    "summary": "",
@@ -532,6 +699,21 @@
    "coverage": 1,
    "heat": 2,
    "dental": true
+  },
+  {
+   "id": "a9a0d8c6c3dbf19c",
+   "title": "Stock Market Today: Nifty Falls 0.96%, Sensex Drops 786 Points",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQekRzRHZXYS02aEVxWTFaNVdLUXZXY04xLXhHZVIxQTZxUEJiV05ud0JMWGJCY1NaYmN1alhaMGZETUlXUnVuUHRpYmZZVUN0WHNrQ09FQnhEdG9FTmFyZElhMUlzdUplcml2bnh5WjZSMDB3Q2lUNEhXR3pvUlpPdVJGaHpEOVdp?oc=5",
+   "source": "Multibagg AI",
+   "lane": "deals",
+   "published": "2026-12-25T11:00:26+00:00",
+   "tier": 0,
+   "first_seen": "2026-12-25T22:53:33.342902+00:00",
+   "cluster": "a9a0d8c6c3dbf19c",
+   "coverage": 1,
+   "heat": 1,
+   "dental": false
   },
   {
    "id": "70a2cc5cf8471f96",
@@ -685,7 +867,7 @@
   },
   {
    "id": "4a42adf38f671f13",
-   "title": "Africa and Middle East Startups Raise $35.96M This Week",
+   "title": "Week 52: Africa and Middle East Startups Raise $35.96M in Funding, Led by Elixrbio",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBfUTJZcWRFc2xOZ29YVm9sNEFfZWdtaWM2N1h1OFNRZy1GVTg5TnVzbVV2YnJoVllVQVF0TlNuYW5iZUkyWkdGTEwybTF3RWJ3UGhEa0dWb1FhdlN3SjFTYnY5VlRuT3BXVU5zV013WUgzN1VZNVg4UUwwSU8?oc=5",
    "source": "Techloy",
@@ -789,6 +971,21 @@
    "dental": false
   },
   {
+   "id": "a04c601af3672d1f",
+   "title": "Which US AI companies raised the most in 2026? OpenAI, Anthropic, SpaceXAI and Waymo lead",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQU0tlSV9TQ0VhckZTbWczNnFrMktYQnpjQmlBUEJkNENpWXFYMzJ5eEVOUlFKUk82d2c0ZGhGZlFTbnBVcUlnZ1A1VUdObzY3MWFRTGppUUVESnRRYURYa1NWVE84T3lvdk5Gbl9kYUoxZkd1alMwNjNUek1oX0hoMmNuLVFvaFgzV2VfVGlmSE5Gbm9LWWdWbWNwQzdjbXlTV2Rzb093V1M0WFpWZ0h5WnBBU2JHdw?oc=5",
+   "source": "Tech Funding News",
+   "lane": "deals",
+   "published": "2026-12-25T09:04:00+00:00",
+   "tier": 0,
+   "first_seen": "2026-12-25T22:53:33.342902+00:00",
+   "cluster": "a04c601af3672d1f",
+   "coverage": 1,
+   "heat": 2,
+   "dental": false
+  },
+  {
    "id": "3132efcc691b4fe2",
    "title": "7 AI Website Builders for Norwegian Businesses in 2027",
    "summary": "",
@@ -879,21 +1076,6 @@
    "dental": false
   },
   {
-   "id": "c44ccb4d6bb0a463",
-   "title": "Straive Files Draft Papers For Up To Rs 3,000 Cr IPO",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSmp4V2JjS1R0SXVBSVRVNl95NUdBVmdNMVdoY214SWM5YXRPSlEzbDlkTldzYlpteVdBTnBJNEVScGpBREtUVUN1SFhscGk1bk00SThyUWlrdGlFUnBiVTljWjcxOEdETm5xMExrZmNFWS02Z1FZY1JFVWZ0NUJsN2ZtQ0F6ZHowNkY4MmpyWVBDTzFXSzVKQy0zU2c?oc=5",
-   "source": "BW Businessworld",
-   "lane": "deals",
-   "published": "2026-12-25T07:44:17+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-25T10:29:23.266681+00:00",
-   "cluster": "3ffe850157de5751",
-   "coverage": 6,
-   "heat": 3,
-   "dental": false
-  },
-  {
    "id": "eaf1a645b4ed678f",
    "title": "EQT-Backed Straive Seeks Rs 3,000 Crore Via IPO",
    "summary": "",
@@ -919,6 +1101,21 @@
    "tier": 0,
    "first_seen": "2026-12-25T17:44:36.033371+00:00",
    "cluster": "44f6f6536c2d0154",
+   "coverage": 1,
+   "heat": 1,
+   "dental": false
+  },
+  {
+   "id": "fa97200db6df04b6",
+   "title": "Not all that homogenous",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBnLUd6eE85aVRDbUloX3VBc2VGRUhGMmdrU1Q1OFFuQUV6V21zVVUwR0JkdWJIbWxYbEo5YkJtaDZUbkZXaV80RUhqWWJjQVJMUGswTU0tSlU3cTg0M2ljN2JpYmVaMktYUXhjaVNxdFBxcm8?oc=5",
+   "source": "EnterpriseAM",
+   "lane": "deals",
+   "published": "2026-12-25T07:42:15+00:00",
+   "tier": 0,
+   "first_seen": "2026-12-25T22:53:33.342902+00:00",
+   "cluster": "fa97200db6df04b6",
    "coverage": 1,
    "heat": 1,
    "dental": false
@@ -1224,6 +1421,21 @@
    "dental": true
   },
   {
+   "id": "e566b0770ec3c8d2",
+   "title": "🏥 Taylor, MI Healthcare Jobs With Multiple Openings",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ0NLcGRHS1lkWXhpazQyMGtZcDlCMnd3S1Vhbm9GUFJCbjd1dU9RVnZoOFQwdVhEcmhtV0pLSnhETGNxaHoyT1FTNXgwVDFwQTV3bEhJT3pLQVo4RzNJdkEyc05WQ204ZUNGdVB2Q05jUU9xOGVQb3lqOFNibXhFaERxSXptS2d4Zk1sam9aNzJmdGdoZDZpcC10QXB5dEJMM1B4dDlyNXRYTTFOcnVidzZqZ2JjTFNCSzcwNw?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "lane": "industry",
+   "published": "2026-12-25T03:56:07+00:00",
+   "tier": 0,
+   "first_seen": "2026-12-25T22:53:33.342902+00:00",
+   "cluster": "6b1ef73ea236539e",
+   "coverage": 1,
+   "heat": 1,
+   "dental": false
+  },
+  {
    "id": "c78cbac4d9bab97f",
    "title": "💻 Oklahoma City IT Jobs With Multiple $100K+ Openings",
    "summary": "",
@@ -1415,6 +1627,21 @@
    "first_seen": "2026-12-25T03:04:37.216535+00:00",
    "cluster": "fd15239ed96935c0",
    "coverage": 1,
+   "heat": 2,
+   "dental": false
+  },
+  {
+   "id": "1e2331c76b181416",
+   "title": "People with serious or complex medical conditions can still claim Medicaid’s medically frail work exemption while CMS appeals a ruling against its limits",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOTVRBTDFpamVYbzBCVTB2WVlmUFJ2MkptSTdoMmlDdVBIYUl3OHlDU0MzNWtzNjRDSWJmY2hlTkd1WEQ4cG1lQktPY3NUN19oVmdpalFzalVBcFY2S3JheFIwRFloaDNvbkxrMmlYSGkwczFyR1l1a3ZjZ0xQcUtSRVJYYTVpOXJ0N0tjdllESmlIVXJjaVQtQ1pXNXFfeDFDR1p2VW1IUTRGOG05cVBLWEtsR3JHVG1pTGEzSTFyM0lxZVdoUmhYaVVfcGVFNVlEZU40TXBYaHRYX3o0d0NhM1prVi1tREFSWW1Kd2lvMVpDUUE5dXRXUlk2ZlY4UXBYeGsxeWhIT0JzTlUtQ1h0R0w5YlZXb3lSZ3RYVkZqU0hvbmRtU0lUbDhhYnZobG5aUVhyZ2pzb2w1UVp4YThFaC1jWlQ?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "lane": "regulatory",
+   "published": "2026-12-25T00:13:51+00:00",
+   "tier": 0,
+   "first_seen": "2026-12-25T22:53:33.342902+00:00",
+   "cluster": "3e0a884e63ee8099",
+   "coverage": 2,
    "heat": 2,
    "dental": false
   },
@@ -3670,21 +3897,6 @@
    "dental": false
   },
   {
-   "id": "e35a867abcbbcb80",
-   "title": "ET Now Swadesh Live TV: Business News Live TV Online in Hindi",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1UQVMxd2k5UmI2V0Z6QktlQkxXRkJUdklmdjhUOUt3U2M4dHpZSXQyXzh5NzdEQy1Qdl9xT0tpTjNFcWppMlYzeXJpek5qeGNzb2lDQlpkakFGZ2NK0gFiQVVfeXFMT2ZweHoyYzktMDhYZjlfRVZOZVZlQjN5Z2JKMW1vR3haR0VUUFpTd1N3Skx2dWNNRWpwS3NKRGFqZWQ3MU9yZkhoYllGaHlBdnV3c19BaEFWS0dpT0k3MHRnUEE?oc=5",
-   "source": "ET Now",
-   "lane": "deals",
-   "published": "2026-12-24T06:15:29+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-24T10:20:03.574789+00:00",
-   "cluster": "e35a867abcbbcb80",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
    "id": "23fd0480300d9843",
    "title": "Quantivly Raises $7.5M in Series A Funding to Expand AI-Powered Radiology Operations Platform",
    "summary": "",
@@ -4475,8 +4687,8 @@
    "tier": 0,
    "first_seen": "2026-12-24T02:37:20.396451+00:00",
    "cluster": "d9cf806507e9c6f4",
-   "coverage": 1,
-   "heat": 1,
+   "coverage": 2,
+   "heat": 2,
    "dental": false
   },
   {
@@ -5045,8 +5257,8 @@
    "tier": 0,
    "first_seen": "2026-12-23T21:57:58.692853+00:00",
    "cluster": "3e0a884e63ee8099",
-   "coverage": 1,
-   "heat": 1,
+   "coverage": 2,
+   "heat": 2,
    "dental": false
   },
   {
@@ -7405,6 +7617,21 @@
    "dental": false
   },
   {
+   "id": "6e1f60ac86665b1a",
+   "title": "Philips issues correction for X-ray systems linked to 2 deaths",
+   "summary": "Physicians may misinterpret previously acquired X-ray images as live, leading to incorrect device positioning or manipulation.",
+   "url": "https://www.medtechdive.com/news/philips-issues-correction-for-x-ray-systems-linked-to-2-deaths/886685/",
+   "source": "MedTech Dive",
+   "lane": "deals",
+   "published": "2026-12-23T09:06:25+00:00",
+   "tier": 0,
+   "first_seen": "2026-12-25T22:53:33.342902+00:00",
+   "cluster": "6e1f60ac86665b1a",
+   "coverage": 1,
+   "heat": 1,
+   "dental": false
+  },
+  {
    "id": "7124606d0005ceb0",
    "title": "Uzbekistan to fund medical startups from 2027",
    "summary": "",
@@ -9231,7 +9458,7 @@
    "first_seen": "2026-12-23T02:18:30.095297+00:00",
    "cluster": "7c23fd4ed6120117",
    "coverage": 1,
-   "heat": 2,
+   "heat": 1,
    "dental": false
   },
   {
@@ -9261,7 +9488,7 @@
    "first_seen": "2026-12-23T02:18:30.095297+00:00",
    "cluster": "bb7da169c8a23eb7",
    "coverage": 1,
-   "heat": 2,
+   "heat": 1,
    "dental": false
   },
   {
@@ -9291,7 +9518,7 @@
    "first_seen": "2026-12-23T02:18:30.095297+00:00",
    "cluster": "e415cdc0c5d2ce0c",
    "coverage": 3,
-   "heat": 3,
+   "heat": 2,
    "dental": true
   },
   {
@@ -9306,7 +9533,7 @@
    "first_seen": "2026-12-23T02:18:30.095297+00:00",
    "cluster": "bd00d09df73504f8",
    "coverage": 1,
-   "heat": 2,
+   "heat": 1,
    "dental": false
   },
   {
@@ -9351,7 +9578,7 @@
    "first_seen": "2026-12-23T02:18:30.095297+00:00",
    "cluster": "6cce9bfef10045d7",
    "coverage": 1,
-   "heat": 2,
+   "heat": 1,
    "dental": false
   },
   {
@@ -9366,7 +9593,7 @@
    "first_seen": "2026-12-22T21:56:40.034359+00:00",
    "cluster": "a8c567a9e0be9063",
    "coverage": 2,
-   "heat": 4,
+   "heat": 3,
    "dental": false
   },
   {
@@ -9381,7 +9608,7 @@
    "first_seen": "2026-12-22T21:56:40.034359+00:00",
    "cluster": "c2c6030b42711818",
    "coverage": 2,
-   "heat": 2,
+   "heat": 1,
    "dental": false
   },
   {
@@ -9411,7 +9638,7 @@
    "first_seen": "2026-12-22T21:56:40.034359+00:00",
    "cluster": "50fe30cb149ddf49",
    "coverage": 1,
-   "heat": 2,
+   "heat": 1,
    "dental": false
   },
   {
@@ -9426,7 +9653,7 @@
    "first_seen": "2026-12-22T21:56:40.034359+00:00",
    "cluster": "7608270190678602",
    "coverage": 1,
-   "heat": 2,
+   "heat": 1,
    "dental": false
   },
   {
@@ -9441,7 +9668,7 @@
    "first_seen": "2026-12-23T09:57:17.064119+00:00",
    "cluster": "a4f08584131c645a",
    "coverage": 1,
-   "heat": 3,
+   "heat": 2,
    "dental": false
   },
   {
@@ -9456,7 +9683,7 @@
    "first_seen": "2026-12-22T21:56:40.034359+00:00",
    "cluster": "e415cdc0c5d2ce0c",
    "coverage": 3,
-   "heat": 3,
+   "heat": 2,
    "dental": true
   },
   {
@@ -9471,7 +9698,7 @@
    "first_seen": "2026-12-23T09:57:17.064119+00:00",
    "cluster": "e415cdc0c5d2ce0c",
    "coverage": 3,
-   "heat": 3,
+   "heat": 2,
    "dental": true
   },
   {
@@ -9486,7 +9713,7 @@
    "first_seen": "2026-12-22T21:56:40.034359+00:00",
    "cluster": "be491b631e94fc5e",
    "coverage": 1,
-   "heat": 2,
+   "heat": 1,
    "dental": false
   },
   {
@@ -9546,7 +9773,7 @@
    "first_seen": "2026-12-22T21:56:40.034359+00:00",
    "cluster": "7aab3c7a3c792a08",
    "coverage": 1,
-   "heat": 2,
+   "heat": 1,
    "dental": false
   },
   {
@@ -9576,7 +9803,7 @@
    "first_seen": "2026-12-23T02:18:30.095297+00:00",
    "cluster": "45fcb97ea4cbc425",
    "coverage": 1,
-   "heat": 2,
+   "heat": 1,
    "dental": true
   },
   {
@@ -9591,7 +9818,7 @@
    "first_seen": "2026-12-23T17:15:45.464739+00:00",
    "cluster": "914cca22f122e2ab",
    "coverage": 1,
-   "heat": 2,
+   "heat": 1,
    "dental": false
   },
   {
@@ -9621,7 +9848,7 @@
    "first_seen": "2026-12-22T21:56:40.034359+00:00",
    "cluster": "66a1a90d4e687124",
    "coverage": 1,
-   "heat": 2,
+   "heat": 1,
    "dental": true
   },
   {
@@ -9636,7 +9863,7 @@
    "first_seen": "2026-12-22T21:56:40.034359+00:00",
    "cluster": "e1d1c5a54d24527f",
    "coverage": 1,
-   "heat": 2,
+   "heat": 1,
    "dental": true
   },
   {
@@ -9666,7 +9893,7 @@
    "first_seen": "2026-12-22T21:56:40.034359+00:00",
    "cluster": "49c335c5cab40e2c",
    "coverage": 15,
-   "heat": 3,
+   "heat": 2,
    "dental": false
   },
   {
@@ -9681,7 +9908,7 @@
    "first_seen": "2026-12-22T21:56:40.034359+00:00",
    "cluster": "23dc11ba53aea3a9",
    "coverage": 6,
-   "heat": 3,
+   "heat": 2,
    "dental": false
   },
   {
@@ -9756,7 +9983,7 @@
    "first_seen": "2026-12-22T21:56:40.034359+00:00",
    "cluster": "53a29f57d398b30f",
    "coverage": 4,
-   "heat": 5,
+   "heat": 4,
    "dental": true
   },
   {
@@ -9771,7 +9998,7 @@
    "first_seen": "2026-12-22T21:56:40.034359+00:00",
    "cluster": "23dc11ba53aea3a9",
    "coverage": 6,
-   "heat": 3,
+   "heat": 2,
    "dental": false
   },
   {
@@ -9801,7 +10028,7 @@
    "first_seen": "2026-12-22T21:56:40.034359+00:00",
    "cluster": "5b4e28cba4096aaa",
    "coverage": 1,
-   "heat": 2,
+   "heat": 1,
    "dental": true
   },
   {
@@ -9861,7 +10088,7 @@
    "first_seen": "2026-12-22T21:56:40.034359+00:00",
    "cluster": "f9fba470349340b6",
    "coverage": 2,
-   "heat": 2,
+   "heat": 1,
    "dental": false
   },
   {
@@ -9876,7 +10103,7 @@
    "first_seen": "2026-12-22T21:56:40.034359+00:00",
    "cluster": "bb71a9276d1453b0",
    "coverage": 2,
-   "heat": 2,
+   "heat": 1,
    "dental": false
   },
   {
@@ -9891,7 +10118,7 @@
    "first_seen": "2026-12-23T09:57:17.064119+00:00",
    "cluster": "bb71a9276d1453b0",
    "coverage": 2,
-   "heat": 2,
+   "heat": 1,
    "dental": false
   },
   {
@@ -9921,7 +10148,7 @@
    "first_seen": "2026-12-23T02:18:30.095297+00:00",
    "cluster": "b6adc3691f67efbd",
    "coverage": 1,
-   "heat": 3,
+   "heat": 2,
    "dental": false
   },
   {
@@ -9981,7 +10208,7 @@
    "first_seen": "2026-12-22T16:44:28.353828+00:00",
    "cluster": "0e3ddd851d3130a6",
    "coverage": 1,
-   "heat": 2,
+   "heat": 1,
    "dental": false
   },
   {
@@ -9996,7 +10223,7 @@
    "first_seen": "2026-12-23T17:15:45.464739+00:00",
    "cluster": "855de9a3fc63d5e3",
    "coverage": 1,
-   "heat": 2,
+   "heat": 1,
    "dental": true
   },
   {
@@ -10011,7 +10238,7 @@
    "first_seen": "2026-12-22T21:56:40.034359+00:00",
    "cluster": "0cc751e369d1d103",
    "coverage": 1,
-   "heat": 2,
+   "heat": 1,
    "dental": false
   },
   {
@@ -10026,7 +10253,7 @@
    "first_seen": "2026-12-23T09:57:17.064119+00:00",
    "cluster": "6c0e3936b39d8c3d",
    "coverage": 2,
-   "heat": 4,
+   "heat": 3,
    "dental": false
   },
   {
@@ -10071,7 +10298,7 @@
    "first_seen": "2026-12-22T21:56:40.034359+00:00",
    "cluster": "2cdbfad2e8181d87",
    "coverage": 1,
-   "heat": 2,
+   "heat": 1,
    "dental": false
   },
   {
@@ -10101,7 +10328,7 @@
    "first_seen": "2026-12-23T02:18:30.095297+00:00",
    "cluster": "60a26da03e4846c3",
    "coverage": 2,
-   "heat": 4,
+   "heat": 3,
    "dental": true
   },
   {
@@ -10116,7 +10343,7 @@
    "first_seen": "2026-12-22T21:56:40.034359+00:00",
    "cluster": "60a26da03e4846c3",
    "coverage": 2,
-   "heat": 4,
+   "heat": 3,
    "dental": true
   },
   {
@@ -10131,7 +10358,7 @@
    "first_seen": "2026-12-22T21:56:40.034359+00:00",
    "cluster": "a84438da6d896e06",
    "coverage": 1,
-   "heat": 2,
+   "heat": 1,
    "dental": false
   },
   {
@@ -10191,7 +10418,7 @@
    "first_seen": "2026-12-22T21:56:40.034359+00:00",
    "cluster": "6e739b3dfc95c290",
    "coverage": 1,
-   "heat": 3,
+   "heat": 2,
    "dental": true
   },
   {
@@ -57944,7 +58171,7 @@
    "published": "2026-12-11T03:25:34.889249+00:00",
    "tier": 0,
    "first_seen": "2026-12-11T03:25:34.889249+00:00",
-   "cluster": "e61c1b37ee7b1889",
+   "cluster": "a9831faae9218d49",
    "coverage": 1,
    "heat": 3,
    "dental": false
@@ -58529,8 +58756,8 @@
    "published": "2026-12-10T22:55:35+00:00",
    "tier": 0,
    "first_seen": "2026-12-11T03:25:34.889249+00:00",
-   "cluster": "f883c36496b8e27e",
-   "coverage": 2,
+   "cluster": "a1486444fe198cac",
+   "coverage": 3,
    "heat": 1,
    "dental": false
   },
@@ -59849,9 +60076,9 @@
    "published": "2026-12-10T16:15:00+00:00",
    "tier": 0,
    "first_seen": "2026-12-11T03:25:34.889249+00:00",
-   "cluster": "d7177f752afa566d",
-   "coverage": 3,
-   "heat": 4,
+   "cluster": "a9831faae9218d49",
+   "coverage": 1,
+   "heat": 3,
    "dental": false
   },
   {
@@ -64531,9 +64758,9 @@
    "published": "2026-12-09T17:00:06+00:00",
    "tier": 0,
    "first_seen": "2026-12-09T20:55:51.917415+00:00",
-   "cluster": "d7177f752afa566d",
-   "coverage": 3,
-   "heat": 2,
+   "cluster": "b3a06cc153f65ad2",
+   "coverage": 1,
+   "heat": 1,
    "dental": false
   },
   {
@@ -67188,7 +67415,7 @@
    "tier": 0,
    "first_seen": "2026-12-09T20:55:51.917415+00:00",
    "cluster": "a1486444fe198cac",
-   "coverage": 2,
+   "coverage": 3,
    "heat": 1,
    "dental": false
   },
@@ -67683,7 +67910,7 @@
    "tier": 0,
    "first_seen": "2026-12-09T05:43:35.491210+00:00",
    "cluster": "a1486444fe198cac",
-   "coverage": 2,
+   "coverage": 3,
    "heat": 1,
    "dental": false
   },
@@ -67848,7 +68075,7 @@
    "tier": 0,
    "first_seen": "2026-12-09T05:43:35.491210+00:00",
    "cluster": "a1486444fe198cac",
-   "coverage": 2,
+   "coverage": 3,
    "heat": 1,
    "dental": false
   },
@@ -68013,7 +68240,7 @@
    "tier": 0,
    "first_seen": "2026-12-09T05:43:35.491210+00:00",
    "cluster": "a1486444fe198cac",
-   "coverage": 2,
+   "coverage": 3,
    "heat": 1,
    "dental": false
   },
@@ -70998,7 +71225,7 @@
    "tier": 0,
    "first_seen": "2026-12-08T20:24:57.813354+00:00",
    "cluster": "a92e864bde087f57",
-   "coverage": 5,
+   "coverage": 4,
    "heat": 2,
    "dental": false
   },
@@ -71057,9 +71284,9 @@
    "published": "2026-12-08T12:33:19+00:00",
    "tier": 0,
    "first_seen": "2026-12-08T20:24:57.813354+00:00",
-   "cluster": "a92e864bde087f57",
-   "coverage": 5,
-   "heat": 2,
+   "cluster": "537607b45fe81c42",
+   "coverage": 3,
+   "heat": 1,
    "dental": false
   },
   {
@@ -71702,8 +71929,8 @@
    "published": "2026-12-08T08:03:18+00:00",
    "tier": 0,
    "first_seen": "2026-12-08T20:24:57.813354+00:00",
-   "cluster": "f883c36496b8e27e",
-   "coverage": 2,
+   "cluster": "537607b45fe81c42",
+   "coverage": 3,
    "heat": 1,
    "dental": false
   },
@@ -72048,7 +72275,7 @@
    "tier": 0,
    "first_seen": "2026-12-08T07:41:05.899599+00:00",
    "cluster": "a92e864bde087f57",
-   "coverage": 5,
+   "coverage": 4,
    "heat": 2,
    "dental": false
   },
@@ -72063,7 +72290,7 @@
    "tier": 0,
    "first_seen": "2026-12-08T20:24:57.813354+00:00",
    "cluster": "a92e864bde087f57",
-   "coverage": 5,
+   "coverage": 4,
    "heat": 2,
    "dental": false
   },
@@ -73427,8 +73654,8 @@
    "published": "2026-12-07T20:35:21+00:00",
    "tier": 0,
    "first_seen": "2026-12-07T21:52:05.064587+00:00",
-   "cluster": "d7177f752afa566d",
-   "coverage": 3,
+   "cluster": "890f22cc6ffadbf8",
+   "coverage": 2,
    "heat": 3,
    "dental": false
   },
@@ -74987,8 +75214,8 @@
    "published": "2026-12-07T13:30:58+00:00",
    "tier": 0,
    "first_seen": "2026-12-07T21:52:05.064587+00:00",
-   "cluster": "e7a4c5ee0a8a7940",
-   "coverage": 2,
+   "cluster": "09d437619c57f2f7",
+   "coverage": 1,
    "heat": 1,
    "dental": false
   },
@@ -75197,9 +75424,9 @@
    "published": "2026-12-07T12:32:12+00:00",
    "tier": 0,
    "first_seen": "2026-12-07T21:52:05.064587+00:00",
-   "cluster": "89941467fab1350c",
-   "coverage": 2,
-   "heat": 2,
+   "cluster": "b6c70c3dc001415e",
+   "coverage": 1,
+   "heat": 1,
    "dental": true
   },
   {
@@ -75242,9 +75469,9 @@
    "published": "2026-12-07T12:15:31+00:00",
    "tier": 0,
    "first_seen": "2026-12-07T21:52:05.064587+00:00",
-   "cluster": "a92e864bde087f57",
-   "coverage": 5,
-   "heat": 2,
+   "cluster": "537607b45fe81c42",
+   "coverage": 3,
+   "heat": 1,
    "dental": false
   },
   {
@@ -75498,9 +75725,9 @@
    "published": "2026-12-07T11:33:04+00:00",
    "tier": 0,
    "first_seen": "2026-12-07T21:52:05.064587+00:00",
-   "cluster": "0109c50a71f26ca2",
-   "coverage": 3,
-   "heat": 1,
+   "cluster": "e7064ecf52ed0ac0",
+   "coverage": 4,
+   "heat": 2,
    "dental": false
   },
   {
@@ -76849,7 +77076,7 @@
    "tier": 0,
    "first_seen": "2026-12-07T08:07:22.453081+00:00",
    "cluster": "a92e864bde087f57",
-   "coverage": 5,
+   "coverage": 4,
    "heat": 2,
    "dental": false
   },
@@ -77029,7 +77256,7 @@
    "tier": 0,
    "first_seen": "2026-12-07T08:07:22.453081+00:00",
    "cluster": "a92e864bde087f57",
-   "coverage": 5,
+   "coverage": 4,
    "heat": 2,
    "dental": false
   },
@@ -77074,7 +77301,7 @@
    "tier": 0,
    "first_seen": "2026-12-07T08:07:22.453081+00:00",
    "cluster": "a92e864bde087f57",
-   "coverage": 5,
+   "coverage": 4,
    "heat": 2,
    "dental": false
   },
@@ -77958,8 +78185,8 @@
    "published": "2026-12-06T18:47:00+00:00",
    "tier": 0,
    "first_seen": "2026-12-06T23:20:53.531670+00:00",
-   "cluster": "4a12fd1159260de4",
-   "coverage": 2,
+   "cluster": "537607b45fe81c42",
+   "coverage": 3,
    "heat": 1,
    "dental": false
   },
@@ -78455,9 +78682,9 @@
    "undated": false,
    "tier": 0,
    "first_seen": "2026-12-06T17:07:21.340544+00:00",
-   "cluster": "5a2480c31c52de7c",
-   "coverage": 2,
-   "heat": 2,
+   "cluster": "cc39d9b2d759457e",
+   "coverage": 1,
+   "heat": 1,
    "dental": false
   },
   {
@@ -79190,9 +79417,9 @@
    "published": "2026-12-05T19:21:27+00:00",
    "tier": 0,
    "first_seen": "2026-12-05T17:58:16.579622+00:00",
-   "cluster": "a10ac854e5cf3f4b",
-   "coverage": 6,
-   "heat": 2,
+   "cluster": "6556a0060d5a78e4",
+   "coverage": 1,
+   "heat": 1,
    "dental": false
   },
   {
@@ -79490,7 +79717,7 @@
    "published": "2026-12-05T13:01:02+00:00",
    "tier": 0,
    "first_seen": "2026-12-05T17:58:16.579622+00:00",
-   "cluster": "9f110d485aa92fc2",
+   "cluster": "890f22cc6ffadbf8",
    "coverage": 2,
    "heat": 3,
    "dental": false
@@ -79691,21 +79918,6 @@
    "dental": false
   },
   {
-   "id": "ca245233138f615d",
-   "title": "Medicare Program Integrity: Efforts to Reduce Improper Payments, Fraud, Waste and Abuse",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZFpxYXZfX3VieHVDUDU2SFgwUHlmQmNyZm84c09udWNtNU9nQUVPQkFrOXEzTjB6cDNGOVcwNjVNbGtzLTF3R04zZzRBcTBmMUJhRVpTVnp5dEJfMHhVdkpHRW00QlNVUHp2cGZfNXpBQXBkTmw3TnNmMHkteXZCOG5rZGRzMmZnMFpuaC10OXVvWGNlaUZEbVdyaUJRU0pNd084VXM3cms3ZXdzc1I2ZjBxMEo?oc=5",
-   "source": "KFF",
-   "lane": "regulatory",
-   "published": "2026-12-05T11:22:55+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "ca245233138f615d",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
    "id": "111cb88d5cf3bf0d",
    "title": "Novo Nordisk stock gains 0.82% as FDA clears Ozempic pill",
    "summary": "",
@@ -79880,9 +80092,9 @@
    "published": "2026-12-05T09:27:12+00:00",
    "tier": 0,
    "first_seen": "2026-12-05T17:58:16.579622+00:00",
-   "cluster": "a10ac854e5cf3f4b",
-   "coverage": 6,
-   "heat": 2,
+   "cluster": "d412d9c9081ee90d",
+   "coverage": 2,
+   "heat": 1,
    "dental": false
   },
   {
@@ -80270,8 +80482,8 @@
    "published": "2026-12-05T00:56:57.763789+00:00",
    "tier": 0,
    "first_seen": "2026-12-05T00:56:57.763789+00:00",
-   "cluster": "031fa2c41823d55d",
-   "coverage": 2,
+   "cluster": "383b79b1216a044c",
+   "coverage": 1,
    "heat": 1,
    "dental": false
   },
@@ -80570,9 +80782,9 @@
    "published": "2026-12-04T21:21:52+00:00",
    "tier": 0,
    "first_seen": "2026-12-05T09:02:02.731493+00:00",
-   "cluster": "6fdbbd87f73e8797",
-   "coverage": 3,
-   "heat": 1,
+   "cluster": "e7064ecf52ed0ac0",
+   "coverage": 4,
+   "heat": 2,
    "dental": false
   },
   {
@@ -80600,9 +80812,9 @@
    "published": "2026-12-04T21:18:43+00:00",
    "tier": 0,
    "first_seen": "2026-12-05T00:56:57.763789+00:00",
-   "cluster": "6fdbbd87f73e8797",
-   "coverage": 3,
-   "heat": 2,
+   "cluster": "e7064ecf52ed0ac0",
+   "coverage": 4,
+   "heat": 3,
    "dental": false
   },
   {
@@ -80795,9 +81007,9 @@
    "published": "2026-12-04T20:20:00+00:00",
    "tier": 0,
    "first_seen": "2026-12-05T00:56:57.763789+00:00",
-   "cluster": "0109c50a71f26ca2",
-   "coverage": 3,
-   "heat": 1,
+   "cluster": "e7064ecf52ed0ac0",
+   "coverage": 4,
+   "heat": 2,
    "dental": false
   },
   {
@@ -80901,21 +81113,6 @@
    "tier": 0,
    "first_seen": "2026-12-05T00:56:57.763789+00:00",
    "cluster": "2eb000783bec235b",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "11be2350e963f1e2",
-   "title": "Baba Raises $40 Million Series A | Sunlight AI Launches With $17.4M in Funding | Siggy Raises $6M",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQ0dKQ0t2elhqT05DZHNUYnFWV1FNbm1tcWtWRlZiRVZEeDlpcHRrNDA5MGluUldMS0xjXy1iY2lmV1pLTFBxdllyRmhhV0pWM0NsLVF6STJERzlLLWV5YVM4eHRNbTV2ak5GSWpSQlNYYmJxNTQ5MG54N3RwektLUE1zYlBCbFpJMldxelowT1kxNW45UG5YVDFsZjh4NDg3LVJwZmpOam4tMlQwU09BbDJzWmgwTC10RVZ2UHF6Z2VPUGE0MVVIMVJ5eDlSQUdseGc?oc=5",
-   "source": "Healthcare IT Today",
-   "lane": "takes",
-   "published": "2026-12-04T19:39:54+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "11be2350e963f1e2",
    "coverage": 1,
    "heat": 1,
    "dental": false
@@ -81185,7 +81382,7 @@
    "published": "2026-12-04T18:11:58+00:00",
    "tier": 0,
    "first_seen": "2026-12-05T00:56:57.763789+00:00",
-   "cluster": "ab7ed9d419481dd7",
+   "cluster": "748f2925ce2a98af",
    "coverage": 2,
    "heat": 1,
    "dental": false
@@ -81230,9 +81427,9 @@
    "published": "2026-12-04T18:00:44+00:00",
    "tier": 0,
    "first_seen": "2026-12-05T17:58:16.579622+00:00",
-   "cluster": "6fdbbd87f73e8797",
-   "coverage": 3,
-   "heat": 1,
+   "cluster": "e7064ecf52ed0ac0",
+   "coverage": 4,
+   "heat": 2,
    "dental": false
   },
   {
@@ -81246,51 +81443,6 @@
    "tier": 0,
    "first_seen": "2026-12-05T00:56:57.763789+00:00",
    "cluster": "eb90f17700a82f91",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "65e3e66197a534ac",
-   "title": "‘Our partners need help’: Why Blackstone is bankrolling Big Pharmas’ R&D budgets",
-   "summary": "It’s been a busy year for Blackstone Life Sciences (BXLS). As the life sciences private investment platform of Blackstone—which touts itself as the world’s leading alternative asset manager—BXLS has financed some of the biggest deals in Big Pharma.",
-   "url": "https://www.fiercebiotech.com/biotech/our-partners-need-help-why-blackstone-bankrolling-big-pharmas-rd-budgets",
-   "source": "Fierce Biotech",
-   "lane": "industry",
-   "published": "2026-12-04T17:56:50.821110+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "612d6ae154c1a258",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "30ec2d2d51a26962",
-   "title": "China's JeYou raises another megaround via $255M series B to advance 10 clinical-stage programs",
-   "summary": "JeYou Pharmaceuticals has secured 1.7 billion yuan ($255 million) in a series B financing round, marking the Shanghai biopharma's second raise of the year.",
-   "url": "https://www.fiercebiotech.com/biotech/chinas-jeyou-picks-255m-series-b",
-   "source": "Fierce Biotech",
-   "lane": "deals",
-   "published": "2026-12-04T17:56:50.821110+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "30ec2d2d51a26962",
-   "coverage": 1,
-   "heat": 2,
-   "dental": false
-  },
-  {
-   "id": "d1cc22cf68cef159",
-   "title": "Anjac acquires pharmaceutical and nutraceutical lozenges production capacity",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNElCQnBkaUM2eHlvcHRuMXg1dEQtMEUyV0RfWjl4ZkF1bTYydGllb3hMcWRUbVhzMnJqRmg2cFNqZVZDREM4bV9YRWJiUmVVS2NSN1lQNDY2RW5ZdzA1Sm5YdldheXhmQ181czhmUF9QTktOVVQwVGp2NDJUcjJvQzRn?oc=5",
-   "source": "Premium Beauty News",
-   "lane": "deals",
-   "published": "2026-12-04T17:45:57+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "d1cc22cf68cef159",
    "coverage": 1,
    "heat": 1,
    "dental": false
@@ -81339,21 +81491,6 @@
    "coverage": 1,
    "heat": 1,
    "dental": false
-  },
-  {
-   "id": "ef3c6e5aafc72e17",
-   "title": "US Dental Chains Market: Global Market Growth Study, Future",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY1RSTDV5enE2Nk9SSkJ0RlJpM1lvWkZpY2JrZUNMX0JkQzhrMUJEZnZMT0d5amFWZVJHdDNxVjNDaUJ5LU9LSC1lWUZhajRzNnk0dzAwbHVUaDZHZUkxQm1MQjZITWxYMVFuM05FMDlwWWt6Z2t0a1pKOTkwUG5SN1hfX3ZzZGVaNnFPajhoc0FQemcxMHFvNQ?oc=5",
-   "source": "openPR.com",
-   "lane": "industry",
-   "published": "2026-12-04T17:37:02+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "ef3c6e5aafc72e17",
-   "coverage": 1,
-   "heat": 1,
-   "dental": true
   },
   {
    "id": "3889d78174906cbe",
@@ -81431,21 +81568,6 @@
    "dental": false
   },
   {
-   "id": "00c3ece74354173d",
-   "title": "Indivior Faces 20,000 Suboxone Dental Lawsuits",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTll2b3hmLUlJSDNhRmFEaTRwbUFJd1k2Rks3eXJBSXVrZE9rOWFRbk83UTlhV1NxbmlSQWpWemNmakE3ZFVfeFVWcnZFXy1tQkxIVVR5SElvZzZwdVdKc0ZxSWVKeGxEbkZtRGVsVmNwYThtY0V1UTUxN1VYVzdLRFBQY3V5U3RXb3c?oc=5",
-   "source": "Wisevoter",
-   "lane": "industry",
-   "published": "2026-12-04T17:15:00+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "f86ffb6b029c7c64",
-   "coverage": 2,
-   "heat": 2,
-   "dental": true
-  },
-  {
    "id": "06a25d6f220137c3",
    "title": "Year in Review: AIG spinoff Corebridge Financial's merger with Equitable Holdings was a Deal of the Week",
    "summary": "",
@@ -81459,36 +81581,6 @@
    "coverage": 1,
    "heat": 1,
    "dental": false
-  },
-  {
-   "id": "89941467fab1350c",
-   "title": "Senate passes Action for Dental Health Act",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZjhINDVYUTU3Y3ZEOVhCYnhyYVFNR2dkYU9ZUjhyLTVVaXd6U3pvWWI3ZzRfLXJCNDRuRmlydGR5eDNvY2pVLVY4YWpRUWVyOGlYMUE2REMwUGh3WmFZZmlWSXRRUFNCZVBJeGlyeWUyVkstdUkxWl9mUTZ0ZnFidHNoMlNnVjZmSWhQcEJzNkNGcG11?oc=5",
-   "source": "American Dental Association",
-   "lane": "industry",
-   "published": "2026-12-04T16:45:40+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "89941467fab1350c",
-   "coverage": 2,
-   "heat": 2,
-   "dental": true
-  },
-  {
-   "id": "430769e69b4958d7",
-   "title": "Ottawa Funds Two Saskatchewan Dental Care Projects",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQS3FIWlNJSE1zTmpiRW05XzJ3d2JkV0lvV0EyZ1otdEhRYTRzSnJqZk9kUkVfMkFfTUJfY0pZZ25mLUFLVDgtTV9zTG5rZEJxVGMtNmdBSlFnR3k1VHBqd3F2SkVEbXk0dDhZVHBJeGx0RkR5SC05eldPNS1QS3lpMHFDZVh3ZXR4TXJBellOc2tBX0VqZ1hxNnNrQQ?oc=5",
-   "source": "Wisevoter",
-   "lane": "industry",
-   "published": "2026-12-04T16:37:00+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "430769e69b4958d7",
-   "coverage": 1,
-   "heat": 1,
-   "dental": true
   },
   {
    "id": "178dae6207b25be4",
@@ -81506,51 +81598,6 @@
    "dental": true
   },
   {
-   "id": "c6e6628dfe8a5e1c",
-   "title": "OpenEvidence rolls out free EHR integration for US hospitals",
-   "summary": "OpenEvidence’s move to offer free systemwide deployments of its AI-enabled clinical decision support platform could set it apart in a highly competitive market.",
-   "url": "https://www.healthcaredive.com/news/openevidence-free-hospital-ehr-integrations/876440/",
-   "source": "Healthcare Dive",
-   "lane": "industry",
-   "published": "2026-12-04T16:26:35+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "c6e6628dfe8a5e1c",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "104a1cbb26ff070c",
-   "title": "Bengaluru cops find Serbian tourist’s lost iPhone within 10 hours",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWm1jeVVIVUcyUjFibmpQQmJyOUhPU0Y4TDlpZnlvcTk3MWU1R1psLXJ0am4wc2VuU28wbjV6UjJNTk4wcU1WaERpM3M5N3ZIOUNvWEhvREtkS2FlV2N3SmpNWUo4Q2hSQUktT2Rsb1hFWDVxeEUyaUc1dFhMUDVPRTNRbDJ1QWUzVVJ4VlFIZDFDNVYyNDl2YV9CNEtxZlJRaHlWaWJITTVFaGdURUR4NTJLLVJtVFIyRTRKaXdfUFBTSWViN2d1YWlVQUFVSzVmU2lwV3ZsRUjSAd4BQVVfeXFMT2RMMW1Sb3FpX3l0QjVaZ1FrYmo2dHJ2aXljNVpzTEpYM0FlV211NGtKaUw5Q3F1a2hTVmh2MjJ0QTY0SVJDakxuWV9zOTBXLXNvUlF4c2l1aEtSMlN6WXdJYWlDX2llQTBUWEpBYlJJQlNGX1BkVEp5dEpqWE55cWV6YVRxTmZyNkJQTzU0UzFPY2YxbFRNOFpVZXZBX3N1QWVkWXUtWTF3U1R2WE10M1lDTzhTdkQ3RXBES1E1V093TWk0Y0pmVkhIRlRhU3EweHFYUFFtNEpmT0VsQU1n?oc=5",
-   "source": "The Times of India",
-   "lane": "regulatory",
-   "published": "2026-12-04T16:26:00+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "104a1cbb26ff070c",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "77954c8a0d1a26a2",
-   "title": "Blackbird Health Raises $32M to Advance Pediatric Mental Health Support",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ3YwZzBUN0pZelNHbmZIdWNMZjhKSW1aRVFyZmtXR2kxMXpwMFM4eUsteU9RSHNsdTNqZGpTaERkaHlmSmt2UnJ3Z0loNmlOT3NldnQzUXJIT1d1bktuTlBqcTlXenh5YzdqNkR6Vk9NQWxtMzQ1Nl9OTGpuT29oeXJxekZmV0lfVVR4bkhUbmFqOXVHTVlXazdwTXlfWVM5VGJPYkZB?oc=5",
-   "source": "MedCity News",
-   "lane": "deals",
-   "published": "2026-12-04T16:25:33+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "031fa2c41823d55d",
-   "coverage": 2,
-   "heat": 1,
-   "dental": false
-  },
-  {
    "id": "3b50e6d787935cf7",
    "title": "Hofstra/Northwell faculty get $100K grant for AI med training app",
    "summary": "",
@@ -81561,36 +81608,6 @@
    "tier": 0,
    "first_seen": "2026-12-05T00:56:57.763789+00:00",
    "cluster": "3b50e6d787935cf7",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "031fa2c41823d55d",
-   "title": "Blackbird Health Raises $32M to Advance Pediatric Mental Health Support",
-   "summary": "The Series B round was led by Questa Capital, with participation from New Markets Venture Partners, Frist Cressey Ventures, Define Ventures and Frank Williams. The post Blackbird Health Raises $32M to Advance Pediatric Mental Health Support appeared first on MedCity News .",
-   "url": "https://medcitynews.com/2026/12/blackbird-health-raises-32m-to-advance-pediatric-mental-health-support/",
-   "source": "MedCity News",
-   "lane": "deals",
-   "published": "2026-12-04T16:17:48+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "031fa2c41823d55d",
-   "coverage": 2,
-   "heat": 2,
-   "dental": false
-  },
-  {
-   "id": "9086d85e53447e41",
-   "title": "Sutter Health eyes deal to add two-hospital Southern California system",
-   "summary": "The affiliation is Sutter Health’s second major partnership push of the year. It would add two hospitals and dozens of outpatient sites in Southern California to Sutter’s network.",
-   "url": "https://www.healthcaredive.com/news/sutter-health-community-memorial-deal-california-hospitals/876434/",
-   "source": "Healthcare Dive",
-   "lane": "industry",
-   "published": "2026-12-04T16:12:32+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "9086d85e53447e41",
    "coverage": 1,
    "heat": 1,
    "dental": false
@@ -81611,21 +81628,6 @@
    "dental": false
   },
   {
-   "id": "ab7ed9d419481dd7",
-   "title": "Thermo Fisher Scientific (TMO) Stock Could Be 17% Overvalued Following FDA Clearance",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNmRxem5Jc0VFcm9uMVQ5ZTFaNXE5c3dDS214Rm42SFpBYk5DbFN5NGZib05vNHdqaDM2ekJfVFZKSG90bkp6aFBqZFlIUVlTU2dlXzR3QThLUTVyOUw1SzlmbXBudF9MWWFaY0hCUkVvd1ptcGpMS0FnR2NDSDl5c3pnaWJDeVk2bzFSYWF2ZGJvbzVfMUNMTjg1ZUdhQ0RodjVwWUllQ0FLZDgyVUZxT0djX0llekZOc3BrZzU0OUdadWVxOGdMTmFOLVpFWGRhdGRYbmVOYTJoczQzMDh3cWZIRG5JbGFlX3FZ0gHwAUFVX3lxTE5YbEhjQW94bmhRUzRwaHhnc3NlOThLSnNvaFQ2NWV0MGFydkxHX3ZMZXktYU1uQURzMzJkTEJrZ09vRnplOE9OVGFmdDYtWmtIYUZ4U1dpNVk3WFRFR25nM0s1eF93TVhmT2FzRzduVjh6Ql83R0xRZHpBb2lmQURDWXVEOTFRcERFZjllTDVRWkhtU1Bma3ljUXk4bXRhQUhCdmxVS002LTd5V1N2dFpLOWhfeVpoSW8yMGFLSzdPM3hReUpWMHZPdFd2NkE1eTVCZmFQNHQtSXM4LVhpRGRaMlMxbngtMXZuWFJtVmtrcg?oc=5",
-   "source": "Simply Wall St",
-   "lane": "regulatory",
-   "published": "2026-12-04T16:10:57+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "ab7ed9d419481dd7",
-   "coverage": 2,
-   "heat": 1,
-   "dental": false
-  },
-  {
    "id": "748f2925ce2a98af",
    "title": "Thermo Fisher Scientific (TMO) Stock Could Be 17% Overvalued Following FDA Clearance",
    "summary": "",
@@ -81635,7 +81637,7 @@
    "published": "2026-12-04T16:10:57+00:00",
    "tier": 0,
    "first_seen": "2026-12-05T00:56:57.763789+00:00",
-   "cluster": "ab7ed9d419481dd7",
+   "cluster": "748f2925ce2a98af",
    "coverage": 2,
    "heat": 1,
    "dental": false
@@ -81652,36 +81654,6 @@
    "first_seen": "2026-12-05T09:02:02.731493+00:00",
    "cluster": "d404b9762ac40e72",
    "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "e7484c0b9ab519a2",
-   "title": "SIM Acquisition Corp. I Completes $230.0 Million Initial Public Offering",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVXVDaW5SakphUUltXzJTSzMzOVpoMnRid0p4b3VDZTFjbmc4czU4ZGZQUF8yc1RaSWE5OUlCXzNuMllPS3NaeDFrYl9sMGxicG9lNXU3b1hMRGlzRDJKWk85czF6bTA0WHhmMW51QXdlVUFDLUljVHEtZXBpdHUxZTZvR3A5ekRmc2FhX3d5SUtrX2NBMy1XUVdwNkRLRHlFeWdrY2U5WVRGbGZIY2dXckRkbE1sVU0?oc=5",
-   "source": "Stock Titan",
-   "lane": "deals",
-   "published": "2026-12-04T16:09:29+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "e7484c0b9ab519a2",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "e7a4c5ee0a8a7940",
-   "title": "Weekly funding round-up! All of the European startup funding rounds we tracked this week (Nov. 30 – Dec. 04) - EU-Startups",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVmZ6YXFtUTBVcUo0VEk5NzlWbThiVTJaQm1hSk1CaVYxczNOTkRINGZrQXVWd2FyNExodVNMaURCVXU3WDBVOHpHdFIzM2RQbTVvbHd1S2xKbUMtWmE0b1dHWExfMGswOUtFT0ZUazJOcllOcV9UX2N2a3lpWGxqVGQzRUd2VmRHdTdHMDlzUXNfTjdXXzdiYXRUaV9maEp5UnBCUGlURkY4bl9GQjh6ZkI4bVB6YjQ2RkJ3d0d6RlgyWXZpS2w5YnFiNUI1TlZUazNhbg?oc=5",
-   "source": "EU-Startups",
-   "lane": "deals",
-   "published": "2026-12-04T16:08:38+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "e7a4c5ee0a8a7940",
-   "coverage": 2,
    "heat": 1,
    "dental": false
   },
@@ -81716,36 +81688,6 @@
    "dental": false
   },
   {
-   "id": "f86ffb6b029c7c64",
-   "title": "More Than 20,000 Suboxone Lawsuits Seek Compensation for Tooth Decay and Dental Damage",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPLVc2a1JRVXAwUTdYR2tPcUR2V1NOU2FDZ0VUcmxKWG5FenBwTGZQQVVzeklHdWZQUFBncVVlZVBMbUphVXRnaEJuRXFlcXd1X0NmRXc3LUlWZUE3TXY0N1NCYnlWMDVuclA5b1dGX0hheHFjcko3UUxVVElYLXphdHYxeXN3ZTJZTS13andLUVNzOW1RblRkZGNTSUFIZXV1OEVZclNoaEdDSjQ1?oc=5",
-   "source": "AboutLawsuits.com",
-   "lane": "industry",
-   "published": "2026-12-04T16:05:00+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "f86ffb6b029c7c64",
-   "coverage": 2,
-   "heat": 2,
-   "dental": true
-  },
-  {
-   "id": "68044ca73c1a1056",
-   "title": "He Will Put His $150,000 Weedkiller Settlement Toward a Lake Cabin. Medicare Already Paid His Cancer Bills, and a Letter Will Give Him 60 Days to Hand Over $40,000",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQU0d2amRmazN5WGZkTjVUR3JNbXJ0LXdXcDNWTjB1TEtWNTcxbXVIY3NUM1RSaVU3OFJ3R2VFSW5DbGNNSVUwR0M3TmJjSHl3dUxoSXhJVy0zT2hBNG5MS2pERENxaWFyeEhlZl9JbGtTS1BFZEM5bXg1TGh6aE82R2dmYUpRVl9KMFVEU1ZyR1lSem5VcmVqb1gzTS1iVGpveXdNZFJuQTVJdGlZRzJ4c2kyVEpPMHY2WFdqZjNScUtldlNzNDBqU0szNHljVkFpbXdrS3ktUkZjT2lLcnBGUWFwV3lQU0V6WGdza1paTVFPdzRwUS16ZG1FU2EzUUZCbFV0cGhORVE5REotc3FFZDhVVDFVSnVUWHEtZXpiZ2pFeHBFcHBEV1AweGR1Z1J1Wmc?oc=5",
-   "source": "24/7 Wall St.",
-   "lane": "regulatory",
-   "published": "2026-12-04T16:03:00+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "68044ca73c1a1056",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
    "id": "fad084f1469cbe91",
    "title": "DT Flossin’: Inside the Practice — Dr. Todd Snyder",
    "summary": "",
@@ -81756,36 +81698,6 @@
    "tier": 0,
    "first_seen": "2026-12-05T00:56:57.763789+00:00",
    "cluster": "fad084f1469cbe91",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "cf5ab11222a1f059",
-   "title": "The Inexorable Efficiency of Private Health Plans",
-   "summary": "By MATTHEW HOLT It really has become quite amusing that, with the rise of Medicare for All as a political potential reality because of the new Democratic majority, my LinkedIn feed has Continue reading...",
-   "url": "https://thehealthcareblog.com/blog/2026/12/04/the-inexorable-efficiency-of-private-health-plans/",
-   "source": "The Health Care Blog",
-   "lane": "takes",
-   "published": "2026-12-04T16:00:00+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "cf5ab11222a1f059",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "7bf8a2c3523770d2",
-   "title": "Centers for Medicare & Medicaid Services Proposes Return of Automatic Medicare Advantage Enrollment",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNTFDYWVGZ05iVG1WUFl4aHA2c1A3aGdZMjVhaE9lcFhRZVpBNXdMdGpybVN3b2hGNzhkYXJrTDFPSF9kZTRyQWoyRGpPQXJsajF4czd5NEpsYTZNay1ic0t2NnpyYmFGZUNtVW9LY0lORnNpeFdBby1OZEllbmFTeDRKcl95TlpvbFFGSmJ0Y2V5TUlnNzRra2FpUTQwRU1xY2l1UDU2UXhSWVBZNkJMamczTkEtRHfSAbcBQVVfeXFMUDUxQ2FlRmdOYlRtVlBZeGhwNnNQN2hnWTI1YWhPZXBYUWVaQTV3THRqcm1Td29oRjc4ZGFya0wxT0hfZGU0ckFqMkRqT0FybGoxeHM3eTRKbGE2TWstYnNLdjZ6cmJhRmVDbVVvS2NJTkZzaXhXQW8tTmRJZW5hU3g0SnJfeU5ab2xRRkpidGNleU1JZzc0a2thaVE0MEVNcWNpdVA1NlF4UllQWTZCTGpnM05BLUR3?oc=5",
-   "source": "The National Law Review",
-   "lane": "regulatory",
-   "published": "2026-12-04T15:58:58+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "7bf8a2c3523770d2",
    "coverage": 1,
    "heat": 1,
    "dental": false
@@ -81806,21 +81718,6 @@
    "dental": false
   },
   {
-   "id": "c08327192221462b",
-   "title": "Cognition Raises $3bn at $78bn Valuation",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZDVBRF8wTHhVRkJXUThJby1DZFQwMG05ekpSb1BFbzd5ZGxRVDMxQWF4MHkxamlXc255WUh4RkVUbFdFSHpEd2VYQjNtQnVpcVdVWEQyQWVrcmNCXzJvYjlEUk1HdTVsS3VyeVJBa0E3UWZpQ2lTYzhIbl9QcDJYcl96VFZ3SDg?oc=5",
-   "source": "Wisevoter",
-   "lane": "takes",
-   "published": "2026-12-04T15:55:00+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "c08327192221462b",
-   "coverage": 1,
-   "heat": 2,
-   "dental": false
-  },
-  {
    "id": "e2d400a862053fc9",
    "title": "Kedaara buys stake in Mosaic Wellness as valuation nearly doubles to Rs 7,000 crore",
    "summary": "",
@@ -81836,156 +81733,6 @@
    "dental": false
   },
   {
-   "id": "83e365d1fb430e25",
-   "title": "CMS Cuts Same-Day Visit Pay Starting January 2027",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMjNuNWkzRFZvSVQ1WkVXT1hVdktQbWxjQU1HeU1qckgySTc0SDRwZ0lORXJ5LWptdmNZQzV0Qi1JSm9Gc2szMlVsMnJJMDM5ZktfQ1NFS1ZRM2tGakFZUnkyX3NENzd2TURHUHc4UGlPUU56bkxKcUFLS1RHRUpTUTRwZVc4cUZvQ240?oc=5",
-   "source": "Wisevoter",
-   "lane": "regulatory",
-   "published": "2026-12-04T15:47:10+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "83e365d1fb430e25",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "ed0c2319c14e1619",
-   "title": "\"Next-generation insulin dosing algorithm\" is cleared, and the people who sell it are selling shares",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcWVhdFlUOGVfLWwzU2cwd2xueWZ3UmJob0k0ajFaNnBjSVBYckRmcVRQT3pEUXdOWjVjZ0ExUy1rZi1lQ01QYnktSjdhNzRKaW5sSktiMy13Y3g1SnBMWnktSVNlekN3MUs3Tmo2MXlZTzYwZ3Z1bTkzTy1SQ0ZsdTQtMWdLNWNRcGhwdUxpOE5PVGgycEVNaEN2VW9pc1hwZXRETnF5cnBFSkFFTEhEOHhJbzRWbkV4OXRaUA?oc=5",
-   "source": "Quantisnow",
-   "lane": "regulatory",
-   "published": "2026-12-04T15:44:20+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "ed0c2319c14e1619",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "da3683e38f77d269",
-   "title": "Colorado father left his daughter an unusual choice in his will; inherit his house if her rent was paid or",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxNb1duLWtpcmRjcmRxeXNwa3hFWDJXRmdTYnkwdlBjcXFpUWh0NFdDaEU2U3NYQmRScDF3UjJBc2ZBUXJ2cU5YbzYzMndNbTl0Zk55Mm5WcFpfSTF6VnVRVmZ5MzZidHpCS1lZY0E1SDJRU3NsQlR1R1B6WVpnSGVoaGpWQ2FyeTRFN2FSNXE1bENOWjQzTGVOQXBJeTloRWlYZUZFYXplM2ZLdmxVaFJoMWpPSUZ3WEp5NEE5Z1VhbFJPOS1QLXp5UW9MSnZkNHM5WjVfX2JnbGpsOVlSVW5NQkpVUHhVbUNIN0ZrY0dQVGY5OThKblNSa29ySllWMVR2RTV4MWQtejVmOV9uS1RFaDFoVHk0cWh6VW5yUFBkQ1BPcXBfdmZDc2lWamFfbUxHamZ1Z3pnaldvWGFWa1JlWlh0V2FSNWlBVl9kQ2wxWkc5bzUtMlZaVmFLVXVUUVdhSzU0VDVuRzVPNm1BWlNjb19od1JzanNtU1pEblhzNm43RWEyT25nRnF6anVvYmlX0gGWA0FVX3lxTE9zV1FodU9Ub1B2QmRlOVlGTndTbUUwQ0pNRFZzd3kzcXFQQWFiSmFENmlCRURQd3Vnc1VxLUJSV1ROVWxUQnlhTnRnbHJROVJpZzRqazVuMG93TzdIUjB5M0JhaUFiRGZ0b1hRd2ZzMlpBWkt6Y0NzQWk3V0l1c252OU5ZVXpsTnZFQVFDOG54ZVg2OTkyeGpZQnVUM3liSWFqNFl6RktXaXZzNFpEeUs0Q2FUZ2xrTDE4UlliU0YxTGVRVW5SbG9qWjdWWFByc3BaRVVlaEdQRmd4VWtsUFhNaVRRNEZseTZ5blhXcmVyaG90ZTZSTGZBQnF4cXM3ODl3cm1jUWJMVjY5YWNXbGE0V3JpTEVZTk5QemNYMGszMGt5SWkzdGQ1WlB2a0trc0V4aC1sUExzSmo2czI3Yk5XRUlGVEJiRGRsMW9hdjVQOVlvdzN6bUEyS0szOEFWQ2N6RzJKeE1PWEgzRlhTVkdhWVZLd1doakxGdmEyY3JWLThuS2dXVmU3RTQzdDJpaXFaS1RaMXc?oc=5",
-   "source": "The Economic Times",
-   "lane": "regulatory",
-   "published": "2026-12-04T15:40:27+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "da3683e38f77d269",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "0cb55e99005707ab",
-   "title": "JeYou Pharmaceutical Technology Raises $255 Million in Series B Funding",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNkNwT1Zpem8zSmNsTmxfZ1lmcDJsdk9XYnpRUDZJY3NJWmFWMmJNTXpfWHlyNUdRTmZla0pzanZFQXg5eGU0N1l2M1NmYXFtbThXZlVMRGdSYU1hUy1OUlRGMi1ZT1c4MW5OVXFpMGg2OE8xYjNmcDd2Sl8zVlAxcFJ4bS1ZLTRjQVBCUHREemt4Q2JlaUNkTmxvaDhadG8?oc=5",
-   "source": "GeneOnline",
-   "lane": "deals",
-   "published": "2026-12-04T15:33:41+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "0cb55e99005707ab",
-   "coverage": 1,
-   "heat": 2,
-   "dental": false
-  },
-  {
-   "id": "e31249941c58965b",
-   "title": "FBI Most Wanted fugitive returned to Houston in $142M Medicare fraud case",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZW0xd2NTRHRpXzVvc1l5U3ZfT3ktQkNrejRUSGF6T2hiMGUwTG5WWXJtNzdHMjM1VXBQNncwOEV3WjU1OGRpTzZpSi1JMFkya1ZaOEFfVWZNRlpEWUJQQ2N2MGl5NHJWbHNfYlhiNjg1eTBIOXhuSWNjNTRUSkp1OXdSNEhqdXBwdXZtblVGN190SEIybDZXTA?oc=5",
-   "source": "MLQ.ai",
-   "lane": "regulatory",
-   "published": "2026-12-04T15:21:59+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "e31249941c58965b",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "e047c7ec21eef432",
-   "title": "Trump super PAC spent $471M on bruising midterms",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XTDNwNFVWSENWd3c0TXBJTjdUa3BBcDRlRk5VeGpZSk5FQlhlV19UT2R1alVRZWhxWTR5cjE4ekFkWWd3cndLS05VZ3Z3SGQwRVktbEdRVGNrVzhsNXNFRVBYRC0zdnFaMXNyZ3Z6a2h6aHAzT3fSAXZBVV95cUxNV0wzcDRVVkhDVnd3NE1wSU43VGtwQXA0ZUZOVXhqWUpORUJYZVdfVE9kdWpVUWVocVk0eXIxOHpBZFlnd3J3S0tOVWd2d0hkMEVZLWxHUVRja1c4bDVzRUVQWEQtM3ZxWjFzcmd2emtoemhwM093?oc=5",
-   "source": "The Hill",
-   "lane": "takes",
-   "published": "2026-12-04T15:17:38+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "e047c7ec21eef432",
-   "coverage": 1,
-   "heat": 2,
-   "dental": false
-  },
-  {
-   "id": "3864c4e8d4dc1493",
-   "title": "The math is getting harder for investor-owned ACOs",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcG9OTXFwb2J6TjBOX294Z3FoMENHdHRkSXJGd21ocjJQWFl6Y0Ftdk5wRWxsR2JCTFVCVGhtN3k2R1VsdnNoQUlyVERYcTgyY1RKYnZfem1zWTJBcXBiakZld250dGc3X3JOdlZ4alFjMmxnNnN5OXI0cmNnbWduNF9vVDNSRUw2cjdRNURpc2VYUQ?oc=5",
-   "source": "Medical Economics",
-   "lane": "regulatory",
-   "published": "2026-12-04T15:16:36+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "3864c4e8d4dc1493",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "734550fc5a84ba36",
-   "title": "Repealing Big Beautiful Bill’s healthcare provisions would cost $2T, conservative think tank warns",
-   "summary": "Democrats want to undo the reconciliation law's healthcare provisions. But the Paragon Health Institute says a repeal would balloon federal spending, hike up premiums and benefit powerful hospitals and insurers.",
-   "url": "https://www.healthcaredive.com/news/repealing-big-beautiful-bills-healthcare-provisions-would-cost-2t-conser/876418/",
-   "source": "Healthcare Dive",
-   "lane": "industry",
-   "published": "2026-12-04T15:02:34+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "734550fc5a84ba36",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "ddee33a9d731c65a",
-   "title": "Details about gene therapy death raise questions about brain-targeting approach",
-   "summary": "Last year, a promising new technology for delivering genes into the brain through a simple blood infusion led to a young child’s death. The therapy, developed by Capsida Biotherapeutics, was the first in a coming ...",
-   "url": "https://endpoints.news/details-about-gene-therapy-death-raise-questions-about-brain-targeting-approach/",
-   "source": "Endpoints News",
-   "lane": "industry",
-   "published": "2026-12-04T15:00:10+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "ddee33a9d731c65a",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "72598051b66ae528",
-   "title": "Vodafone Idea lets spectrum lapse in four circles, secures three-month extension for 22 MHz in four others",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNSTQtdFlXTUlCdTJLNTRHUkIyRlUxUTZQTW50M2R4b0R6SkNCRWZxR3dlVXFvb3BlM01IU3VVcXBhTFByWE1vbnhROXFrbmNRZ2RUV21GSnU3LUlONVA5YXdYNTJjeEM3cjVqVE56TGlYY0c5akNKaW5pSnhRUkFrRGE2WjJhRlV2WU05M1FpQjNpdUx2cnJJeWFhUm4yLXdsa3BUZlhTUFdjekxNeUdxbGNabmNSNy1BZnFzc1NvdUw0X29fZnBFTXhFYUl4VGxQMDF6bWVZaXZuMzNISVlGNEFWbk1ZdWFuN0JXdlFESTAyaHkxZzZpSWV5Ung3eFBSMXZSSG9RcnNUZFpyVW8xaWxxSDBqU2430gGeAkFVX3lxTE1ERWpJTWpzcTlSQ3FBVWhDU1RhX1R1ZFpVSkN0THQ4NTFsYm9UWkxJWlFyT04xdkZCRUFCZ2NuMGgxYTZ1UXFEUGhiZmowUFVLV2lpZVR2a1ZONzNBUFZTMlZZb21jWWxWbUxacmdLVzJQVHhqTGVKZFVzbEFhc3RxSkNmRVFmM3lZbnZmUGJZNFhXR1Rnd3lOeUdRTmhJckZEcTI5UlZZUmM3TVBZWnp3b3J2SHRucWM4bDdDRG5MRXY0UzVrX2V0emtSR1NJbjFJUGt1SnZ2M1RhLWU3U3VSeXRPcWk3SV9DZnNBdDVlTlo0QkRNNTdJb1ZRRzRwWU9wNXE0QXh3ZnRXM1JkM3hHN29QbHdUd2U0enlLTGc?oc=5",
-   "source": "The Economic Times",
-   "lane": "regulatory",
-   "published": "2026-12-04T14:59:56+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "72598051b66ae528",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
    "id": "b73c511ab233585f",
    "title": "Investors Chase Monomark Engineering as IPO Market Turns Selective",
    "summary": "",
@@ -81996,66 +81743,6 @@
    "tier": 0,
    "first_seen": "2026-12-05T09:02:02.731493+00:00",
    "cluster": "b73c511ab233585f",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "bef40a5c145464b0",
-   "title": "Roche probes 'potential' cyber incident; Arrowhead provides Ph1/2a obesity data",
-   "summary": "Plus, news about Johnson & Johnson, Incyte and Heron Therapeutics. Roche's 'potential' cybersecurity incident: The drugmaker activated its incident response protocols as part of its standard processes, a spokesperson told Endpoints News. \"We are actively ...",
-   "url": "https://endpoints.news/roche-probes-potential-cyber-incident-arrowhead-provides-ph1-2a-obesity-data/",
-   "source": "Endpoints News",
-   "lane": "industry",
-   "published": "2026-12-04T14:57:14+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "bef40a5c145464b0",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "1c388fc924e7ed7e",
-   "title": "A New York divorce ruling gave a husband the option to buy his wife's half of their Florida property for",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxOSG03dHFrblN3TEZacUNFNl8wMmJub1NQMEpLMjYyNGlaaUt3QWxldFZ0TDREMmFrUjkzWFE3RmdnbHFMalpOSWl2QjNQQzBuQjNEdGFwNUEyQmxpZHJ6TW8wNUpERkw5UlRWQ2tjaXlneHExYmZUcmR4NVQ0ZXdMLWZXY3QwSjN0ejVET0lsdDZleXRiY1RDbTh0bnUtdUNkV3ZNZ2NUdUR6Vl9CbERvOXNNcGFrRDFtaFpaUWhrSVpsS3g3M2VVOHZYQ3k2aGowUXVkN3hrZ1oyWllINF9idXBkR3NHVm82VW9Ub2ZNUlpKZzJSWnN6aThJb2QtNGhRSWZHekpSdnl5OVhhMEFFZWx3VEpiX2dqcHFWaVVlZUZYR1B3RkJDZkEyMlhoa2NaZWlseHp6LXdvT2ZKR0hFb3h6RW94S0Y5NWMyRjZpR29lSTdVMzk0SzJFdG9uWVJrZ0wtLUFRRVQ1WHRkTTVfeGFuTFJCSVB1SlBmaDROckVFNHZaM2FBR3Ryb1pSMVF5SGtJcVRiSdIBnANBVV95cUxQWGhNcFVZRzhNdVA0VXpBOWE5VC0xb0hMVUdhNVpSTU15Uy1XRTlLQm5Uenh3U1c2RjE0LVc3NkVHbHZodVRnOGRVdkh5TVpBblBnTDVnVlp0c005bk9NMWJxcko0M0EtbllaeUlzV2ZGQjMxVzlFREhmNlF2T3E5dTBQcjhicm9QVWM3b19NYkRlNGZsMTY4eC13SHh4NFNlREdrYnBoeG5RU080WDFFUEhXMXh6Rkx1Rm1RUjA2bi01N3YyYnBmMWg1QVNyVHdkYUZpOGw0Q3NPSnFvOTJna1Fib3JtQUFfdmlCU2k3NGFQcEcxcG53OS1Ra0VMZUhkVzRWMEhPa0VXTEVlTzliR3YtLTk4U0Q1dG0wTWpnYUtFT3dTRDE5NHNRQXJGUDRsYWV1am1sYkJfTzBxNWNoOVZZVlRIc2s4aWh4aWJLenVubFpEMWhrWEd0R0t0TWRVaXM5bTZ5R2k4OWwzeU1feThKR1YwMEZWTl9WdGlMcHdpa1ZxYUJaU1hMd1otemFyaWhuT3pLOU14a1pq?oc=5",
-   "source": "The Times of India",
-   "lane": "regulatory",
-   "published": "2026-12-04T14:57:00+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "1c388fc924e7ed7e",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "ee53f5d551cf9e08",
-   "title": "Synergy Dental Partners Acquires Unified Smiles",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNN1ZvUnlnb20wY1BESDVlekU5WnR4a1E3Z0pJb0ZhaGxWRkxZQ3lrbnFEYUhYUnZWRUpQSUhLVU44RXlral9fZWJWdmJjZFJGT1ZNeVJYNjdGaEc5d0dlRUhaM3Nna1p0UWZTeS1McUlRd1JTRnVLSVl1dm11MU5xWlNyeXhDdw?oc=5",
-   "source": "Dentistry Today",
-   "lane": "deals",
-   "published": "2026-12-04T14:55:23+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "ee53f5d551cf9e08",
-   "coverage": 1,
-   "heat": 1,
-   "dental": true
-  },
-  {
-   "id": "76820205aa61c4bc",
-   "title": "Insilico Medicine and Hansa Biopharma Launch AI Enzyme Discovery Collaboration",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRlE5R2RDLXdHLUh6VnUzd3NOVkRiRXhYbGJkVlhtVGRPMzg4TERoRFI3M2lQbWlZaW9VYThYXzNPMzYyeFo1RkRwRnpQMnp2bko1Z2xKTUNjOUt5WWw0bWJ1SWVsRnZ3UEZmcHF0dlJyQVhsbS0xb2U0NFhiWUdDZVYwaUhIakxHZm1XTXI1czFldzlTZFltLUhLbw?oc=5",
-   "source": "PharmExec.com",
-   "lane": "regulatory",
-   "published": "2026-12-04T14:53:12+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "76820205aa61c4bc",
    "coverage": 1,
    "heat": 1,
    "dental": false
@@ -82091,36 +81778,6 @@
    "dental": false
   },
   {
-   "id": "87d080744cc01adb",
-   "title": "Access, Coverage, and Patient Experience: Telehealth Predictions for 2027",
-   "summary": "In order to stay on pace with that predicted growth, here are four things that will likely be emphasized in 2027 The post Access, Coverage, and Patient Experience: Telehealth Predictions for 2027 appeared first on MedCity News .",
-   "url": "https://medcitynews.com/2026/12/access-coverage-and-patient-experience-telehealth-predictions-for-2027/",
-   "source": "MedCity News",
-   "lane": "industry",
-   "published": "2026-12-04T14:38:00+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "87d080744cc01adb",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "f05b480a68135c83",
-   "title": "STAT+: Pharmalittle: We’re reading about a cyberattack at Roche, FDA scrutiny of mRNA vaccines, and more",
-   "summary": "Roche activated its incident response procedures after the company became the latest firm to be ‌hit by a possible cyberattack",
-   "url": "https://www.statnews.com/pharmalot/2026/12/04/roche-cyberattack-fda-scrutiny-of-mrna-vaccines/?utm_campaign=rss",
-   "source": "STAT",
-   "lane": "regulatory",
-   "published": "2026-12-04T14:32:20+00:00",
-   "tier": 1,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "f05b480a68135c83",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
    "id": "6c9472be7cde58e5",
    "title": "Dental assistant surrenders license after using patients’ credit card information",
    "summary": "",
@@ -82149,36 +81806,6 @@
    "coverage": 1,
    "heat": 1,
    "dental": false
-  },
-  {
-   "id": "606335974908d04b",
-   "title": "One Park Financial Helps Business Owners Across the U.S. Close Out the Year with Funding for the Holiday Season",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTHlFQUI2YldfWlJ2QkJUQ21nMG8xS2NwSWh6bzdEcWJTQ1RXN19kQjJrS3RHWU0zTTVVRHRnVlotVFdVSlg3MC05a2lnUElEb0E5M1hXUVg5ZVYyRERneVYwQXVWX05WN3FHdlhjdWhIRDNoaWZnZlZpVHpsTHpsSF80SUYyZWJ0UFY2NWtZY0wyNVQ1cWVSQzJpT1hTeEtYYXg4OGpkZ25iMmRPemJ0TGdmUVFvTVlwd2lEbzloTGRRYlpEQktnZTgwSGh5eVBS?oc=5",
-   "source": "TechBullion",
-   "lane": "deals",
-   "published": "2026-12-04T14:28:40+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "606335974908d04b",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "f0806f03ad658ba5",
-   "title": "Sadler Dental Care Sold to New Owners in Glasgow",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOXM0b1pZRnFpZmVhOGlSaWNVeGhoUEpQdVlxRDRmMVY1ckQtZ3hJanhKOWF4ZnNFLXg4Q25aRXhfRTFZUUpYai1xOEdjVmRjdFdvR0JGa3lQXzFuU3piTEdKS3l0TGQwdUFBU2JGaHlxR2pDelQydEJRQmpIbXNZd2o3dEdVUGc?oc=5",
-   "source": "Dentistry Today",
-   "lane": "industry",
-   "published": "2026-12-04T14:27:42+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "f0806f03ad658ba5",
-   "coverage": 1,
-   "heat": 1,
-   "dental": true
   },
   {
    "id": "55910272a0584b66",
@@ -82211,36 +81838,6 @@
    "dental": false
   },
   {
-   "id": "e685a2ba8f8801c2",
-   "title": "Good Digital Procurement Requires an Informed Customer",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMjdqcDM1SkJwM1Etc1BzWm9HeTByNjBxUWxFVUw0cXFDWWkxd2phRHpFUVl3ZGEwSkhsNFFvM2R6TFM5NTVYcWUxR1Z1VzQtaERFSERENHFXLThoNlNmQm13UUkwSjZRV0RFdUN0VjhVN0pKMHF5NWRxNU5QbXhYSl83eG5XR1YwdDBzZEV3?oc=5",
-   "source": "Business News Wales",
-   "lane": "regulatory",
-   "published": "2026-12-04T14:12:56+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "e685a2ba8f8801c2",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "fc901dd881887688",
-   "title": "Google deepens clinical AI push with new open model for developers",
-   "summary": "Google has launched MedGemma 2, an open health AI model trained to parse electronic health records and medical literature for developers building clinical tools.",
-   "url": "https://www.biopharmadive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876399/",
-   "source": "BioPharma Dive",
-   "lane": "industry",
-   "published": "2026-12-04T14:10:00+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "fc901dd881887688",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
    "id": "c74448d790f40933",
    "title": "Integris Medtech bets on acquisitions, in-house R&D to strengthen medical technology business",
    "summary": "",
@@ -82256,36 +81853,6 @@
    "dental": false
   },
   {
-   "id": "df9db52e4d9bdf0f",
-   "title": "Episource - Medicare Risk Adjustment",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBPQ3hMdThCUGg0dFlNU1BRNWQ1VUpNSmFGSVprWHhMVnJUQ3dPbWxQT19LNWNTRmNWc01GejFZZUYxX3M?oc=5",
-   "source": "yespress.io",
-   "lane": "regulatory",
-   "published": "2026-12-04T14:06:58+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "df9db52e4d9bdf0f",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "d2034d3be67f4e91",
-   "title": "InCred Holdings sets IPO band at ₹123-130; Veritas Finance at ₹333-351",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPeE8xQ0xwa19MTzBNU2pUUnJSUm5TTFVYLTBRMFEtM3JRWGloUU1DYmFRQnJaRGRmVWdNLU10NkFMQzlKbFFDUkFYaDZMWXRFUmluZTZVcUxNNkotQU5GMW1vQzNXWWtZeWl6VkN0ajhnSGQxUjVER21waWU1aS1EVnZhb0twcVJwZmIwQ0k0eWFjM0lDYXBBODZySVlWdlF2Z1Y0TTZqc1Jfb2pmUS1NdTRoYklxMG5pSE1XejBIQ194MXJjbWNTdUN4eWVuWXRLaWk00gHTAUFVX3lxTE94TzFDTHBrX0xPME1TalRSclJSblNMVVgtMFEwUS0zclFYaWhRTUNiYVFCclpEZGZVZ00tTXQ2QUxDOUpsUUNSQVhoNkxZdEVSaW5lNlVxTE02Si1BTkYxbW9DM1dZa1l5aXpWQ3RqOGdIZDFSNURHbXBpZTVpLURWdmFvS3BxUnBmYjBDSTR5YWMzSUNhcEE4NnJJWVZ2UXZnVjRNNmpzUl9vamZRLU11NGhiSXEwbmlITVd6MEhDX3gxcmNtY1N1Q3h5ZW5ZdEtpaTQ?oc=5",
-   "source": "Business Standard",
-   "lane": "deals",
-   "published": "2026-12-04T14:05:09+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "1360a8522b7e6120",
-   "coverage": 2,
-   "heat": 1,
-   "dental": false
-  },
-  {
    "id": "304dad59ab3f01aa",
    "title": "Kenyan Startup Neural Labs Africa Wins $15,000 Meta Prize in Istanbul",
    "summary": "",
@@ -82295,8 +81862,8 @@
    "published": "2026-12-04T14:04:12+00:00",
    "tier": 0,
    "first_seen": "2026-12-05T09:02:02.731493+00:00",
-   "cluster": "2bddc3b533004baa",
-   "coverage": 2,
+   "cluster": "304dad59ab3f01aa",
+   "coverage": 1,
    "heat": 1,
    "dental": false
   },
@@ -82331,21 +81898,6 @@
    "dental": false
   },
   {
-   "id": "60e7acad5b7a79b5",
-   "title": "Peak Dental Services Names First Chief Medical Officer",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORXlDemt1TkJjNm8tcXNzMXM5cC0wRzlLZ2pVcmU3NGpvQmpoNTlrUVVGX2NqY1NadnktX0diUVR4ZElCTXUwb1JZdExmbWc5MGI0MHY1T2JYQ1YyNThUS3U1TGtSMEVYd0VURjBEdGtaRnprTm5KdU9zTDRkTDFVV1V2LUtrTXYwMVNSaWhlOA?oc=5",
-   "source": "Dentistry Today",
-   "lane": "industry",
-   "published": "2026-12-04T13:53:10+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "60e7acad5b7a79b5",
-   "coverage": 1,
-   "heat": 2,
-   "dental": true
-  },
-  {
    "id": "a332988a0ba2212c",
    "title": "Hansa turns to Insilico for AI-designed enzymes after Cradle deal",
    "summary": "",
@@ -82356,36 +81908,6 @@
    "tier": 0,
    "first_seen": "2026-12-05T00:56:57.763789+00:00",
    "cluster": "a332988a0ba2212c",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "5f6b0264c089c7ba",
-   "title": "Kenya News Agency - KNA. . President William Samoei Ruto: Beginning January 2027, we will strengthen the digital tracking and tracing of medicines across the pharmaceutical supply chain.",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRmJCb1VzNXV0OXo5UkQ1ejlzVGxqTC1lcXdyVzdmREJ6V3lqekRMSjZjNWNtT2dNTFNRRDNkcTFBamNFdzRaaEpQd2Ywb2hQWGlSalNuWkNiZ1ByRmNLUWJLckVacnVMQVdXZTJrNDg1VFY5c0U3TzExY01vWG0zNkZxLTRjVWxWWjhxcElXWlp2MHhGbmRvYWt3NXFCdmRGb0hWY2lMOUNqZjlPRHlzUlJ4bEJub1VJbHFYM1RGNmdvQnd6UzRSRVBuNHl1YTZYU0ZzV3BicHg2NFpBTWUw?oc=5",
-   "source": "Facebook",
-   "lane": "deals",
-   "published": "2026-12-04T13:48:32+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "5f6b0264c089c7ba",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "54708014e8d24def",
-   "title": "3 Utility Dividend Stocks That Don’t Need an AI Boom to Keep Growing Their Payouts",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMldhb3F3NjdCMTd4SlVEcDZJdHhQemZjQ0tuUDR0VWZXU2plalpaSDdsU3ZFNlNwcFBhWVlhcGlwMTMzSTI4MTJSbGRuSzZYSmExMlRoWTZFT1R1M1VKaXg4NDg0LURNUDNyaGFKSWR5akJiQzVQM0QzS3Y3aTJHeWt3OEJlOEFpSWJYZ3pEeFhkaVo0bUpVWHM3ZmNtVVFfOEdGT24zZ2hNdEFUdVBYb1RjMXFxTlF1SWtFczVicm1CSWM?oc=5",
-   "source": "24/7 Wall St.",
-   "lane": "regulatory",
-   "published": "2026-12-04T13:48:00+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "54708014e8d24def",
    "coverage": 1,
    "heat": 1,
    "dental": false
@@ -82406,66 +81928,6 @@
    "dental": false
   },
   {
-   "id": "411b5646f421b64e",
-   "title": "Humana, Ochsner partner on AI prior authorization pilot",
-   "summary": "The pilot uses artificial intelligence to largely automate the preapproval request process. Humana is already talking with other systems interested in the tech.",
-   "url": "https://www.healthcaredive.com/news/humana-ochsner-ai-prior-authorization-pilot/876397/",
-   "source": "Healthcare Dive",
-   "lane": "industry",
-   "published": "2026-12-04T13:35:57+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "411b5646f421b64e",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "6fdbbd87f73e8797",
-   "title": "Fabric Acquires PlushCare to Expand AI-Enabled Virtual Primary Care Platform",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOEJodm83LTVBbm9TelM0cW1RMWM2X1ROU1R4UVBEUi1UYnNjNXNuVzNBOFFCRGtGMkFHU25XQ3lqNTRlUVVNWVRfZ0tUUldEdnJIOGtNb0pfdTk4UEpybzdMdmJGZGE2ZlZSQnl5YkJtc3dtMk5DRTFkLUpKeUc0eF9xMWx4OFhRSWx0X3VveWRiaFVkRkR0Z25iNF9WWGxWaEljMEs5SmFMT2o0YUdJYms1MFFEdw?oc=5",
-   "source": "citybiz",
-   "lane": "deals",
-   "published": "2026-12-04T13:35:56+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "6fdbbd87f73e8797",
-   "coverage": 3,
-   "heat": 2,
-   "dental": false
-  },
-  {
-   "id": "612d6ae154c1a258",
-   "title": "‘Our partners need help’: Why Blackstone is bankrolling Big Pharmas’ R&D budgets",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTWUtY0JlU0NiYzZwM3BxYngzVkR5U2ZZVEtuTGJwUVJsa3QzWkhXbWF6OTFnY19KUDlzOWxwbDZjMy12TVhnTm1GbDM4U2htdmtiUzI1bWpmZWpNRXZpb1NKNHVqcEZOeHNYd0RhclQ3eXcwZDVwM3NxT2g2elByNDZRX1JjMjdZLURWZmRNaWUwblVfUUZrc1NrSkhLZ2lrVm1JRE4zcGRkU0QtbzBj?oc=5",
-   "source": "Fierce Biotech",
-   "lane": "deals",
-   "published": "2026-12-04T13:30:00+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "612d6ae154c1a258",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "5a2480c31c52de7c",
-   "title": "Venrock Partners: UnitedHealth hits an all-time high, and 9 more healthcare predictions for 2027",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPLVRlUXVUWnBZVlplU2NvWC1LUEtZRktjT1Q2Wl9vTm5QVHBtWUplMGNJbzZ4eWdjNU9SWU1QUDZtU2VzN2lmR3U4LVBFQzRuTFFDeWg3T1ByWVRRVFJSaUF4MkNTeW82UzNla051NUREd2pjR1RxRmlUcmZUSFNNZm5ENm5HT25XeWJTeWRTR1M0ck9lU2szM0R5ZXQ?oc=5",
-   "source": "Fortune",
-   "lane": "regulatory",
-   "published": "2026-12-04T13:30:00+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "5a2480c31c52de7c",
-   "coverage": 2,
-   "heat": 2,
-   "dental": false
-  },
-  {
    "id": "88b5e6d230adfdbb",
    "title": "Here's How Agilon Health's ACO Success Supports Growth",
    "summary": "",
@@ -82478,21 +81940,6 @@
    "cluster": "88b5e6d230adfdbb",
    "coverage": 1,
    "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "16ee1c99fca7debe",
-   "title": "Baseten raises $3B at $30B, now worth nearly twice rival Fireworks AI",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd3BGSU53ZDVPemRjaHVGbk9BYW81dDc2OUs4TXdqMkRKZHlJZkxXckk5MzJNUlFwTUlXUno3cTY0cG9Ybnl5UFJIdnZtV0FxRF9IQkRxcmlGYWQ5c3VnS09TRmd0NWNoS1BCNndBZzJLSkRPNmdXLUlMT3dvcmU0UUtoenRJeXczQ0tnbTgxNml5OU9QLVQ3c2l6QQ?oc=5",
-   "source": "Tech Funding News",
-   "lane": "deals",
-   "published": "2026-12-04T13:25:35+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "16ee1c99fca7debe",
-   "coverage": 1,
-   "heat": 3,
    "dental": false
   },
   {
@@ -82541,36 +81988,6 @@
    "dental": false
   },
   {
-   "id": "990e9ae6374a84fd",
-   "title": "Venus Remedies Secures Government PRIP Support For VRP-034 Clinical Development",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeEphSEVqaE00VnRlaElzRENwZ2E2bWdZMi1JY3VqbTZQMEtJc3l0WmxkOGlLYWJsT0ttLWh0MnNBXy1IZGhaSjlSR3oxb3Q1VW1QZ3djVHBvSzk4ZnZ1bFhZMjdPYjRWYW1UZ240UE9GQ000ZHNmeEFjakRrS0VXMEw1bnBKZmZTbmFFeEhxdkpFZ1UzLWVjWmNEa0xKc0hYY3V3bEFXM2s?oc=5",
-   "source": "Sahi",
-   "lane": "deals",
-   "published": "2026-12-04T13:10:39+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "b2d261f848eb115b",
-   "coverage": 2,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "3de7fd46c22184cb",
-   "title": "Robotics Startups Draw $28 Billion in 2025",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcFhlM214TmZHQTVxNmlNX3QwYkdRQVZVUHdvbGd4SjNjUGNwbllkc08wbTZiTUcySGt5WXdVbkl6WDJuZzY3SE9yTGs3THMteFBKNm1zaHVPMklhV1ZhRkgtLVh2bjFVeGg5ZFB4b3pPTnltSmpxdkxJS05sWnRfdU5JLUpGZw?oc=5",
-   "source": "Wisevoter",
-   "lane": "takes",
-   "published": "2026-12-04T13:05:00+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "3de7fd46c22184cb",
-   "coverage": 1,
-   "heat": 2,
-   "dental": false
-  },
-  {
    "id": "0424f8f9108392d7",
    "title": "Estonian dentists urge careful consideration regarding dental work in Turkey",
    "summary": "",
@@ -82581,21 +81998,6 @@
    "tier": 0,
    "first_seen": "2026-12-05T00:56:57.763789+00:00",
    "cluster": "0424f8f9108392d7",
-   "coverage": 1,
-   "heat": 1,
-   "dental": true
-  },
-  {
-   "id": "4abe2e92d5eb3f0f",
-   "title": "PADICAN children's dental scheme: practices can only turn away patients above 300 children",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcmxkY1d0YTR6TTcxTlRiTkU1Vmo2NlBWai1IM01NNElvVnMwM01yd2Y5NkhFX0lrOFBxLXIxeXVqN3duS1hMSE9LdkJYYldhVE96ZlVJZVZyT2dZNE85SjVjTGFpdkZ1bjdYcDhXZkxMalp0SjZHOEdTanJIdnhDMHNpcmZhRG50T3RqSTFYM1BZaU5vOVBGQXl2ZXFuaWlTTVhHdHRXOG5sR1E2d21HM3VDOFNDQ3c4Y2Y1d3h1RDVwZ2kzdlN2SXotN0dpdVBNWXJUQUdfbVlwS3NwaEsw?oc=5",
-   "source": "Teneriffa News",
-   "lane": "industry",
-   "published": "2026-12-04T13:00:48+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "4abe2e92d5eb3f0f",
    "coverage": 1,
    "heat": 1,
    "dental": true
@@ -82616,36 +82018,6 @@
    "dental": false
   },
   {
-   "id": "0109c50a71f26ca2",
-   "title": "Fabric Acquires PlushCare to Accelerate Its Physician-Led, AI-Native Care Model",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORlpqU2N2UkZ2MENNSEVpUG4zZDQ4QWgzc2F6TWhyR3dBck96RE5KY1VmSWJtcjRZSmxad1VyTVRSOXYtTlhqOG1NN2M4aVBPMTI5Qk9Vak92c1pqSlAzNklhZ3JDci1uYVN2b2p0WWpXa2UyZkE2clpmdzI2Y3JoUDhyWFpxcE94WGtjcWlvVXVPaldiWkYwek1McmJKeFVhaTZwWFRDUFJVREU?oc=5",
-   "source": "Yahoo Finance",
-   "lane": "deals",
-   "published": "2026-12-04T13:00:00+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "0109c50a71f26ca2",
-   "coverage": 3,
-   "heat": 2,
-   "dental": false
-  },
-  {
-   "id": "9eefe6594b2d3289",
-   "title": "Integris Medtech IPO: the profit is smaller than it looks",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOTlHZnhqVkFnRlV4NWZHcnF1bjRvVE9IWnFEUmRuVXRfOTNWbnFUMXYtQ3hpeExZQVFONnRkVnRUb1pkR1JPLVZ4cWJZeXVqZXA0enc0N0xOSnhDZzRMTjJwbWxsOFdVZndiWkp0YlZfYlBUNGw0U3hFZzFiYjh0eUxidWJNZw?oc=5",
-   "source": "Value Research",
-   "lane": "deals",
-   "published": "2026-12-04T12:57:30+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "9eefe6594b2d3289",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
    "id": "7b7fb88ba73f4978",
    "title": "Cantor Fitzgerald initiated coverage on SpyGlass Pharma with a new price target",
    "summary": "",
@@ -82656,36 +82028,6 @@
    "tier": 0,
    "first_seen": "2026-12-05T09:02:02.731493+00:00",
    "cluster": "7b7fb88ba73f4978",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "ad3a0a39d1bac1f7",
-   "title": "Unlocking Patient Insights With Predictive AI",
-   "summary": "[Sponsored] In an interview at HLTH, Dyania Health Founder and CEO Eirini Schlosser offered examples such as predicting when patients need aortic valves replaced. She also discussed collaborations with Nvidia and Cleveland Clinic. The post Unlocking Patient Insights With Predictive AI appeared first on MedCity News .",
-   "url": "https://medcitynews.com/2026/12/unlocking-patient-insights-with-predictive-ai/",
-   "source": "MedCity News",
-   "lane": "industry",
-   "published": "2026-12-04T12:50:00+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "ad3a0a39d1bac1f7",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "d77cc84d65df0894",
-   "title": "Vaxcyte data sparks investor angst; Ardelyx cuts staff",
-   "summary": "New results indicated Pfizer’s next-generation pneumococcal vaccine might have an edge over Vaxcyte’s in infants. Elsewhere, Incyte is eyeing a label expansion and GSK is testing whether Shingrix might protect heart health.",
-   "url": "https://www.biopharmadive.com/news/vaxcyte-infant-ardelyx-layoffs-gsk-shingrix-incyte-ozempic/876220/",
-   "source": "BioPharma Dive",
-   "lane": "industry",
-   "published": "2026-12-04T12:41:00+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "d77cc84d65df0894",
    "coverage": 1,
    "heat": 1,
    "dental": false
@@ -82715,22 +82057,7 @@
    "published": "2026-12-04T12:33:20+00:00",
    "tier": 0,
    "first_seen": "2026-12-05T00:56:57.763789+00:00",
-   "cluster": "8caa37175d637f91",
-   "coverage": 1,
-   "heat": 1,
-   "dental": true
-  },
-  {
-   "id": "8caa37175d637f91",
-   "title": "The Links Between Menopause and Declining Oral Health",
-   "summary": "[Sponsored] Theresa Wang, Lead Prosthodontist and Multi-Center Owner with ClearChoice Dental Implant Centers, and Aspen Dental Comprehensive Dentist and Practice Owner Whitney White, DDS, talked about how oral health changes as women age at the HLTH conference with Marissa Plescia, MedCity News Reporter. The post The…",
-   "url": "https://medcitynews.com/2026/12/the-links-between-menopause-and-declining-oral-health/",
-   "source": "MedCity News",
-   "lane": "industry",
-   "published": "2026-12-04T12:30:00+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "8caa37175d637f91",
+   "cluster": "a950b8fab3c71137",
    "coverage": 1,
    "heat": 1,
    "dental": true
@@ -82760,38 +82087,8 @@
    "published": "2026-12-04T12:26:48+00:00",
    "tier": 0,
    "first_seen": "2026-12-05T09:02:02.731493+00:00",
-   "cluster": "a10ac854e5cf3f4b",
-   "coverage": 6,
-   "heat": 2,
-   "dental": false
-  },
-  {
-   "id": "1f74296936787584",
-   "title": "Shukra Medtech to Raise Rs 526.50 Cr from Promoter Entity",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPN3J6LW5xbmxnd0swX3pnRF9NbGJvazF1Y1l2ZGpfb0VZaW91NzNnVXhXcExUZ200TWxMSnhzQU5qcnhLTXRXZnNubkdQRmpmTXYzMDBxSC0zUDJXa0hXdTdBMHAyc0pUOGFJSEJITDJrdmpoUGxaNFlyS290M1hmVkpHdHVtQk9wYU0zZ0JtRTlReWVoRFV4TGNRSU9GMHZEX1lBN3NmY3l1bHBacWfSAbMBQVVfeXFMTmI4dUdHQW9DZ3hvZ21LanVVSU1Rb25XZC1XLW05YTVPY01fYllyMXBKdWFjek1hdGIzS2V2Q0Zfekp5MlIxdEQtUTZMMTEzdXZPQW1QR3dOMFU5RDVySlRpZGdWYjdRbFhWWGo1ZG9HMk5hb2lWeDNnU2NlUFBoU1ktOW10MS1tbi1rQmxKX0JxSXZRZ1lWXzdfSGQ0TUJoaWdWZFV1UGcxUW5WTDE1bXMwUTg?oc=5",
-   "source": "Rediff MoneyWiz",
-   "lane": "deals",
-   "published": "2026-12-04T12:26:46+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "a10ac854e5cf3f4b",
-   "coverage": 6,
-   "heat": 2,
-   "dental": false
-  },
-  {
-   "id": "11d50ca6eaf2c503",
-   "title": "Medical robotics draws 7% of investment as autonomous procedures advance",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8wZ2NoTEp0RnlSZnJnemRKc24tYS1KU296Y19DckNEWDhYVDNjdm1ENVFua0QtQm15eUN1b0ZsMjA5Q2habVloQkR1TFp5Wmx2akQwM19XWXk?oc=5",
-   "source": "TOKENPOST",
-   "lane": "takes",
-   "published": "2026-12-04T12:22:01+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "11d50ca6eaf2c503",
-   "coverage": 1,
+   "cluster": "d412d9c9081ee90d",
+   "coverage": 2,
    "heat": 1,
    "dental": false
   },
@@ -82811,21 +82108,6 @@
    "dental": false
   },
   {
-   "id": "883a326bded557a4",
-   "title": "Integris Medtech IPO Subscription Status Day 1: Issue Subscribed 0.08 Times",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9kT2hpb294N3VvZFhmZVFWbjhRV2hEYWdjTUdoazVUYjFDM3ZYaWhBVEZBQloxM2VPeWxNVk04d3RqbXBfVFBMYjU2UVBDUjVNcWJpaXhDMC1ZYW5CV3hrcExOSUJRS2NkbUdZMHJxdkNha21ZYVVtbi05WQ?oc=5",
-   "source": "HDFC Sky",
-   "lane": "deals",
-   "published": "2026-12-04T12:01:44+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "4a12fd1159260de4",
-   "coverage": 2,
-   "heat": 1,
-   "dental": false
-  },
-  {
    "id": "987a692eb7dcfe23",
    "title": "Biotech Startup Funding Hits Highest Level In Four Years",
    "summary": "",
@@ -82836,22 +82118,6 @@
    "tier": 0,
    "first_seen": "2026-12-05T00:56:57.763789+00:00",
    "cluster": "987a692eb7dcfe23",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "095a523597b5a79b",
-   "title": "Antidote's new vertically integrated health plan, Gallup polling on healthcare costs, Aledade drives ~20% of MSSP savings, and more",
-   "summary": "HTN Daily Brief: 12/04/2026",
-   "url": "https://www.healthtechnerds.com/p/antidote-s-new-vertically-integrated-health-plan-gallup-polling-on-healthcare-costs-aledade-drives-2",
-   "source": "Health Tech Nerds",
-   "lane": "takes",
-   "published": "2026-12-04T12:00:00+00:00",
-   "undated": false,
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "095a523597b5a79b",
    "coverage": 1,
    "heat": 1,
    "dental": false
@@ -82887,36 +82153,6 @@
    "dental": false
   },
   {
-   "id": "b2d261f848eb115b",
-   "title": "Venus Remedies secures PRIP-MedTech funding for VRP-034 clinical development",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPX3Z0SzlVS2FBb1dxMDJxNUZKVnF5WGNTZWl5eVUySDZmSUpCMXZhcUNpYjBZMUt0T09tREYyUUhuejM5cUJjOWU5MlpTQ3pMNXdDbVZFRndwZU0tVi1qb0ZDUXlQbVphUGpYb1Nlbi1OUDZSajNPdjJCZ0VzdmwyWXRKYmhmMVZJN1QyX2YzaXNjZ2Q1UVBaakdIaDhObDljb2s0eXV6VVB4SEl2RmliajFiYzZsOWJaWGc?oc=5",
-   "source": "scanx.trade",
-   "lane": "deals",
-   "published": "2026-12-04T11:52:04+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "b2d261f848eb115b",
-   "coverage": 2,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "09120a70022c8467",
-   "title": "National analysis: GPs in poorest areas get 15x less QOF funding for childhood immunisations",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQMWR0Y0VNMnhmT2JfZzRQWERsSVVwR1JlZGpKbFpXcnk4NXZMbXRlVGZoejJkWWVxZ05yb1k0eGRieXpBckhuZ19DdTVtT3RzTnJabGNVRW9ON2RLRE5KeGRpRFB2VWxFU2w1S0Z1TUdLeFoxYXp6ajJqY2NjWXRHdlJ1UXMwQlpvYnJOQ0xpbnh5ampxTG9MYWdKbGV3MDBaQ2ZGbGQ5cFotS19DYnBrLXpLSlBxbzlLV25xYnRxelVKd0RkZWt3ZUlsMmZ4bGpjc1BHUEFpaWkzS2VFcnNUbXN4X28yNFlhMUJueEpnVnVVOE5VV2wtcjV6WGE?oc=5",
-   "source": "Queen Mary University of London",
-   "lane": "industry",
-   "published": "2026-12-04T11:50:06+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "09120a70022c8467",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
    "id": "36f37695c6c9b42c",
    "title": "Lupin Digital Health eyes core business profitability within two years",
    "summary": "",
@@ -82927,36 +82163,6 @@
    "tier": 0,
    "first_seen": "2026-12-05T00:56:57.763789+00:00",
    "cluster": "36f37695c6c9b42c",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "7dc9fd24f70e7261",
-   "title": "Integris Medtech IPO Opens On 04 Dec; Raises Rs 501 Cr From Anchor Investors",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdGtka0p4c0laekxuYWN1ZVAtQVFaVGtXdW5pa0txSG9ObWlXU2c1aHotc29jaWQteU1SNXFjR2RaMmR5blZONUV3UEdKblRUbmxycWl6dGYwVFZtU0dxdlJCNlZQNlp2YXIwTzJiQzNscFpfQWZvOW1DYVJxV3pSTGNHM1d1d1ZDWEJFSlpGa2NwRE5GNGtEODg4bjNYZlpVT1JWa3piU2VOOW9oUzJJOFNCUHdiUjV6SUNiWUFScTlGVEcxMWRTeFdnUmI?oc=5",
-   "source": "TradingView",
-   "lane": "deals",
-   "published": "2026-12-04T11:40:24+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "ef97ea649a2ece37",
-   "coverage": 2,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "e7d5b7884f133b8c",
-   "title": "India's new tax treaty rules: Tax residency certificate no longer enough for treaty relief. What foreign i",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNd1QyaFRaeVc4bjlPakdhbldoeG51MDFvZzNnakVLdWUzWEVFR1dXem9IaTczVmRXNlVsMEJqTldTNm4zLTVxc2FhTXJYMThmVk1TYXFBTlZLeXU0bklhSnBLdlRwTkFUVjlqeGx1TjNvRVBDallGeldTbzdESGxMY19kQVFCMW56bWg1RjZqR2JpeWhuTGhBWTYzQzZJeUZ3aVZUUFY0RlpmQkJSSENEaUVPSWZ5a3JYd0ZmS1I0Ylg3TkhNcnE1UVpIT1BtTzk5cmdnOGoyczFKUdIB3wFBVV95cUxPaDJkcVdYQW1QWDRyUVk2UTQ5ejBBcER4NWRFQjFURXRuQjRTcmZkUlMyanhDR2NIeTBMem5pQlZCSmthREl3OXpiOWZ3bTRILXl3REZHNmVkMFRvUmhKNlJfWEhkTjVpRXppUmlCci1DTVJtTVF5eVdmV3ZieThZYjRiLVRvVndtcjFRckFORlFKbXp4bXIxa3pMTWR6dG4ybktmZ2cyem9fcmRMV3UySVRUNXZSaG16ZTVlS2xIWFVCVmJ5UlhnMU5RWXNVeU5LcmNTX0RjR3dPa2FSa3hr?oc=5",
-   "source": "The Economic Times",
-   "lane": "regulatory",
-   "published": "2026-12-04T11:38:09+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "e7d5b7884f133b8c",
    "coverage": 1,
    "heat": 1,
    "dental": false
@@ -83037,36 +82243,6 @@
    "dental": false
   },
   {
-   "id": "474ef13638d432dc",
-   "title": "Deals tracker: Sutter, Community Memorial pursue combination",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOFRqZk11amFzZnlZQnpGLWRMLUZDaXF3bUJGcUVMSTRXNVoxQzRzY2FHY3FpWjM2WWV3LVFReTJmQ0R6X2NWa3RwQ1BTcVBnT3pjV0JabVRaQ1QwNTd4MVZXeDNzR1MyRFdwT1ZXRHd0cDNJbUluYnFoUGNxM2s0dXZpNC1vaXN4ZEY4SWdHQjE?oc=5",
-   "source": "Modern Healthcare News",
-   "lane": "deals",
-   "published": "2026-12-04T11:07:14+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "474ef13638d432dc",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "d4cdce807b764eb7",
-   "title": "Andreessen Horowitz Backs Philyron With $500,000",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYjk4OVRGbUphREg4R0xxdVVDX2Z4V2xBbHVEQ0J0RWpPVHFBOHdMdF9aQ2owbnlNNkoyRFBac3pIQ19HbG5TNENpdExSQ01LcDgtOHhIYXVUd3BOaVNyejRRNUU2dWpUd3o3Z21UR1k3OGxKUG5zX053RXhYNlFqM3hHSjRvaTZ3bWhtZXZKdTVIbENHVE1SWnVpOUxaYXdzV3o4c0tSTGd1NFZm?oc=5",
-   "source": "Wisevoter",
-   "lane": "takes",
-   "published": "2026-12-04T11:06:19+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "d4cdce807b764eb7",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
    "id": "a9be49d971ca4190",
    "title": "Medtronic’s deal spree expands its reach across medtech",
    "summary": "",
@@ -83097,66 +82273,6 @@
    "dental": false
   },
   {
-   "id": "c5fdfe665252009e",
-   "title": "Hospitals face new Medicare billing conditions",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZanJES0ZiQTBJb05GbTZZNXlURmlvaDdrZ0REVi1fYUZ4NDU4MFR3b3VhVWNRUEJtN2dNRXA0MEs1Q0Y0cG1kNUlnR3FUdC1rMVJBc2ItQ2dyWWhzLU5uNmlXVFhCQ0N0Um5XbkRORzRDakJnYTVnamYzSTlyLTQ?oc=5",
-   "source": "Medical Buyer",
-   "lane": "regulatory",
-   "published": "2026-12-04T10:50:38+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "c5fdfe665252009e",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "6e3ba1d1120a815c",
-   "title": "Merck KGaA & Bio-Techne: Inside the US$11.3bn Acquisition",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNHJNREhidkctd0w3aVA1QzVuc19UcEdEVWhmbWp3Z2xaZnpvR0NsRlVSODctdUEtaW5qU0lfMkh1MmowN2lNVFoyRncweWt2blBFYzl1TzFsbkVCWko5R0J0Y3hncmdDMVNxMFVvWmlKVTlFczBjcUJjRTd3SmtXSFlPMmZZZ1BFRU1VN0RDMllSRWt4Y2JWRlJHbUpjSGVCdVN4VldsRENZLXlPNHBGakdoWGgyTUZZU0tZ?oc=5",
-   "source": "Healthcare Digital",
-   "lane": "deals",
-   "published": "2026-12-04T10:47:45+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "6e3ba1d1120a815c",
-   "coverage": 1,
-   "heat": 2,
-   "dental": false
-  },
-  {
-   "id": "0a547eedd350ee9d",
-   "title": "Hiverge raises €37m to scale AI-powered algorithm discovery platform",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVExaOTFDdkVzc1JCYjdDQ1Jkb0ZuS0VEUzFoODZvZGZNa2lwNlFiVkZiYWd2d0UwaGpsVDlmRVRCN2xyUTdvaDJrTkhaSWxTb1JPOUFsd3FQVFhIN0o2eENnTjROd3EzZGhEYTZhMGdveXdJVExUTVJpWldaTlNoU1o2ME9mQVpXak4yU090TGJFZ0ZKaVRGdkFQcjZIekgy?oc=5",
-   "source": "Health Tech World",
-   "lane": "deals",
-   "published": "2026-12-04T10:42:08+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "0a547eedd350ee9d",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "6e5b406bb8c47ea4",
-   "title": "[Correspondence] The SMARTi reporting framework: call for collaboration",
-   "summary": "Many studies have assessed the use of generative artificial intelligence (GAI), including large language models, in clinical decision support, referred to as chatbot health advice (CHA) studies.1 To provide reporting guidance for CHA studies, we created the Chatbot Assessment Reporting Tool (CHART) guideline.2,3…",
-   "url": "https://www.thelancet.com/journals/landig/article/PIIS2589-7500(26)00150-0/fulltext?rss=yes",
-   "source": "Lancet Digital Health",
-   "lane": "research",
-   "published": "2026-12-04T10:42:02+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "6e5b406bb8c47ea4",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
    "id": "e115b3663d83cb42",
    "title": "AVITA Medical: The Turnaround Continues In 2027 (Rating Upgrade)",
    "summary": "",
@@ -83167,21 +82283,6 @@
    "tier": 0,
    "first_seen": "2026-12-05T00:56:57.763789+00:00",
    "cluster": "e115b3663d83cb42",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "311cbfc5b0cb2cec",
-   "title": "Roger Healthcare Raises $30M in Funding",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPX04tMGh6NGoyZDdwRDJGdUJJQmJsOVJEUmpRekdOZ2hMdTJBdWxCY0pURjhCRzloYXU3LTIwUGQ2bkJYX25tU1lGaF93RkFLQlVWYlA5YWhlUVA3SFVCYVI3dTE2WDUySmYzZWcwanFKblBqUjBCdVZtbWdxNU1IeQ?oc=5",
-   "source": "FinSMEs",
-   "lane": "deals",
-   "published": "2026-12-04T10:24:36+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "311cbfc5b0cb2cec",
    "coverage": 1,
    "heat": 1,
    "dental": false
@@ -83217,36 +82318,6 @@
    "dental": false
   },
   {
-   "id": "2242d2e9fa76e3b9",
-   "title": "Siemens Healthineers stock: FDA clears Free.XL MRI system",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeU5mWTRwX29McUdhVFRMNVRxb05wTkRTY2NGNVplbXkyUjNtNGt0cG12WEtVZjl0T1JyMVIzVWE0aHZ2UWRMUWJjel9RZ0VJWC00c08wZ0JjWmt6b3ZsVi1qQXdfa1BCbGRWYzVPVWVGbUVHdm8xMVNPZGZpeTVUU2MtMXplcnZCeHFwSHVZRHp6NENFTVFCS0k0bGdrQ0dwTkJkYWdTb0dCaWJfSEhIVndCQ1JvQl9LaVRV?oc=5",
-   "source": "AD HOC NEWS",
-   "lane": "regulatory",
-   "published": "2026-12-04T10:13:43+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "2242d2e9fa76e3b9",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "9f86dfd5a9628b4a",
-   "title": "CMS Proposes Major Medicare Advantage and Part D Changes for 2028 and Beyond",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdjlOTkVia1FoVFdBQk1BT25nRGRUQWttUDFWX09BSXZURi01eXM1TTFUWTZsZDBTekNlZDBtTllBRnhPdnhhTW8xN19tZVZ0Z2ZZUE14a2M2RVluYWxPblBEN3p0RGFEd0s1UzFRcmdwSGh0NXlzaG40LUNTcDJ0bWYweExGQ3ItNnM5U3laeGc0UmxnTXg5elktNVVDU1p2XzRLSHZR?oc=5",
-   "source": "SSBCrack",
-   "lane": "regulatory",
-   "published": "2026-12-04T10:12:17+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "9f86dfd5a9628b4a",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
    "id": "90d7d360fe736620",
    "title": "Europe: Evidia appoints Martin Tiveus as group CEO to succeed Liselott Kilaas",
    "summary": "",
@@ -83257,51 +82328,6 @@
    "tier": 0,
    "first_seen": "2026-12-05T09:02:02.731493+00:00",
    "cluster": "90d7d360fe736620",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "1ed0b563202ae570",
-   "title": "Telangana Deputy CM Unveils Epic International Hospitals in Hyderabad",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUzFSRXRTOE5ZWVl0TE9zNGxPY1llNUZTcnJva24wLWI2RjRrWVhBcWlkd2diQ1dwbjZ2MVdMMU8zWm5JaFZCRTJLTDZqZy15MjQwbjlySTgxWU5lZEk3UUJrdExWU3VmX3NhNFFQbE9Ud3FTa2pGZXN2R3ZROGtTR0tmWTFyVlp6YXBLb1MwQkp2WnhER2FmMlZpSlRseFpfVTNjNG9R?oc=5",
-   "source": "Digital Health News",
-   "lane": "deals",
-   "published": "2026-12-04T10:04:00+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "1ed0b563202ae570",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "1ffd4f11e160e526",
-   "title": "Max Healthcare Plans INR 12,682 Cr Expansion; Targets 14,094 beds by FY32",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNV2ZHblp0VFRHSE14WDI1ZUoxX0ZCRDdReDR5MHhfNGNJTmVnRFIwUThrR0xMRl9QUHhmSk1haldYVjZ6NVQ1WXhWWDh6SFJNYXdkYXlJYWYwTGI3SDhtazJaSlJzbFZuVEJaUmNhTWxBWGFNMVZOX1Z6b1ZsM0hVS0JWZWtoSkRxQ2FnZ0tVbndZbVdhN3Z5ZGhNaWh3MGRxYmNmYlppS0Z2dw?oc=5",
-   "source": "Digital Health News",
-   "lane": "deals",
-   "published": "2026-12-04T10:04:00+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "1ffd4f11e160e526",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "10a8eaebe9eda643",
-   "title": "How Shaq’s Company Piggybacked Onto a $16M Medicaid Contract",
-   "summary": "The GOP’s One Big Beautiful Bill Act represents a big business opportunity for companies looking to cash in on lucrative government contracts.",
-   "url": "https://kffhealthnews.org/medicaid/shaquille-oneal-medicaid-eligibility-work-requirements-contract-piggybacking-missouri/",
-   "source": "KFF Health News",
-   "lane": "industry",
-   "published": "2026-12-04T10:00:00+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "10a8eaebe9eda643",
    "coverage": 1,
    "heat": 1,
    "dental": false
@@ -83352,21 +82378,6 @@
    "dental": false
   },
   {
-   "id": "a03dd2d1cc263421",
-   "title": "Boston Scientific wins FDA approval for IVL catheter to challenge J&J",
-   "summary": "Leerink analysts see Seismiq 4CE as “a potentially underappreciated source of upside” for Boston Scientific.",
-   "url": "https://www.medtechdive.com/news/boston-scientific-wins-fda-approval-for-ivl-catheter-to-challenge-jj/876387/",
-   "source": "MedTech Dive",
-   "lane": "regulatory",
-   "published": "2026-12-04T09:36:56+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "a03dd2d1cc263421",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
    "id": "769f74706ac3b971",
    "title": "FirstCry-backed Swara Baby Products IPO Day 3: Rs 800-crore issue subscribed 66% on final day of bidding,",
    "summary": "",
@@ -83397,21 +82408,6 @@
    "dental": false
   },
   {
-   "id": "bb2eb1a944242c94",
-   "title": "U.S. District Court Decision Clarifies Causation Standard For A Narrow Category Of False Claims Act Cases",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOVENGTFNQTFZ0eVd3YmNMcjhsb1U0NFMzZ1o0aTZNbFY5SF83Sl9EQjlzVUFDZmJ6U0F3bDhXQjk3OFd2bjVPWlZjam1HLWszZzVDWDVhWnluckRTVnN4ajA5ZXZ3c0w4bk9qYVlRZUo4MmdOdDFEU01YZ2dkaVdGR3E0WW9MRllWd3YwNEFrLUhkX2pMckQ3dzRGZnlVa0pxSkNsY1VKNXlTZGpCQWh1LWd0N1RIeGIzaVU3QlgwU3RVemdMWmFfQVctZVpKY0o5a0RCeFdlZXI2d0g4U25VNTBidzB3M0pBWTNJTGJoa1VCTTg1YVFHQlM0eDRrNGRtcFpYemhicXhRM1hERkY0cGN0X2tsRjg?oc=5",
-   "source": "Legal 500",
-   "lane": "regulatory",
-   "published": "2026-12-04T09:32:09+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "bb2eb1a944242c94",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
    "id": "bf5abde6ba59f884",
    "title": "Waymo in talks for $500M employee share sale at $140B valuation, with Sequoia and Blackstone: Report",
    "summary": "",
@@ -83424,66 +82420,6 @@
    "cluster": "bf5abde6ba59f884",
    "coverage": 1,
    "heat": 2,
-   "dental": false
-  },
-  {
-   "id": "9f110d485aa92fc2",
-   "title": "Antidote Health Raises $200M at $1.2B Valuation for AI-Native Insurance",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbmJCWHVtTzJVT2tfa3I5amJMVVpyY1dkRV9SeFRKcFVHY1N3bjZJQnk2ZEQzeXNZRUptNGJIVG9ld2VzQXF1WnRSWEJOUlVLc240S1BFSk55ancwVFB4bzV5SnRIamxnMnF0OU40Nm9NbS1mbXhvUU1MZ2hINnNQQ2JkeUxfTHN5Q0x0bEhzUDBXdVo0SDdkdTZORzhvR1hNcFE?oc=5",
-   "source": "HLTH",
-   "lane": "deals",
-   "published": "2026-12-04T09:30:14+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "9f110d485aa92fc2",
-   "coverage": 2,
-   "heat": 4,
-   "dental": false
-  },
-  {
-   "id": "b46aeade7c513226",
-   "title": "BioIntelliSense Gains FDA Clearance for BioButton Pro Wearable",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVDE2MTUxTmRiN1pSY1czZDN1SHh4QlpTSkNfUHRILUdXTm5VbjZjM0Zxa3ZKVmdHZ0QtUUwwYUdONXJCZGRNMHlEbTIzRHk1czkzN3lpNHJfcHVYS2hIQzh3aW9USGxtVDRZN2hhb0k3NTl3QU9fUG5EcnBVbmZMd0FQYy1zdXFXWFo1SVBNcmR5SXNjZDFMSg?oc=5",
-   "source": "HLTH",
-   "lane": "regulatory",
-   "published": "2026-12-04T09:30:13+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "b46aeade7c513226",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "7f7eb2ef6b87cce5",
-   "title": "Opinion: Congress could make it easier for physicians to work with tribal patients — then cut funding",
-   "summary": "“There is a trust and treaty obligation going unmet, and Congress should close the gap,” write physicians Adriann Begay and Sriram Shamasunder.",
-   "url": "https://www.statnews.com/2026/12/04/indian-health-service-tribal-patients-doctors/?utm_campaign=rss",
-   "source": "STAT",
-   "lane": "industry",
-   "published": "2026-12-04T09:30:00+00:00",
-   "tier": 1,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "7f7eb2ef6b87cce5",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "d76ae7c425351e4c",
-   "title": "Deaths of two young marathoners raise new research questions about rhabdomyolysis",
-   "summary": "After two healthy athletes die, researchers have new questions about the rare muscle condition rhabdomyolysis.",
-   "url": "https://www.statnews.com/2026/12/04/rhabdomyolysis-marathon-runner-health-risks/?utm_campaign=rss",
-   "source": "STAT",
-   "lane": "industry",
-   "published": "2026-12-04T09:30:00+00:00",
-   "tier": 1,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "d76ae7c425351e4c",
-   "coverage": 1,
-   "heat": 1,
    "dental": false
   },
   {
@@ -83502,51 +82438,6 @@
    "dental": false
   },
   {
-   "id": "6656ddfb665b896d",
-   "title": "KIMS Subsidiary to Acquire 30% Stake in Aurevia Hospitals for INR 15.43 Cr",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWmIxNDJVZDZiNmJ2Y0cwYk9JNFU4ZG95al9YZlZmQldYYk10UnBteHNrSkVRY21LZE9sSWVMNkVxSmxUdndPaUpVYzFDa1hlVDNyTzlwYWNfTWdBNTZSblZWV0JKbzBJbERsa19QOUdxTlpaeG5xSDJaaFI1UVlzMTZoc2d1S25qaWgwQ19mRVUxMDlKd1F4dUpfR2xSdnZtY0trTjRXeVZxdzA?oc=5",
-   "source": "Digital Health News",
-   "lane": "deals",
-   "published": "2026-12-04T09:20:00+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "6656ddfb665b896d",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "29fee88842fa14b6",
-   "title": "AI-assisted drafting boosts radiologists’ thyroid report completeness by 50%, RadNet claims",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQa3hkZnJyRDljem5OSHJwdnJ5U0pob2NScmctc3kxdGUxRFMxLXQ4UXB0eElOVXhvWXY3RlUycTlwZzdXWXFmTWUtOTlTREtzcWVuT1dqN3ZEWWppTHFmZ3lzZmh5dG56TVFZOU8yUlZiaV95U3VNUjRNS1g1WjBaU3NCSm1vVjQ0UzBUUmRKNWM5eGtOOVZHOTd2c2lLeU94VVhrUE93QmJkNXEteVpGNTRfTFRiajdjMmpneHdsZG90VkZoMk5Ua1VhWnBid0lpcUZVd2hJMzZpTnluNXZV?oc=5",
-   "source": "Radiology Business",
-   "lane": "regulatory",
-   "published": "2026-12-04T09:14:58+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "29fee88842fa14b6",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "0dc0d28aa57ed8a3",
-   "title": "IP26131 | Military AI Governance: One UN Forum to Rule It All?",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTnNmTFNVaGgwOTgwQXkzYjUwT0UweHIwYjhoSlBFSVFDM1hWbXh2SVY1c25Kckp4anpJTXB6RkU4Q25HV1U5UUV0cVJlT2ZfVHh0Vm5iTC1xbTlmYkl4VjBQX1doaDY1NUE3OTRTcjJZOElLNDVLeUpPeTRZZXN3TE93bXRPM3dPeWJYVU5raDR1RmRzWXloS0pta1Bxakw4M21v?oc=5",
-   "source": "S. Rajaratnam School of International Studies (RSIS)",
-   "lane": "regulatory",
-   "published": "2026-12-04T09:09:02+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "0dc0d28aa57ed8a3",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
    "id": "00659650c65e46ed",
    "title": "Chandan Healthcare Limited Expands Its Presence In Madhya Pradesh With Acquisition Of Diagnostic & Imaging Centre In Bhopal",
    "summary": "",
@@ -83557,126 +82448,6 @@
    "tier": 0,
    "first_seen": "2026-12-05T00:56:57.763789+00:00",
    "cluster": "00659650c65e46ed",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "0025cfc6a1cdd5a3",
-   "title": "Academy of Osseointegration: Guide & Standards",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE91dEp0dk1pZjdmVEtMcWhLc3NIMk1HLUVHYVl1VFNzeFQ5VFNWWmV1Um5oQ3A3b0dYc3lKbEltNFZfRWJsbENnREZlbGpxZ0lvYjVsdEJ1U0FOQjZFWU9jTXNtNA?oc=5",
-   "source": "CASRAI",
-   "lane": "industry",
-   "published": "2026-12-04T08:40:00+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "0025cfc6a1cdd5a3",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "099bdb13584e22a4",
-   "title": "Medicare may cover glucose monitors for more type 2 diabetes patients",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeE1Pckh3RVdPb0M0a2N5bm1uODJfVmg4RkhtbFNpY05zWDVvU0ZRcUJuS2Q1V0ttdi1XNU5YMHBWbW1VZ3huT0NoTE82SmRTc0hUeGNac0FxX2c2V0tyQUJMUlVvcGg4TjRhOFRFYUlOdVFPRWRKdy1DUWs5SlhPU3RscnZQYnJ0YjYwS3FLOTM0bFNs?oc=5",
-   "source": "MLQ.ai",
-   "lane": "regulatory",
-   "published": "2026-12-04T08:36:59+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "099bdb13584e22a4",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "ffc8957446a7a8aa",
-   "title": "Shukra Medtech plans ₹600 crore medical-device campus in Greater Noida",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTFRPR0hjeWI2RlBicHlHS1R3YjZHT3VMQkJ6N3JhNGdvSzhKeEEwaFpacWpvMmJYalp5bEl1Zng2VHF1VXpndUhwaWdHaDF0T2VsRWc5bWd0MEQzWGFPRG84TkpYTUxHQThwQlZzajJ2UVN1V2lubDVhOGxGQXVQVkpfRUdfYm54R2lKa214WmRSeDRuS195Y3VHRmYtZnJwNmVHWlB3TENsdw?oc=5",
-   "source": "Medical Buyer",
-   "lane": "deals",
-   "published": "2026-12-04T08:29:34+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "ffc8957446a7a8aa",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "2bddc3b533004baa",
-   "title": "Kenyan AI startup Neural Labs Africa wins US$15,000 ‘Startup of the Year’ prize",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQWQ4ZTlUZ2ljRWhMN2hNVjBaTXJoZl9FOXlsZFRwcEIxRnBJX0tnZUhZWlBBMWZweGRUWHh4azl0amEyMFl1QndHTVlway1hMGFrZFA0SEYxcTcyWkJSNkR5X2NTSlItREhfcEF5bHJBWW5fQ0tXVk9FczZTX2JuNVRQX1RkcnlyWFNkVG92RFpJakVMVGhwV3RXQzA1QkU?oc=5",
-   "source": "KBC Digital",
-   "lane": "deals",
-   "published": "2026-12-04T08:22:32+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "2bddc3b533004baa",
-   "coverage": 2,
-   "heat": 2,
-   "dental": false
-  },
-  {
-   "id": "fa7e0a526d9adcad",
-   "title": "Health Ministry to open recruitment for 37th batch of medical officers on December 8",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOc01RMUp6Z3ZJTTJXUU1uZlIzaWFQVTZZWE5mNmk5bW0zcVlaVVU5c3BSNnYwVkpHU0ZxSTlyb2tsYi1EWThMM0RwdnFLbHFnZ0U1ckhzMFltb1dMTVV1X0NqMlc0cTBZU2JWVm5SN2lGQkhoOUxlOF81MWtfay05WTFEck9SU19SSjlMZmdn?oc=5",
-   "source": "3News",
-   "lane": "industry",
-   "published": "2026-12-04T08:21:09+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "fa7e0a526d9adcad",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "6c20f3b15546d35f",
-   "title": "BoA raises expectations for Lundbeck shares after strong epilepsy drug data",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5XT19CQmllTkNvSUN0ODNLY2NfTnJEN3UtWUV1RGs0TDdMRVpCQ3hrRTJIc3ZUVTQ1b1JoU0NqeUwyZDhyeEtobmVnd0hkVWlYM2IzY1pzcjdXQmx1UzJBNVZ6T3RqeVBnRlBVZ2RaUQ?oc=5",
-   "source": "MedWatch",
-   "lane": "deals",
-   "published": "2026-12-04T08:20:30+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "6c20f3b15546d35f",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "4767f6de58b67003",
-   "title": "Healthcare Focus: New Prostate Cancer Screening and Allina-Sutter Health Systems Merger",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNcmtqYVQ3YXQ5RjBwZlZlaHVHSGdJNTc1WkZtZUM1bk8tY1dBSTZPYlhlVXJRSkxQM0gwZUZBOFI1TUtFSTUwcWNENUlodXpoS183X0pndHlIRl94RUxLWE0tMDJfU3p4b2M0R3RjU0VqelpvUWJZTFZZbmVsY2k2NEdzOGEwRnhqNjRIMVI3RUhSNHMtcm9nMXRURXpiQS1zNk1zX1ZjR0ZwbTRVd2phbjNhTElfT1VTRFlQSUJ0TzFNazdKeWxoTTZDQzZlYWxTcHlibGh5eGNQUlNqUkFaRlN0WEZaTElNSDVqREJyS2xlbkdwWTQ0aHJHQ01pVnZr?oc=5",
-   "source": "TheLandOnline",
-   "lane": "deals",
-   "published": "2026-12-04T08:00:00+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "4767f6de58b67003",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "f3b2f7be575d421b",
-   "title": "Piramal Plans $50 Mn Expansion to Boost API Manufacturing Capacity in India",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOTBtNWVSdnZqRk9ZcVVKazZ4NEhCdW91aWZXVnNLVEFxaVI5bGZNYmxpWlRqYjNLX1k2RTdRQUVuNkxhYWlieGdvMERHSHpPUldkMEFnSkNhemRGRkJEdmdWTmJ3dElzREM1NnJnWHg5S0Q5eUxfS2VxSjI1aXZZQk1xVGRDUUZ3MjRjNGlCWHVoaFhMLVdVWlNqSTAtbmJlNFhRVDVvNElHVHhY?oc=5",
-   "source": "Digital Health News",
-   "lane": "deals",
-   "published": "2026-12-04T07:53:00+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "f3b2f7be575d421b",
    "coverage": 1,
    "heat": 1,
    "dental": false
@@ -83712,36 +82483,6 @@
    "dental": false
   },
   {
-   "id": "075bb63a1b550f06",
-   "title": "Mercy Dental Group Partners With Dental Intelligence",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMFltRDUwMEkybDNmSXdBeWtRbXdIQ2YzcVdQVEtmR3lSY0FPSUtKWG92QVVjcDZRSHhkX1ZSdVk5ZnloYkdwVVNLT3lkTFVEVHl4UUsxR3JrOEJnU0Z5QWxTb0U5WWg1dFlKNE5rOC1UblpOYmpXQ3hsVTZsa24wOWNhbnh6YTU0cDQtUkVhUkUwaTV0LUpTNGREMA?oc=5",
-   "source": "Wisevoter",
-   "lane": "industry",
-   "published": "2026-12-04T07:30:23+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "43e378de84d32ca8",
-   "coverage": 2,
-   "heat": 2,
-   "dental": true
-  },
-  {
-   "id": "ff1c74ea27a44ccb",
-   "title": "Google Launches MedGemma 2 to Support Advanced Healthcare AI Applications",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOXzdOQUpOQnl6c2c5d3FXWXFNanU3ZVd6YlNVWXJBSWRpYV9rQlJJTllaOElBQ3A4UFFsQ1NTcUJvLXBueDJBSWV3M3FWbkhyOXpuVEdMcXluY1c1Xzdpeld5emVuXzFqS21xaXFyVlhoV0o2NnJYSGpmUEJ1ZnhzTHJONnE1Nnc5bVhUc3h5NjRhenJ0ZHF2NUJkZHg2REdMVkZVU19SeElsd2M?oc=5",
-   "source": "Digital Health News",
-   "lane": "deals",
-   "published": "2026-12-04T07:30:00+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "ff1c74ea27a44ccb",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
    "id": "c1465bb263b51223",
    "title": "Cheetah Mobile Inc (CMCM) (Q3 2026) Earnings Call Highlights: Robotics Surge and Smart Wheelchair FDA Clearance Offset Advertising Revenue Plunge",
    "summary": "",
@@ -83772,36 +82513,6 @@
    "dental": false
   },
   {
-   "id": "1767e1f22ffc2ca7",
-   "title": "Shukra Medtech Approves ₹526.50 Crore Warrant Issue",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWW1lVm5lNzBCelFadG50M0E1Zk5QeGFadDluejdlSDdlcTNzS0ZWdHh2alJrVUt0VVpXLVF1dS11OHo5QlBiV2NfN20wczBtd0toTE9qTWlzR0xxM2RHVXZGNTh2RXQ1RTRvNnFCN01KTXlGQ2xQeFQtX0U1cUVJb0c0dVViMTk3Y29zODY2U0EtNTZTWm9ydDVMNWNBQXJubWRz?oc=5",
-   "source": "Multibagg AI",
-   "lane": "deals",
-   "published": "2026-12-04T07:20:22+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "a10ac854e5cf3f4b",
-   "coverage": 6,
-   "heat": 2,
-   "dental": false
-  },
-  {
-   "id": "47031a873be892cb",
-   "title": "American College of Surgeons and OpenEvidence Partner to Bring Surgical Guidelines to AI Platform",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVGZyTUtCbjN1Y0taUE9SMkhjQ18tNnFzcWtvT0l3SmtUZnQ1T1NTYWZiSlJqckpSSEZndGtyRHJpZWVacUtFb1hGSGVOUkROUXJDOUFjUm4tbHlacU1VZXdRTHRmbzBkbUNTZ2VqWFg0eXlUNDRDcXBUd3RPZ2s3RWZkb3hPeS1aYkdWOWhsanJ5LUJqOVdLUGV4TWFWV09QN0ZEV0tQeGRoVVkxc2FQZm4zLTdKNU5hYi1YNzJycmQwTndRN2k3YTdRdw?oc=5",
-   "source": "Digital Health News",
-   "lane": "deals",
-   "published": "2026-12-04T07:20:00+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "47031a873be892cb",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
    "id": "09468469f6c41abe",
    "title": "Integris Medtech to use ₹510 crore from IPO proceeds to repay debt",
    "summary": "",
@@ -83817,36 +82528,6 @@
    "dental": false
   },
   {
-   "id": "1a4530d28770a5cf",
-   "title": "Han Gain says braces and dental treatment—not Mounjaro—slimmed her cheeks",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQX29qbGVhTDJMVFNZV0lBN2xpc0xZeHc3aktEYmlYeGt6LTN4ZDI3MWtrX2VTZkVFam4wXzJic0VQSFNvWGp2bEV1WDIxZVZKOFBfc19meWR5aVBydzQxVndxVnNMMnBtT3cweGVUVkJScDR3a2x1czhoTTRsS2xkS0p5alYwTzRY0gGcAUFVX3lxTE1zUS1HczNocFNZdncyd3hIT0hkcC1zYnF0aDN2MHBQZDNtX2ZjaXdsQTlwS3lXeTdWbXFuYjRVbXBvSmNiQks1eDQ5MWM1LWlHVEJ6bU91QVAzbHRPYkVtUTJ3NWhySDhONDZxRlNyVUJjS2haelFFbmNPQjljS0RtRTAtZWU3cWp0ZWJZNkc0UlV2V2RNZFpJbE9TeQ?oc=5",
-   "source": "Chosunbiz",
-   "lane": "industry",
-   "published": "2026-12-04T07:02:00+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "1a4530d28770a5cf",
-   "coverage": 1,
-   "heat": 1,
-   "dental": true
-  },
-  {
-   "id": "84961d688e554fd7",
-   "title": "In a tough year for VC funding, which Irish start-ups raised big?",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWE9CdkszMmV4NGNRalN5Z25DeHRvRzRuWjFic2FqN3NJdlNueWFIR0JOY0NXTDVIell0dVlFTlJORGRLd3V1M3hxeWF0d1V0Y1VPMW12ZTRWNmJJOU1QUFVTQ0d3WC1KeDBBMG96ZUZmajdMUnM0OUM0T0hsRTVDUGFaemdRYmdJMWo3bDcwVXRMZFRFOWpub3pOOThocEFZcUJhVUtRRXY?oc=5",
-   "source": "Silicon Republic",
-   "lane": "deals",
-   "published": "2026-12-04T07:01:54+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "84961d688e554fd7",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
    "id": "7ecef44f67503df0",
    "title": "Integris Medtech IPO opens today: Should you subscribe? Here's what brokerages say - CNBC TV18",
    "summary": "",
@@ -83857,21 +82538,6 @@
    "tier": 0,
    "first_seen": "2026-12-05T00:56:57.763789+00:00",
    "cluster": "7ecef44f67503df0",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "f9b57cacfb35ef41",
-   "title": "Happy Health Wins FDA Clearance for Cuffless Blood Pressure Ring",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9rWi1FVlZaVGg0QzMzMFNtWU03blE2d2h2VzJNZjhQOEZTS2hiaUROVUdlaUpReldzNGNQTF95WFlHYUpxTUduUE9BVUJFb1BWT2FmR25LUWVnX25YTmtDLXkyZzg?oc=5",
-   "source": "cwibc.co.id",
-   "lane": "regulatory",
-   "published": "2026-12-04T06:50:06+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "f9b57cacfb35ef41",
    "coverage": 1,
    "heat": 1,
    "dental": false
@@ -83907,21 +82573,6 @@
    "dental": false
   },
   {
-   "id": "ef97ea649a2ece37",
-   "title": "Integris Medtech raises Rs 500 cr from anchor investors; IPO opens for subscription",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRENkQVVScHJHVjhyeTZ1X0E0dWVSeHNYYmRjdVlmTnhKcDNDN0piRHFBNVJRclVGWW9IQ0xRdGpHR3pFd3lGZUFTeUJYdXRENER4X25XcXNOcHhudEdmYTB0bXVqWW9DNi1lMnNsQTczMThLb2lRYjRCSnNyUW9ZZ1VZV2tpZ1c0MWJfY1RVTU04bGdJV1NITEsya21CaG1PS1VLeTBSWTNnS3BNXzBXZzY5WFNHdWJ50gG4AUFVX3lxTFBEQ2RBVVJwckdWOHJ5NnVfQTR1ZVJ4c1hiZGN1WWZOeEpwM0M3SmJEcUE1UlFyVUZZb0hDTFF0akdHekV3eUZlQVN5Qlh1dEQ0RHhfbldxc05weG50R2ZhMHRtdWpZb0M2LWUyc2xBNzMxOEtvaVFiNEJKc3JRb1lnVVlXa2lnVzQxYl9jVFVNTThsZ0lXU0hMSzJrbUJobU9LVUt5MFJZM2dLcE1fMFdnNjlYU0d1Ynk?oc=5",
-   "source": "Daily Excelsior",
-   "lane": "deals",
-   "published": "2026-12-04T06:32:25+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "ef97ea649a2ece37",
-   "coverage": 2,
-   "heat": 1,
-   "dental": false
-  },
-  {
    "id": "063841baa164cf3d",
    "title": "Integris Medtech raises Rs 500 cr from anchor investors; IPO opens for subscription",
    "summary": "",
@@ -83931,8 +82582,8 @@
    "published": "2026-12-04T06:32:25+00:00",
    "tier": 0,
    "first_seen": "2026-12-05T00:56:57.763789+00:00",
-   "cluster": "ef97ea649a2ece37",
-   "coverage": 2,
+   "cluster": "063841baa164cf3d",
+   "coverage": 1,
    "heat": 1,
    "dental": false
   },
@@ -83964,36 +82615,6 @@
    "cluster": "f7c3f8ddc8be5779",
    "coverage": 1,
    "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "af0cb49b70f78cc3",
-   "title": "Anthropic to Set Up Applied Frontier AI Lab in India, Healthcare Among Focus Areas",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcWo5R05ONF9kcGJmY094aFpxYTRBSlBabnJmbFU4YjQxNWdoTHJEcXYyTGxvbnhuaEl4NHpxblZGRTJYZW1iekkxNWFnWDZNTFdWUkI0S0hDWmhoZUpCLTB6Q2JNSzlfYmNmcEQ2M2hGZHNHbE14YzFwWlBSSkc2dFhIa3h5WDZfcEZZT2pYVHpLWDZzTWNIYXRaR20waHExR3JUNmpGek5falctc1ZJS0FMLWI2UQ?oc=5",
-   "source": "Digital Health News",
-   "lane": "deals",
-   "published": "2026-12-04T06:25:00+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "af0cb49b70f78cc3",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "d2656922f858ad78",
-   "title": "Shukra Medtech convertible warrant fundraise",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRU14SXNpakJ2ZGdVamlCM1I0dDhnbFZ3d3BVR01tSVdQTElqbDMyVjVtZVFJeWN3VjlpUW1aZklZa0lGT0FaQUJrZmpZMXBxM04waUJrNVl5M2FaWFFobThCM1U4SEIzcnlaa2UtS1pFSVNjUkY4ZmRocFZEUG56M3VKN0g0QjdGV2pBQVhqYURmZDlPcHVvazhXMTlkNFZ3OXBEUHBTcjRXaVhicTdHTTR6aUw3eUlUZ2I0dXBtNEpVMGVXaDlZMkdn?oc=5",
-   "source": "Kalkine India",
-   "lane": "deals",
-   "published": "2026-12-04T06:16:00+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "a10ac854e5cf3f4b",
-   "coverage": 6,
-   "heat": 2,
    "dental": false
   },
   {
@@ -84072,81 +82693,6 @@
    "dental": false
   },
   {
-   "id": "ecb2ac5798c1e91a",
-   "title": "Where radiology’s lost capacity is hiding: Reducing the work that surrounds the read",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE11WWUzZHZZa1ZFdlJNMWlGaFY5dVQyenpZSlAta2Z3WG5tQlg1ZGZIVjJVNzZXM1A2bkJrQUJNaWNZd244Q21ha0ZLUER6MGhISEE?oc=5",
-   "source": "DOTmed",
-   "lane": "regulatory",
-   "published": "2026-12-04T05:00:23+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "ecb2ac5798c1e91a",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "7fd9bb8c9842f35c",
-   "title": "HIE Initiative Offers Tools to Move Medical Research from Bench to Bedside",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdXI0STBSb3NkT1BjS1g3aTc0Z0pWNzFxZk1rRWJ0dFBFZVJOVks4NHltRDQ4cEZieXlCeVBDT2FVV0JGYklEeW5UTGRMeFhfbWlvaWFhZEZEYWlOSTA1Y0dCbWNUWTBRVFVKeUlkN1oyd1ZkeG5NZjJnOHZUNmJuQi1uWUJzcnY2eEoybmhra01iR1FySUxfNWZGb3BBOWJ1NnVrQ2t2cVJTT1hOZG9STGFYNGhpY0RQMVZqWGZtV2dCWmQ3UkZiMndFNGRZUm13Wngw0gHTAUFVX3lxTE51cjRJMFJvc2RPUGNLWDdpNzRnSlY3MXFmTWtFYnR0UEVlUk5WSzg0eW1ENDhwRmJ5eUJ5UENPYVVXQkZiSUR5blRMZEx4WF9taW9pYWFkRkRhaU5JMDVjR0JtY1RZMFFUVUp5SWQ3WjJ3VmR4bk1mMmc4dlQ2Ym5CLW5ZQnNydjZ4SjJuaGtrTWJHUXJJTF81ZkZvcEE5YnU2dWtDa3ZxUlNPWE5kb1JMYVg0aGljRFAxVmpYZm1XZ0JaZDdSRmIyd0U0ZFlSbXdaeDA?oc=5",
-   "source": "University of Colorado Anschutz",
-   "lane": "deals",
-   "published": "2026-12-04T04:59:55+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "7fd9bb8c9842f35c",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "a10ac854e5cf3f4b",
-   "title": "Shukra Medtech Plans Rs 526.50 Crore Promoter Warrant Issue, Shares Gain 2 Per Cent",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQnlWV004RmdvWG5nUjhpSnlrYjlRQWNJYXZRVVBmd2szWlFILTRxYUF4TGZWVFNLcW5YeGpLTmJONy1fNmhJTGRfM1ZqX0lDMEhSYzcwaUVBZHFjTXY4NXREeVZ5SlpCdTZ5Ym54SUhvdTV0YWZudE9OTjZQUnRtUHBlVy1Fb0tuc3hoM3BPWWFyMkNyeEFYZUJXaWtqZGlNS1NjSzJZNnp4NDdLTXNaaE1MbmNzVTJjRTVJMnVBSjBaVUQ5bDhYU1V3?oc=5",
-   "source": "Dalal Street Investment Journal",
-   "lane": "deals",
-   "published": "2026-12-04T04:40:55+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "a10ac854e5cf3f4b",
-   "coverage": 6,
-   "heat": 2,
-   "dental": false
-  },
-  {
-   "id": "9b4f3f38294283f2",
-   "title": "Chennai Bullion Rates: Gold (22K, 18K, 14K) & Silver Prices",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTEVWVjY3NUhBYldUM1ZtNGhZa1lGbzdaYU5CUjBVOU5UODJtbFl1MjNlaDF5X3Vma05yZFdZNGltWERwLS1YREVNVjhfR0t5RHAyQ3ppbVV5TE1VVkdZLVdmcXF0aHhPVkxzLV9Wd2l5QW9EdUduRlloT283YzhJQmxBNExfSlYzOXJqNDFfeXM0cy1UYmZUblJvUm5EaHRNTVVJUi1hb3dmMFdk0gGsAUFVX3lxTE5MRVZWNjc1SEFiV1QzVm00aFlrWUZvN1phTkJSMFU5TlQ4Mm1sWXUyM2VoMXlfdWZrTnJkV1k0aW1YRHAtLVhERU1WOF9HS3lEcDJDemltVXlMTVVWR1ktV2ZxcXRoeE9WTHMtX1Z3aXlBb0R1R25GWWhPbzdjOElCbEE0TF9KVjM5cmo0MV95czRzLVRiZlRuUm9SbkRodE1NVUlSLWFvd2YwV2Q?oc=5",
-   "source": "Rediff MoneyWiz",
-   "lane": "deals",
-   "published": "2026-12-04T04:30:13+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "9b4f3f38294283f2",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "1360a8522b7e6120",
-   "title": "Veritas Finance IPO to open on Dec 9 price band fixed at Rs 333-351",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWmpGQVpOd1pwWGRaNDhuRC1ZX2ZpYm1JVWl0X3oweHF2d3YyUHdJWVd2MVJ6TVpXN2VyaDBJa3BySXM0azZtWG83QmhXbTlJaE9VWUFJR2Z5S29UZXk3N3N2OGdOS3Jzek51MFhkT013MnZyZEFBLXVFQWFIWjFXdFE3aHh1RFhFQlZxY2tfLUNwREhCdFhiSk5LMXJXSld6V2VOWld0UWx6Y2VZTDZZV3dLWGd1OFJobXp3dkpFUHN5ZmhRdDFXZ3RyQ3TSAcwBQVVfeXFMUFpqRkFaTndacFhkWjQ4bkQtWV9maWJtSVVpdF96MHhxdnd2MlB3SVlXdjFSek1aVzdlcmgwSWtwcklzNGs2bVhvN0JoV205SWhPVVlBSUdmeUtvVGV5NzdzdjhnTktyc3pOdTBYZE9NdzJ2cmRBQS11RUFhSFoxV3RRN2h4dURYRUJWcWNrXy1DcERIQnRYYkpOSzFyV0pXeldlTlpXdFFsemNlWUw2WVd3S1hndThSaG16d3ZKRVBzeWZoUXQxV2d0ckN0?oc=5",
-   "source": "The Week",
-   "lane": "deals",
-   "published": "2026-12-04T04:28:00+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "1360a8522b7e6120",
-   "coverage": 2,
-   "heat": 1,
-   "dental": false
-  },
-  {
    "id": "ecf5aa998c8aa753",
    "title": "Synechron acquires Mantel for industry boost",
    "summary": "",
@@ -84162,51 +82708,6 @@
    "dental": false
   },
   {
-   "id": "0f179bfb982919c3",
-   "title": "Could Court Appeals and Medtech Milestones Shape BPH Energy (ASX:BPH) After the PEP11 Ruling?",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTWxBWUgxZUwydUpjLV9aVDRtWU9PUkFXbENQQ2hfVGRXOFE4WWlscldHd1Uxb1RMdDJ3UlBHTFlNZ3hHOEJGWFZTV1RGQkZmYlYtRHBFZUxzaTI3dTk2dEJIWE95cmN4eHl4Y1ZWSGRXTnJMOVk4bkREaWUybFp1ZFFVa09UZ1pCSExGLXhlMmI4ZmtvSDQzaTE5aXlhSFVkc0lNeXlxdFJuS3A0azNQMmtqVmc2MDVlZnF6dFBSZlRxdw?oc=5",
-   "source": "Kalkine",
-   "lane": "deals",
-   "published": "2026-12-04T03:54:00+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "0f179bfb982919c3",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "f199fb5cc88d34f2",
-   "title": "What To Expect From Big Caring Group Following Its Blockbuster IPO?",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObThaNWRKMUJPcm5lTjNhcGVjOWJKeUdoTDYtT0hoV2IzUTR2SnVpczBUTXVQcHkxVlZtWV9QSXhfN2pUVnRTQ3JiS0tDMWRJcHNqR2o1Y3JjUEV6SzZ3eVVUajJjRl9zTlJpTWp6TktqNHdQaWx6ekptQUZFMkV2cExSRXdUbktieVZMZVlPWDU2YlU5T1R6Wkh3VVQ2ZER6ZTA5aTBrUENlbU95aUdQMQ?oc=5",
-   "source": "BusinessToday Malaysia",
-   "lane": "deals",
-   "published": "2026-12-04T03:51:33+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "f199fb5cc88d34f2",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "aac10ae1c96d55a6",
-   "title": "InCred Holdings to launch Rs 1 494-cr IPO on Dec 9 price band fixed at Rs 123-130",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOOGg5RWxkRG1YVzFSNnc0WUpnNkljc1diMHEteXBYMkVrcE9EOV9jOGtCbkxMSUlxUEY5b0VsWllPWkI4Slo5UXU4U1VCUVRhb1JNelA3UHhQUlljbmplWC1iUmg3MXEwZkhvUlJoc1luM3pZZmtqUTU4YnRTMVE3YUdqMFNpdTNPXzlnQkwzQ2E1QmpreU1EcS12TGY3MjBBT0lyNVZhSmRzam1ydjlEV1BTS3RxZkFyd2VEaUlaaWcwUDdkU0xlWFBZNktuSzhHa28wSUg1OWxQTjVRQkRj0gHfAUFVX3lxTE44aDlFbGREbVhXMVI2dzRZSmc2SWNzV2IwcS15cFgyRWtwT0Q5X2M4a0JuTExJSXFQRjlvRWxaWU9aQjhKWjlRdThTVUJRVGFvUk16UDdQeFBSWWNuamVYLWJSaDcxcTBmSG9SUmhzWW4zellma2pRNThidFMxUTdhR2owU2l1M09fOWdCTDNDYTVCamt5TURxLXZMZjcyMEFPSXI1VmFKZHNqbXJ2OURXUFNLdHFmQXJ3ZURpSVppZzBQN2RTTGVYUFk2S25LOEdrbzBJSDU5bFBONVFCRGM?oc=5",
-   "source": "The Week",
-   "lane": "deals",
-   "published": "2026-12-04T03:28:00+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "aac10ae1c96d55a6",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
    "id": "d4e1e2ed85d3fe5c",
    "title": "Takeaways from a combative Senate hearing for Nvidia CEO Jensen Huang",
    "summary": "",
@@ -84217,21 +82718,6 @@
    "tier": 0,
    "first_seen": "2026-12-05T00:56:57.763789+00:00",
    "cluster": "d4e1e2ed85d3fe5c",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "251e4ce82467198e",
-   "title": "Matangi Rubber IPO allotment today: How to check status on Bigshare Services, NSE and BSE",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQU0VDbzAyelJVVG01SlJMT1lIVVJmWW1YbTU4X2FYcXJkTVRKMGpkckdaZ19RcGFXNUQ1anVtbk90cTRmSFJ6bUhLZTc0YUNJRElZdWJMRWJVc1pKVll6OFR4Q3Q1Zmd1cVp3SWxZa284c2JXR3VvRVhDSmViVENlTDd3bFlrTjZreExnV2Vwa2ZCZmdWZEd2bjE1c1RfRXRiYk4yNThRaE9GZGxKSlgtN09fcmp2UkRKS2dGRzdtMXBmSGJLS3NEalBOZV80N3BNYnFIcTVtSUt1b2w4SDlFYWd3MUIyOGg2TU9YOHNOT1nSAfYBQVVfeXFMT3ZQVUtXWU5KcGhqQjc4YUtHa2thUjZCSENHci1LUURWTk4yZ05rMmpVWnlybnc4MkNmR1VmWUNuTlBkeGZGbWFZUEg2S2RLa1lhWWljaTlId1kwZG40cWN5TnN2NVZBd29sSUJJWXdKUWRVOHNwQjhqZi1MUS1ZTjBhdTZMODU0N3I2Rlc0dHk4N05nQXc5MUpEQ3lBMFRVNlN0bmhDTjl0dGREV1RUa1pXSXloTng1N1U4NlptbFM1anNPdDhvLVdaWnRhNXpBWTVyRWlGM2dwdFNqZWU4eWMwcnU1UFIybE1CeFVUSEJnemhkc0FR?oc=5",
-   "source": "The Economic Times",
-   "lane": "deals",
-   "published": "2026-12-04T02:38:00+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "251e4ce82467198e",
    "coverage": 1,
    "heat": 1,
    "dental": false
@@ -84282,21 +82768,6 @@
    "dental": false
   },
   {
-   "id": "7aa9528778ff8c43",
-   "title": "Anupam Mittal, Goldman Sachs-backed Travelstack Tech IPO opens for subscription today: Should you apply?",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOUjE5SjNZbUhaLWRqNGU5aGNaZnN3VGxEakZjN2JhaXpGbi1DaDdkaS1mMm1yZFhVZEZEOEtBMVVKX3B0U1ZQZkJGRWk0MVN2VGpkSEgwY3dOcldtUUt3NTZUdEdkOHVMNm9ySDNUNVpJWi0xbkhLTlk4VFF4N3pvRTk1ekEtTlduSUVvaFFwMXFnRzJaYV9CUE41RXh6cEprTlkyOXpLdVFMZFdCU1BaZXlvZGItOGtjdkp5ckNHYlpHYUJYMjdpd0lBWEF2cGo0cGd4WXdmYkFKZXRhTGptREdrS25zSGp4aXN4YXgwUE1TaDRsLUhoYWR4RHVXTzlnQUNr0gGIAkFVX3lxTE44aXhMTlQ0UDQ2UWRKamY4cnNuTDAwcGRQQ2l1cWVpQlVHQjI1cVhqLUtFaTBlRTBtZ3Z0SVJJb0QzXzhXWU9UZnh4NXRna2NzaWpmU0xzUjd2b19sV25xT2VzcDRfY1lXblR5NVFRTGxvWVFIM2FjNzNucFVqTzlMazFqOTlDcUJobUQ3ajhJOU9oYWN5c25HX2JVbF9rR1Q0TlVpMkdOeTcyelBES3ZPYVhnSnRJczlEZUNXcHMyQzJhM2NjVjIzdEtwY2xpbkNzdDlQcXlnRVktX001NjlMaEJPVUVlLXAxSVpESFFXUU5IcTdqLXZpbkxnWEI0UHRtampmXzQ3Xw?oc=5",
-   "source": "The Economic Times",
-   "lane": "deals",
-   "published": "2026-12-04T02:23:58+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "7aa9528778ff8c43",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
    "id": "7656ce22602687a9",
    "title": "Scoping review identifies governance gaps for generative AI in health professions education",
    "summary": "",
@@ -84327,21 +82798,6 @@
    "dental": false
   },
   {
-   "id": "3640b71eb08e41d1",
-   "title": "[RSNA 2026] Korean startup Barreleye runs breast ultrasound AI on GE scanners",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYdmc0RmFkazlEbUotMElGaFgzVU0wOXBqcmQzOHBERFhuN3EwR29FQ1dHUFRDVy1MSGY4b05aSlRmYlZKY0ZfQ2N4cGtfcUszWDU1LVR2eGk2c0lNcXNib1VzemZ4T293eEJRUkx6TTN1UdIBckFVX3lxTFBYdmc0RmFkazlEbUotMElGaFgzVU0wOXBqcmQzOHBERFhuN3EwR29FQ1dHUFRDVy1MSGY4b05aSlRmYlZKY0ZfQ2N4cGtfcUszWDU1LVR2eGk2c0lNcXNib1VzemZ4T293eEJRUkx6TTN1UQ?oc=5",
-   "source": "Korea Biomedical Review",
-   "lane": "regulatory",
-   "published": "2026-12-04T01:23:17+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "d7b50574d8a8a0be",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
    "id": "d7b50574d8a8a0be",
    "title": "[RSNA 2026] Korean startup Barreleye runs breast ultrasound AI on GE scanners",
    "summary": "",
@@ -84367,81 +82823,6 @@
    "tier": 0,
    "first_seen": "2026-12-05T00:56:57.763789+00:00",
    "cluster": "0b6d9accfbe46d4e",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "8a4481c83727b97c",
-   "title": "India Inc raises record Rs 1.77 lakh crore through IPOs in 2026",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTEwtZ2lrcF9lWEFEWHcxNDJPT1pwUjVqR09jOTNZUXNHVlJTV3FhVE8yaWdFaThvVmE4MVpOS1pmQjRGbXJkc1lQVzdDRzU0MmJlUUZOemNOeHNsOG1FcUh4NE1mUWxuYlV0V01RQnlBb2FtSGhtVFNsd2pfa2ttZ0FRN3ZwRU94cURFb0NpV2ZwQnNiNVlwOHlTYXJ6SDdYWXVZaTJkeGp0UTFJd2JTZ3IwQ1RLTURWZ1dwREpNQ2J3MXlERDJlTVNKM1hkVC1m0gHWAUFVX3lxTE1UUnVkd25PNUlWY2w0ak9fay1yWkZwLThOaHZZV0FVMkgtZ3FRc0QxZURGNWtLU29UQkhnMlFXdWRKV2xmcVRKZW0wNkFzMHE2SGUxd0hvUUlzRzRqRVZxMy14QWRUWkRwVHh1UmFxWDVUMnpDRnIxRk1pWDVIYzRmWDJYWjEyblRRVXFQN1RiX2NKbU1vQ0l4VHJsR1BNcmNHVnVnVXRURExxTlk2RWtvZmFacjlLQ1hYWFVDN3F1blFiUzdWaFZsMmk2ckZHZjFvOTlmZmc?oc=5",
-   "source": "The Economic Times",
-   "lane": "deals",
-   "published": "2026-12-04T00:46:24+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "8a4481c83727b97c",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "e268b2e768d257f0",
-   "title": "ACR urges Medicare to change coverage rules for peripheral nerve procedures",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRW1nX204SjZheE9OT2hqLU5sNVNtaTdPSURUY1pzTFVUSllVQmVHVkxyWExtUnBaWm4xYWlIa0NUUFpXSWtHZGhGQTY2RkxTMk9jdlA1LXdqSFhMZk04Z3djNlJUWmVWUUJBa2hvN0FnelVRSm1vVmQxZkJrVHBpSHFvV3RoU2t4b3dJSV9LbUp1OEU3QVJQMkl5YUU2ZzFlNEh2TUszZS1FNTRaSTNZSFB3NTVMRjRsZ20zQS1CaXlySWFEdnVndVhWeEpjeEctS2xJdTRaM3dyZ0NaTWtN?oc=5",
-   "source": "Radiology Business",
-   "lane": "regulatory",
-   "published": "2026-12-04T00:41:27+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "e268b2e768d257f0",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "51f5e3ddbe385782",
-   "title": "80% of patients respond well to image-guided pain procedure after knee replacement, study finds",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNSFV3MWs5b0ZCMTRtUjdnVFpjdHBwWXdBbW5nYXRXa1RBbVhxeGh6dGYxY3VkTWpmZ2o5dDU3MVhQZmUzYmROaFZ0YXQ3U0hmZ3ZMN0NJeGdqQnVZOGRpRlFWcjJLb2VlZUtUQWp4SXJXSkc0N0hlWFdEeEhIRnA5TGpYVzBielFJUHlEQTYzUkJaX3V6VG84eFlsM19xUGtqVFRqRXJKTlZUbjFqa0lYbVNMSV9jRUZiZld2RFF2RUM5X2FLRE5FV1JaUGo0S3NoVm9nNkh3MUphSURzT1Ywa21ZazNKRGFRYXVBTGZjUlJDZGRkLTJrUA?oc=5",
-   "source": "Radiology Business",
-   "lane": "regulatory",
-   "published": "2026-12-04T00:36:33+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "51f5e3ddbe385782",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "536738b575436100",
-   "title": "HHS Announces Second Year of Rural Health Transformation Awards",
-   "summary": "The US Department of Health and Human Services (HHS), through the Centers for Medicare & Medicaid Services (CMS), announced $10 billion in funding for the Rural Health Transformation Program, with awards going to all 50 states. The administration said it has distributed $20 billion through the program so far, with…",
-   "url": "https://jamanetwork.com/journals/jama/fullarticle/2857764",
-   "source": "JAMA",
-   "lane": "research",
-   "published": "2026-12-04T00:00:00+00:00",
-   "tier": 1,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "536738b575436100",
-   "coverage": 1,
-   "heat": 3,
-   "dental": false
-  },
-  {
-   "id": "f5ef5a5de8709917",
-   "title": "Rethinking clinical workflows before AI",
-   "summary": "npj Digital Medicine, Published online: 04 December 2026; doi:10.1038/s41746-026-03560-y Rethinking clinical workflows before AI",
-   "url": "https://www.nature.com/articles/s41746-026-03560-y",
-   "source": "npj Digital Medicine",
-   "lane": "research",
-   "published": "2026-12-04T00:00:00+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "f5ef5a5de8709917",
    "coverage": 1,
    "heat": 1,
    "dental": false
@@ -84507,171 +82888,6 @@
    "dental": false
   },
   {
-   "id": "5f4a922fa863a7e9",
-   "title": "John 3:16 Ministries Celebrates Dental Clinic Ribbon Cutting",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNVpjVENWZG9kTnNLOG1TYXZ1S2JxMW9Cdkd3Q3JXa2dVZkdQRXk3Z3VuMTlYZWpVVG9pUV9OLUdSME50Ul9oeGIxQnE2NVRFMVpkRDNycWV5T1QzTGIwRkpFVzlrWDdMUk1WUWpxOGwwU3p2OWFEeEE5cUVCeXpZNm90VmVKWk15X0pSM3Bqc1JZSTJJYkw1UC13ZmZoNmJrR1M5SHl3?oc=5",
-   "source": "Arkansas Radio",
-   "lane": "industry",
-   "published": "2026-12-03T22:54:25+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "5f4a922fa863a7e9",
-   "coverage": 1,
-   "heat": 1,
-   "dental": true
-  },
-  {
-   "id": "43e378de84d32ca8",
-   "title": "Mercy Dental Group Partners with Dental Intelligence to Deliver a Consistent Patient Experience Across Southern Wisconsin",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa0dtLU1UOVozQWU3WHZ5VklTZXJCY1RpWndsTnVmb0FCQWFBbXdTb1JMaVRHbmx5S2JMWlJ1RGFuSHlnbkd0RFNVM2xrbEtXeWFvSURCV2RySGxaUXJTUTJXREp6YUdLQ0N3ZmRaLW00UENrQ2dlbFpqbkt2ZmpFQV95RThNV2NLV0pwcmVkNU91WXpOWUk1RUt5aw?oc=5",
-   "source": "Yahoo Finance",
-   "lane": "industry",
-   "published": "2026-12-03T22:30:00+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "43e378de84d32ca8",
-   "coverage": 2,
-   "heat": 2,
-   "dental": true
-  },
-  {
-   "id": "9b651590a4bf1787",
-   "title": "FDA must keep pace with ‘revolutionary’ robotic tech, CDRH director says",
-   "summary": "Autonomous and remotely operated robots could bring surgical expertise to rural and underserved U.S. communities, Dr. Michelle Tarver said at an FDA workshop on the risks and benefits of the devices.",
-   "url": "https://www.medtechdive.com/news/fda-must-keep-pace-with-revolutionary-robotic-tech-cdrh-director-says/876344/",
-   "source": "MedTech Dive",
-   "lane": "regulatory",
-   "published": "2026-12-03T20:27:41+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "9b651590a4bf1787",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "1d50212000b36011",
-   "title": "An FDA-cleared smart ring can track blood pressure with no cuff, just as winter may push numbers up",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9STTJydnBzSExyQ0xlcVBzb1phcTA0THhUcVFGNmZzQ01hakRTbm9KckRQaVdQYjhGT2w2bVlIOXA3bjNKQ1RWMjhvTU96SG5od080UG8tS0o3QzFrRTJqd1lMbjZrc0loQ0VTd1oxQdIBb0FVX3lxTE9STTJydnBzSExyQ0xlcVBzb1phcTA0THhUcVFGNmZzQ01hakRTbm9KckRQaVdQYjhGT2w2bVlIOXA3bjNKQ1RWMjhvTU96SG5od080UG8tS0o3QzFrRTJqd1lMbjZrc0loQ0VTd1oxQQ?oc=5",
-   "source": "Charlotte Observer",
-   "lane": "regulatory",
-   "published": "2026-12-03T20:22:43+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "1d50212000b36011",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "e20794c6d3f1a051",
-   "title": "SIOS26 Winter: concrete AI lands in Milan on December 16",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeEdPMjJfaGpaYldpdXpNa29VRGhtN2w0SnN5TEFEX0lPS3hieTMzYmp1aVQ2V3NZdmdfR3JuVFVvM040dXA1NHVEbjJDeXlJRHlpTktQTjBiSkdnNUdXenZfTktURlhTcnZRa3JzYlFZMVNKSjlKR0F3WEtMbWxSTTE2R01sX0E4WGVpdW1QWnBfV0FaSWxLM1loWDB0R2dxNHRWalFCdEFmbE0?oc=5",
-   "source": "Foro3D",
-   "lane": "deals",
-   "published": "2026-12-03T20:18:17+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "e20794c6d3f1a051",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "fb3fb6a909edcc4f",
-   "title": "McCammon Advanced Dentistry Opens in Tulsa",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVl9JSXN6bXBLS3pCdmEwVDBrQUFFVFNVaWk5UjhVRkVJT2huNGVBQVhYV0IxcTd1Q3ZZelBUYUZPYkQxeXFUcHFTb0c4WnJ1OC1hS0xYcGlBN1BOWG42YmFCa3l5bDV1RXQxTnZxNzQ2c2pFbHdxZUYzaVpJNkZtYVpwcG9wZ1dUMUxkbVFDUVo2UQ?oc=5",
-   "source": "Briefs Finance",
-   "lane": "industry",
-   "published": "2026-12-03T20:03:00+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "fb3fb6a909edcc4f",
-   "coverage": 1,
-   "heat": 1,
-   "dental": true
-  },
-  {
-   "id": "d3e3e574b52b5b94",
-   "title": "Circeus Expands AI Software Portfolio With Testersuite Acquisition",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRWIzMG0xTkNlajVtQXZhOG56UmhEdVpsUnV1YkJZVkROeXlxOFFPYk42dUJINjlubzdPb0R4SGdybGpQWXFiSjBtTG1QTXFYT1Roc2ptVG1jd2MtZ0otZmczM0VlemJXMGNWemR0anVwNHhJdWZRRG9oZ05sUXZsYml2M1JYU0J5clpmc2U5aw?oc=5",
-   "source": "Pulse 2.0",
-   "lane": "deals",
-   "published": "2026-12-03T19:58:57+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "d3e3e574b52b5b94",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "4d33172376cbfe70",
-   "title": "Antidote Health reaches $1.2 billion valuation after $200 million financing",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5SX2tjbW9NTTdDd1VQR29SN256YTdWRTJER1IwdjdlN19kcTRCVF9fR2pFemhfQmsxMTc1Rk94b3BacFJtMUZVMjZNZDNMUmhsbGMxY3BaWkhnakFUUEZFWGRhZkRKaXM?oc=5",
-   "source": "CTech",
-   "lane": "deals",
-   "published": "2026-12-03T19:34:00+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "4d33172376cbfe70",
-   "coverage": 1,
-   "heat": 2,
-   "dental": false
-  },
-  {
-   "id": "4a12fd1159260de4",
-   "title": "Integris Medtech IPO Day 1 Subscription 4 Dec 2026",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPXzVvV0J0N3BFZVEtTGN4REV4d25TTXhndWhhaUFQVmVHY2RXVnZoQWlLMl9XZlRfdnk3YnlIWGFlM2gzNDE5WjJxY0pqMlloS3ZMWEx6REp3V2ZBM0JDVXJvQnlrYWh1Mk1Za3JSMFlLUFh1M3d0N204d0VtQmhhVUpVWWo5RElZbHh1ZHFwZ1BDS1dpeTNaMHNLTlYxdF9nV2c?oc=5",
-   "source": "Univest",
-   "lane": "deals",
-   "published": "2026-12-03T19:19:00+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "4a12fd1159260de4",
-   "coverage": 2,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "ed026e12bf1caa9c",
-   "title": "Raw milk social media videos are often inaccurate, study finds",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wUjJBRGVrQlJ1N18xdHRTeHdGbFM5YWxGUUFUNnRrUmp1YmJTMFd2YUN2ZS12dUZ2bjdpWDZIVGtiN3FZZ1Jvd096ZjZGdGtidklaWTE3YWhvNk1M?oc=5",
-   "source": "EurekAlert!",
-   "lane": "deals",
-   "published": "2026-12-03T19:12:22+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "ed026e12bf1caa9c",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "bc57bf54202da476",
-   "title": "Askel Healthcare Raises $10.8M for Pioneering Knee Cartilage Implant",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdEVBeDdZZzlyZ3dlQVRDOEpRX3czSElJUVdGSzJvZjBYQldSYXlOTmRxR3RILVFfUHhMblJ2Q283OXhyZS1vSFg3UXB1RDc2eHVka2Foc2duR1l6bnhvSFNUNk5kckttMmRPVFVHOHZtRnoxUGxjVEk2X3NmaG9uZ0NlMDNYTkN6VzFoMlpwQkJ4d3lWbEdZSTNEdjNMZ3J2dkxUZk80S3FINFk5eTR0Nw?oc=5",
-   "source": "HIT Consultant",
-   "lane": "deals",
-   "published": "2026-12-03T18:38:18+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "bc57bf54202da476",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
    "id": "39d8b43db42182cb",
    "title": "Why payors are the wrong owners of lifetime value",
    "summary": "More from my conversation with Baylor Scott & White’s CEO",
@@ -84682,51 +82898,6 @@
    "tier": 0,
    "first_seen": "2026-12-25T17:44:36.033371+00:00",
    "cluster": "39d8b43db42182cb",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "b7b5e437442245db",
-   "title": "Lunit Introduces AI Monitoring to Aid Breast Imaging Programs",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONkprUTRPeXcySjdyTWJhbnV1MEVVaVYwV2p3bFFyUmMwdDh2MUVYV2VyUkxUWkhYUXM5SWdiREFBcEZBOWNOeHU3NEJRc1JhbHRRLVpTcnF6OGFfdF85TzFPX0U0dlhUYkd3SkplM2dQOVQ0LWY0TkIwOEVNMEpsczZzRktNYzZQQWIxVV9QZHhFNzh4X1hV?oc=5",
-   "source": "Imaging Technology News",
-   "lane": "regulatory",
-   "published": "2026-12-03T18:21:24+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "b7b5e437442245db",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "88a71a6a26f84a46",
-   "title": "Evvy's Priyanka Jain Says a 16-Year Research Ban Left Women's Health Data 30% Blind",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HZ3FwYVVDMHJvbmpPc0taQ1NDY3ZxQWUwS1BOV2Y1WDcxVnZ4UUhkc0tibnlFVzNTa1YzT0c4cmc1X2drQ3RUbEJObm96cHcyd2I1eUFSSXRtb00?oc=5",
-   "source": "BigGo Finance",
-   "lane": "deals",
-   "published": "2026-12-03T18:08:00+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "88a71a6a26f84a46",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "89d857a33b0e8b9d",
-   "title": "Beta Bionics gains as FDA clears insulin dosing algorithm",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYVVZX3o2YXdfdVhnS0t5T0N0NlF2RDhhUTFjazBvYU1YaUo2M2gyVFZGbnk1WXNyb3o2b2lBNUlYZXJlNl9vYWhCM3FOMlpEUEw4YTAwbTlDWkFIdTdaS1c2VVZCOUlKLVlfaWctZjJ2N0xEOE9Yd0lvTWhMM090U1VuZzhYajM5Y0tQV2xiMzc1Zw?oc=5",
-   "source": "Seeking Alpha",
-   "lane": "regulatory",
-   "published": "2026-12-03T18:07:30+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "89d857a33b0e8b9d",
    "coverage": 1,
    "heat": 1,
    "dental": false
@@ -85918,81 +84089,6 @@
    "dental": false
   },
   {
-   "id": "0d357e5a8c7e3641",
-   "title": "[Articles] Personalised mobile health coaching from early pregnancy to 12-months postpartum for females at risk of gestational diabetes (Bump2Baby and Me): a multicentre, randomised controlled trial",
-   "summary": "Personalised mHealth coaching spanning pregnancy and an extended postpartum support period did not reduce mean maternal BMI at 12 months compared with usual care. Findings suggest that mHealth interventions targeting at-risk females might benefit from addressing a broader range of maternal health outcomes beyond…",
-   "url": "https://www.thelancet.com/journals/landig/article/PIIS2589-7500(26)00082-8/fulltext?rss=yes",
-   "source": "Lancet Digital Health",
-   "lane": "research",
-   "published": "2026-11-12T23:30:02+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "0d357e5a8c7e3641",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "7d8f7616567c5b95",
-   "title": "Oura’s Overpay",
-   "summary": "diving into the marquee health tech deal of Q4 along with a one-pager on HCA",
-   "url": "https://hospitalogy.com/p/oura-s-overpay",
-   "source": "Hospitalogy (Blake Madden)",
-   "lane": "takes",
-   "published": "2026-11-12T22:27:09+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "7d8f7616567c5b95",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "c09500ed7bf9c459",
-   "title": "What patients want from virtual care, and what operators should do about it",
-   "summary": "Bridge surveyed 2,016 U.S. patients about how they find, use, and pay for virtual care. Three findings stood out to me as particularly important for companies trying to grow.",
-   "url": "https://www.secondopinion.media/what-patients-want-from-virtual-care-and-what-operators-should-do-about-it/",
-   "source": "Second Opinion (Christina Farr)",
-   "lane": "takes",
-   "published": "2026-11-12T17:30:06+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "c09500ed7bf9c459",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "73c191d66d4d237a",
-   "title": "[Comment] A novel ageing biomarker captures ageing trajectories from longitudinal electronic health records",
-   "summary": "Unlike chronological age, which simply measures years lived since birth, biological age reflects the actual functional and physical conditions of organs and systems, shaped by genetics, lifestyle, and environment. Emerging ageing biomarkers derived from molecular, clinical, and medical imaging data have been proposed…",
-   "url": "https://www.thelancet.com/journals/landig/article/PIIS2589-7500(26)00118-4/fulltext?rss=yes",
-   "source": "Lancet Digital Health",
-   "lane": "research",
-   "published": "2026-11-12T15:43:05+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "73c191d66d4d237a",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "52f31c9782732aae",
-   "title": "[Articles] ClinicalAge, a framework for modelling ageing trajectories from longitudinal electronic health records in the UK: a model development and validation study",
-   "summary": "ClinicalAge is a non-invasive biomarker that leverages routinely collected EHR data to quantify ageing across the life course. It shows strong associations with ageing-related biomarkers, functional decline, disease risk, and mortality. Its interpretability and anticipatory signal offer a practical tool for the early…",
-   "url": "https://www.thelancet.com/journals/landig/article/PIIS2589-7500(26)00083-X/fulltext?rss=yes",
-   "source": "Lancet Digital Health",
-   "lane": "research",
-   "published": "2026-11-12T15:43:05+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "73c191d66d4d237a",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
    "id": "e3d1ee44fa2597eb",
    "title": "510(k) cleared: A2Z-Omni-Triage (A2z Radiology Ai, Inc.)",
    "summary": "Radiology panel. K262765, decision 2026-11-12. Official database entries usually appear weeks after the decision.",
@@ -86498,21 +84594,6 @@
    "tier": 0,
    "first_seen": "2026-12-06T00:01:55.933988+00:00",
    "cluster": "ab01830999ea962a",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "4a199d5aaee180d8",
-   "title": "FDA Launches New Program to Advance Neuroscience Medical Product Development",
-   "summary": "FDA announces the launch of the Neuroscience Advancement and Innovation Nexus (NAIN), a new agency program aligned with the Trump Administration’s efforts to accelerate medical innovation and deliver breakthrough treatments.",
-   "url": "http://www.fda.gov/news-events/press-announcements/fda-launches-new-program-advance-neuroscience-medical-product-development",
-   "source": "FDA press releases",
-   "lane": "regulatory",
-   "published": "2026-10-22T16:58:19+00:00",
-   "tier": 1,
-   "first_seen": "2026-12-04T17:56:50.821110+00:00",
-   "cluster": "4a199d5aaee180d8",
    "coverage": 1,
    "heat": 1,
    "dental": false
