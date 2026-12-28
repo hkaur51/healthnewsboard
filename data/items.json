@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T23:51:28.523565+00:00",
+ "generated_at": "2026-12-28T06:28:55.382771+00:00",
  "sources": [
   {
    "name": "STAT",
@@ -8,8 +8,9 @@
   },
   {
    "name": "Fierce Healthcare",
-   "ok": true,
-   "count": 14
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.fiercehealthcare.com/rss/xml"
   },
   {
    "name": "Fierce Biotech",
@@ -121,8 +122,9 @@
   },
   {
    "name": "FDA press releases",
-   "ok": true,
-   "count": 20
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: 401 Client Error: Unauthorized for url: https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml"
   },
   {
    "name": "Out-Of-Pocket (Nikhil Krishnan)",
@@ -141,21 +143,18 @@
   },
   {
    "name": "Health API Guy (Brendan Keeley)",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://healthapiguy.substack.com/feed"
+   "ok": true,
+   "count": 20
   },
   {
    "name": "Ground Truths (Eric Topol)",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://erictopol.substack.com/feed"
+   "ok": true,
+   "count": 20
   },
   {
    "name": "Doctor Penguin (AI in medicine papers)",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://doctorpenguin.substack.com/feed"
+   "ok": true,
+   "count": 20
   },
   {
    "name": "The Health Care Blog",
@@ -186,12 +185,12 @@
   {
    "name": "Google News: (\"digital health\" OR healthtech OR \"health tech\"…",
    "ok": true,
-   "count": 12
+   "count": 10
   },
   {
    "name": "Google News: (healthcare OR hospital OR pharma OR medtech) (a…",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "name": "Google News: (\"FDA clearance\" OR \"FDA clears\" OR \"510(k)\" OR …",
@@ -201,7 +200,7 @@
   {
    "name": "Google News: CMS (rule OR reimbursement OR payment) (AI OR di…",
    "ok": true,
-   "count": 14
+   "count": 25
   },
   {
    "name": "Google News: (dental OR dentistry) (AI OR startup OR funding …",
@@ -216,10 +215,370 @@
   {
    "name": "FDA 510(k) database",
    "ok": true,
-   "count": 30
+   "count": 29
   }
  ],
  "items": [
+  {
+   "id": "df1166a3fbf30ba6",
+   "title": "MCP Could Connect Health AI. Can It Make the Data Trustworthy in 2027?",
+   "summary": "The wearable says seven hours of sleep. The AI assistant says eleven. Neither system has necessarily malfunctioned. The discrepancy might be a time zone conversion, a duplicate sleep session, or a tool that returned time in bed when the assistant asked for time asleep. It sounds like a small technical issue until the…",
+   "url": "https://hitconsultant.net/2026/12/28/mcp-could-connect-health-ai-trustworthy-data-bryan-barash/",
+   "source": "HIT Consultant",
+   "lane": "industry",
+   "published": "2026-12-28T06:15:00+00:00",
+   "tier": 0,
+   "first_seen": "2026-12-28T06:28:55.382771+00:00",
+   "cluster": "df1166a3fbf30ba6",
+   "coverage": 1,
+   "heat": 2,
+   "dental": false
+  },
+  {
+   "id": "8d237a1f8add5cbb",
+   "title": "Wrap 2026: Korea hands AI the keys before the rules",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1kLXRQNHhxQXVMWTdpOTAwWFluRVpsYXo0QmNTSUR4MU4yMlRpNFpXZFRsNEhEb01pX09wVmowQmtEemd6NF9McTRCQmdoTUx6bk50WklyQ2RCWDA?oc=5",
+   "source": "Aju Press",
+   "lane": "industry",
+   "published": "2026-12-28T06:02:32+00:00",
+   "tier": 0,
+   "first_seen": "2026-12-28T06:28:55.382771+00:00",
+   "cluster": "8d237a1f8add5cbb",
+   "coverage": 1,
+   "heat": 2,
+   "dental": false
+  },
+  {
+   "id": "5d9df306f8b2910f",
+   "title": "The Red Cross: Then and Now",
+   "summary": "By MIKE MAGEE “The Red Cross is a part of us — it has come to stay — and like the sturdy oak, its spreading branches shall yet encompass and shelter the Continue reading...",
+   "url": "https://thehealthcareblog.com/blog/2026/12/28/the-red-cross-then-and-now/",
+   "source": "The Health Care Blog",
+   "lane": "takes",
+   "published": "2026-12-28T06:00:00+00:00",
+   "tier": 0,
+   "first_seen": "2026-12-28T06:28:55.382771+00:00",
+   "cluster": "5d9df306f8b2910f",
+   "coverage": 1,
+   "heat": 1,
+   "dental": false
+  },
+  {
+   "id": "9fce1d215f6871d0",
+   "title": "Axis Bank latest to report cyber incident as attacks on financial institutions mount",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPZWdiLTZ2d0pRMUgzYmg5TVB4aExqekdiQ0VBRUtVV0N2X3dSN0FQTGxpVlJrM05tXzhtblVPRFk4WExPeFp4eE9VMzBNRF9BNGpTdjBVWWt2RVdyR0N3UUJFZ1UzQmpuRHZHU0hKZy1RRnRNaEx4WjZXTmNtQ3FtNHo4ZmVfTlN0NUpYTGtEYUFaeEZTR3pleDZFMmMxWHE4LWNYZjlWU3k4aW1SaXc5QmJsQlRqM2ZjMzZkR3RpWWRPUUc1Z2tpRTJaUmlGTWlyNVJhWXhFaW5qY1k5U0s2MGRDVmUwYTlRTkNrVjFzNjU0T2JmQ3lkTHJUMy01U1Zp0gGGAkFVX3lxTE9LQktrVDQ0X2ZPRTUwUHM3aDhXNmFiTXVpS2xGWjVHNWlLdTc5T01XNEdZaFZ6WV9vR0FQdi15M1ItODVNTXpLSkc2REpwTXFpbWFaczVCRG9iVF9lalV1cGlvUXBDUjFSeDlVTm5qcEg3NXVLVWNUOWRWVy1PVk1HZnA2bEZJbmJLeE80S3Z5eTJMRHJ1TGRGa3ctWTZSRmZmUnBzZE1MM2FzY1RzbmVLYXVWZ0FieFdlRnRtcThFVDAyaHNTZmg1WmpXWC1RWElwMHNIenlKVHVucFNKeEZKV3k0UEpNVlNtTG1vQUtqTUwyZlZmc0V4ZXNTTVMtT2Q1cTBTSmc?oc=5",
+   "source": "The Economic Times",
+   "lane": "regulatory",
+   "published": "2026-12-28T05:59:43+00:00",
+   "tier": 0,
+   "first_seen": "2026-12-28T06:28:55.382771+00:00",
+   "cluster": "9fce1d215f6871d0",
+   "coverage": 1,
+   "heat": 1,
+   "dental": false
+  },
+  {
+   "id": "e065b3b4d05f8f6a",
+   "title": "'Country governed by rule of law': Japan executes two death row inmates amid calls to abolish death penal",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPTk96clpWVE5WbTBpb1dQR2tJRXV6VUlpazRPdGM3YUNvZGZFWlBCdWdRWUFZVk9xRHdEYm1NUUI3TGRCQVZhcWdBUDZkemo3YVI2TzVTaXdQNGd5YzZ1MnNvWkI1ZWl2bWdDVkxzMUNkTFA4alk0Y1BpeGpqemlsd1VxdzBKQ2xEVy1Qa1lJRXRtYzl6aXc0b1RVTktZclZwSk1GUU11bmlrMTdISTduMG12clVYb3ZLYUoxejc5MlpDSnZYWk91QUFpSWRiUjkzMW56c2VhdF9hUjhIX0VGLU5aaGhCYjZFX1M3S1NQcnpoS1RFNXFtSldjT201d050YjE2aHBuZ25iaDhCNDczNG1qMVTSAZoCQVVfeXFMT2JvYnpWc1lFXzhTQlZ1MGVLam42elhvYnJOWFdCS25BTnJyMkY4WXVyemRfSzhkUk5uSy1pUlVNZGd1bFFaRFBpanlqM2xxZThCX0hvY2hkZE9SRWpMWXRRY0J5djFUS1N4VzlfeEZ4cUxMQzZ3OGVEN0lwcXdweUVhdDNlY1NvVHVDY2V2NXpmdFZ1RUt5T2paUVc3SW5ESDNsdjBPeHNQQlZLSFAtcmEtVlZRRm14Ti1JYTFKdXIzWjNLNGoyVDJUV1FNTjdXRDFVYWdCZFpzbjQwQ3dXU29DdXEyWmtHVU1Nb0pOc3VMWUZuNWVCQk83QUNYckhrYmRDbm9PcWs1YUFKSURBbVJJWTRfVEo5OUtR?oc=5",
+   "source": "The Times of India",
+   "lane": "regulatory",
+   "published": "2026-12-28T05:43:00+00:00",
+   "tier": 0,
+   "first_seen": "2026-12-28T06:28:55.382771+00:00",
+   "cluster": "e065b3b4d05f8f6a",
+   "coverage": 1,
+   "heat": 1,
+   "dental": false
+  },
+  {
+   "id": "0914f3efbfe711ec",
+   "title": "EPF 2026 changes: Higher salary coverage, easier withdrawals and 7 more PF rule updates employees should know",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQVDA3S1ZCaVBIOEdYYlBBMy1QdDRSMUhnNWdJSlZpLVRiMGRVa21IVmdOSXo0ckhfcVBDc2djSk1lUklPbXRldWtmZmV6NEZqRVVLTEJLTm5NUlFtUXlaY0IxQlNMbXpENFRTS21ZaUUyQzV6RHhjeVlkV2xXZXVlWW55czU1UVZnUGM0M2xRYjc3MTJjS3dwSmNmLTN0RVFsdlJpT0FpSllldk1SU01Lb0FEQWZaTDdTWGJTM3NqblV4LW5DUGlud2FaV0swRXpBSkttMndtajNoTy05Sm1BT3IwNWFsekRmSjEwUlJ0clJxX3hQMk1sRDBqNllNR1Ft?oc=5",
+   "source": "The Economic Times",
+   "lane": "regulatory",
+   "published": "2026-12-28T05:18:34+00:00",
+   "tier": 0,
+   "first_seen": "2026-12-28T06:28:55.382771+00:00",
+   "cluster": "0914f3efbfe711ec",
+   "coverage": 1,
+   "heat": 1,
+   "dental": false
+  },
+  {
+   "id": "64c5590f7fa49d80",
+   "title": "Divorced daughter denied father's family pension, she fought back for her rights; Madhya Pradesh HC rules",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNdVVoNzJrZlMxRkdFYmY4STFfakd1V3hMc0JLTXRKUW1nZ0FXS09Ec245TldKbzdhMDdoUWNWbHRYdUV2SWMtMDZxWTZJeXJXOXRVZF92dlVJRW5aR0ZfVFlicUVsYWlISXE0eXZDaWhQUnB4ekJfV21lT3BDLVp4Wlcwa3RpaEluZjJQUHh1NmZsTVlqR1NhQ3NaY0ZBTGZSZDRMMlYzVGVlejYzazI2Z2FJM01MU0VHM0pmUjBfUm5MQ0NuNndEWnJGWDR6WkFDbGltejNFWW1SRmV5elp5M2RFb3RyYUNtZ2daal9KUE1rSURqQzViaGZKZUpDV2QtUFhpYV9kQlBKZkE5Q2lzMHNMUHZ2dDk4VmpZZlhkOEw2bEs2ZW15QnpnekHSAbICQVVfeXFMUGg4bUNieU9WajY5ZGdkbXhwUmkzbG4wMzk2VDFlY0hxcElMZFQwTUt1SkZqZTdqNGttODR6SGxiU0xrVmktSkc4SlBtc0Q1a2RTOFpaQjZfSklxRTdOOHZFSVQ2b1BTZEtmOV9aQ2lrOG9kelB0UjEyN0tVSHdtQ0JnNEUyaVRKVDdQN1A0cmtkMWxmeDVoeEdjamw1c3gwelh0RUxaRnpUeFZteWZNNjNpeUNFbXRFbXFxRnJ5V2dzbW5kbVBXQ0pCd1JDdDNfVHplZURNVThtSkx6U09veml4cTdrbk1pbHBuTDVKblBQejZEdHRnYjkteVhRV1Vxck45cXhUNmNVN1I2Z1FyaDM5OExabGlpQzdZaHBuUjFJUHU2VS00TVAwTVFTZlhPTHJn?oc=5",
+   "source": "The Economic Times",
+   "lane": "regulatory",
+   "published": "2026-12-28T05:17:34+00:00",
+   "tier": 0,
+   "first_seen": "2026-12-28T06:28:55.382771+00:00",
+   "cluster": "64c5590f7fa49d80",
+   "coverage": 1,
+   "heat": 1,
+   "dental": false
+  },
+  {
+   "id": "2a31f54c692c9ee2",
+   "title": "How Investors Are Reacting To GE HealthCare (GEHC) FDA Clearance for Anesthesia System",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPOXA0Q0UtbkxqQUNIMU0zSXB1Ymx2eFdwbWgyUGRoVGJ0QmZrNGRRVVVRcUZEN2M3OHgzdTNmaUhyVHQ4UkJCNGI2YklKblZtZ1E0MUlPVnAtMkhwa2NxS2dlLUtkNHZGc0tJNzNpMGU0ZXZsQ1ViRWtXNTJ4MmtuY20xbVV3QU5WQUFRNHYxbUdxZ1A1d3YtQm1reGt4d1VtM2xpOWJ0ZDRCbENwMzNGM21GNkZaUmFxZzFOVGpyVzY4cDVneWR1NFFtei1JNV80WlBvY2NMOGd2V3hwLUF6MdIB5gFBVV95cUxNUlhfaVRDY2VEVUxtMERreDlJX05FU3R1bHhGamZfSzBFdDZmb2FOY0lNb3R5UVdBR1d4MG5CXzFER2dJdTlkWGNOVUJWQkJaZkRXT29WMjNucWZlaXRObF80WHZ4N3lNa0NrU2Fnb280YTl1bnBTUnZ0aXd1VVNVM2FleFNFbmtqQTlSbm5FV3JfeVBoWVBaZV9WNW1Bb0pnZkNLRU5tNFgtNFFxaW1UQ0tCQV94OEZxNFlscDlvMGk3UXhRTS1UWjhCRnhpTGpxV2tDaDVHeGpQbFpBN3FiSDI0dHkzZw?oc=5",
+   "source": "Simply Wall St",
+   "lane": "regulatory",
+   "published": "2026-12-28T05:11:47+00:00",
+   "tier": 0,
+   "first_seen": "2026-12-28T06:28:55.382771+00:00",
+   "cluster": "2a31f54c692c9ee2",
+   "coverage": 1,
+   "heat": 1,
+   "dental": false
+  },
+  {
+   "id": "411b15712fc86e57",
+   "title": "Weekly Recap: Acciona Energía merger approved and Acciona secures €1.1345 billion loan",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPX05GUGVuNk5OQ1NWOE9fOUhzRmJLTEZPSE1lZGxZQl8tNGJSRl94UEEzcVpqd2l2cDlpR3V1UU9YTmhFSEQ1cFg1dkdQMXJreWFNZDRPTjNYOWI1VllsZExEcTRZdldhMThfWDh6YWs3TXhmb05ObzZxa05fX19rUHpXQVVsMUEtd1F2anVzVlFIQkYyRUNOQ2RwMHZMVlo2UjNZNjRpTXF1Q1J0cnZET3BHU2NwMF9sM0xaTmhQRGtVY3Q0ZWNfWDFQV3JlaDBsaEhtUVdrbXBseDJRN0x3?oc=5",
+   "source": "TradingView",
+   "lane": "deals",
+   "published": "2026-12-28T05:00:00+00:00",
+   "tier": 0,
+   "first_seen": "2026-12-28T06:28:55.382771+00:00",
+   "cluster": "411b15712fc86e57",
+   "coverage": 1,
+   "heat": 1,
+   "dental": false
+  },
+  {
+   "id": "d9bb245369d1506c",
+   "title": "My top 5 stories of the year",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE13ekx1OXpmd3VDemNTRmxCSjRkUU9PaXI3Qy14dkNvUXBIUVlQSTFMQXJudTJXVF9rb1JOaERmNlZSeWNXb0U5XzVOYjRxNkx3d05LTF9aUFozcHhwNEdMTHQ1clZybUtaVm9YSnY3SXRidw?oc=5",
+   "source": "American Council on Science and Health",
+   "lane": "industry",
+   "published": "2026-12-28T05:00:00+00:00",
+   "tier": 0,
+   "first_seen": "2026-12-28T06:28:55.382771+00:00",
+   "cluster": "d9bb245369d1506c",
+   "coverage": 1,
+   "heat": 1,
+   "dental": false
+  },
+  {
+   "id": "63cf9b01a9ce4b10",
+   "title": "Parliament agenda today: Lok Sabha to debate tribal rights; Rajya Sabha to take up Railways Bill",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOREdhcEkwczdlcTJzRGJvanNudzNFMkhGeGl2dDZXR2lSeWJwOUN0eTRhVmJKOGhxd2RkcDA2RkZocGxqZGFBVmNuM0NWWWE2VGNCeG92QlVOakpLbGVlVFNUanlodXJDRThYTUVBTlZtRkhueGZneXpqcG0wZmpSLVRaVXhwV2Jwc21KeVZwZ0Q5UVNNRGg0MDRmek5mQzhIUU5HMGNuVGdqa3pwRVBVR2xBZWJmWjVNZmtRSnZqbGdkRWlGeEh3WG8xWXQ1bFlNc0d4VFVMbUF1VTVDMWhWRnFPVWVIaVR2U2tOeklxME5xVm5mVDNfVDBqay1xMU5kNzF30gGIAkFVX3lxTFBxbjBnV0tPWDBScVlLbUhRZ2pTOE5GdVdCckw4Um8tODdycUhTal9EaHBndTRHV3h5Nl9acGNhdUk2eVg0ZzZXS2xvdGdGYTFnb0M1dUZneEtzM0s2aFljV1ZkSkRLdGdadVMzQUpMN3dGcndrTFlaRFJFcWx2aXNIQlcwa2YzODdNTFNtV3RKYmQzc25aZzNYN2NfVGNER2tWdHVrcC0yTjN6elVLcEV6R0M4S1Y1T01tWGEyajRjaFFaTUgxUExpdldHcTNmUjI1SS1CUE1oOFV4QUtZdGZuQ2hmTHh0d3o3VXg1dm41TTZyRDQ3S0czOWJnLUhITURNcHBjZDgyRw?oc=5",
+   "source": "The Economic Times",
+   "lane": "regulatory",
+   "published": "2026-12-28T04:23:33+00:00",
+   "tier": 0,
+   "first_seen": "2026-12-28T06:28:55.382771+00:00",
+   "cluster": "63cf9b01a9ce4b10",
+   "coverage": 1,
+   "heat": 1,
+   "dental": false
+  },
+  {
+   "id": "c9ee73b918009d8e",
+   "title": "Axis Bank shares in focus after cybersecurity incident, lender joins growing list of banks affected",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPSGFUTFhRSWVDUkZJaHVJTHdfX3NHYmZVeGx6WHozaFhrdmxkZFdZZFJGX0lNTXRyY0NkNWpndzB0enBJSjhlc3I3M0puMDZ5SWtaYTVoVDhPNUt6SXp4LUJuX19YRk5BSDlxUzlZTGhUblNEVldMZ3V2c0x4cXg4MzNWSi1wdHB0VkFHMHpDdEZ4Y0ZmbHZmcmlZSktFX1prYmlzM0ZpSUhpcWpSRmR1ektNMjV4bHJUdW5adnRQS2t3anUxazFUVUQ3bXRiNURYcUtEME0taXVPMkRENEpUdE95dlZKQjRUYjEweE5jZnZqYUhXVkNwVGdKS1JMa2RwNlHSAYcCQVVfeXFMUHd4YkpacUwySENTUEw2cWVwbGtkWHdnNzRtel9QWEdqd0J1YWZMdUNIZkVPRzRvTjRDTUVzeUtlNFFDekd5VlBCRFh4WXQ3Uk96WlNKN3ktb1MwRWxXSy1vblA4LVU3WXhNeXNOcTN0cmx4Q2UyTlhsZVFGaldQU19MdlJ2UFdZRW5UYXlLWkF0dC01NnI0YUVGNFhRY0liajZUREdUNmpObG5vdVl6N0RGNDlfa013NzI0NnBNdjNGelR1NjZhVFFmczU4Z0pJck1XcHQ3azhqTmMwSHlFYXVuVHZfZzUtWmxjdWtCYzJsNG5UQmozZVEyeTFyQTE3U21IbkctTE0?oc=5",
+   "source": "The Economic Times",
+   "lane": "regulatory",
+   "published": "2026-12-28T03:49:20+00:00",
+   "tier": 0,
+   "first_seen": "2026-12-28T06:28:55.382771+00:00",
+   "cluster": "c9ee73b918009d8e",
+   "coverage": 1,
+   "heat": 1,
+   "dental": false
+  },
+  {
+   "id": "c3e64dc6f4e804bb",
+   "title": "Why are banks temporarily shutting down online services across countries? Cyberattacks targeting payment",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxQNmlPTXczOExZdExseDBldXpoVkxpQWFtVjYtUnZPWllpYXVZQjlscEk5dG1fQzdjTWVkVEVHLXVwOXZGN2V0eENZd3V2YlpjSHhMbWtuVVBJZ1hMNFduVW4xdGxQY2NEVGVXVkY1NWs0YllPOEU5WXZxTXR0RkRYR0RSVGw5WjZyYlY5RVptaXpYZDZBT1BTdUdwRWtOdWlCSnZEbHYyTFZ3RWJKaGlCT0Q0cEdUSFUySjdETmpBUEh0NHJ0T1JwYnJyc19vU0xyaVl3QWQ5Z2M4WjdmUko1aVRLbGp0NWotdTdnTHFqblJKeGlfQnltNVBGT2tmV0Q1UVZJM0w3SndmdkFuNHd2dGhEekwwdk9UbmNLZnlnajAtSjAtR3UtQVZUQTlBS01YZ0dmUEdDU3VvUWhseVl1dGptd05zV21Wdm1WTkI2bUlPZFh4Z1lVSldOcUd3aWZIcUFXZ3g3RTcyTzlGenB6ZTdIQjNTZ1lfYXNXdnZRRk5LN3ZtSGI3R2FBN3VRbGZUVjBHdVQ5cXZoSVZsNWdZZ9IBpgNBVV95cUxPckczcDVHc3RReTZ0Vl9iMEZuSlVMdlM5dGhBSlUxdjBOR0dvUXJGQlQ4dG5XTlJxTnQ1cFk1a0pOek5hZGNDWUhobUt5aGJRUlhvcFZ3U3YydGw4WUpycTE0Uld1bVpiQlhLQ21zeGVEM2pNNEo4bldSUXNKcElEQmduR3U3enJta1E1SU51cER6QzhWY19XM3VrWVhDeFdVUnZmOGkxU0RVNnhtT1pjYjBERnJwM2Rrb2R3TXVYOGotcU8wVFJTQlFmckRLcHI0MjNtT3lOZjRIWUI4Vm83R2tTQUp4aXVBUEU2R2N4c3BXcHZwc2REYXNfWGpfRUVRUmF4aWRhT3h1a0pmNmZtVHlTUFJGeGpvS0hhdDRGTDg2UW1scUVWSkxvUXBUUlc5N3hkUy05M1VseU9XUWZlRDZXUXh1RVdnWEJsTVRiNjkzNXBiam9kRGlOZzllVUNEYjdHUjdVTU9iMllHNkpzdzRaNTk4cWlrZk91TnpheUFUQ0kzckdjT2hIVHBEOUxlTzZYNndkd3RzLTFqenZhM1VISG9odw?oc=5",
+   "source": "The Times of India",
+   "lane": "regulatory",
+   "published": "2026-12-28T03:48:00+00:00",
+   "tier": 0,
+   "first_seen": "2026-12-28T06:28:55.382771+00:00",
+   "cluster": "c3e64dc6f4e804bb",
+   "coverage": 1,
+   "heat": 1,
+   "dental": false
+  },
+  {
+   "id": "bc44e6224da08846",
+   "title": "Jaspreet Kaur Joins CTSI as Head of Talent Acquisition",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBoSHhGYzd5czlXSTBVRzU3YVU4TnJPSk9XNUltcFZQZW9paTMtVkhvSW5MSkt0UGtJSl80UHBlcHo5anBOOXlZS0tLLTBRUENITWdvLUg1WUdoYUo4MU1UQXNlNGE4RWVBSXlId09CR2ZWWWlXdHM2UV9pTFd2M1E?oc=5",
+   "source": "https://hrtoday.in/",
+   "lane": "deals",
+   "published": "2026-12-28T03:44:56+00:00",
+   "tier": 0,
+   "first_seen": "2026-12-10T09:35:04.218406+00:00",
+   "cluster": "bc44e6224da08846",
+   "coverage": 1,
+   "heat": 1,
+   "dental": false
+  },
+  {
+   "id": "494ee3525f6a69e7",
+   "title": "Hong Kong Health Department seeks NGOs for elderly dental outreach scheme",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWHhVbkV6bjk0UElVUW9waThPc0dLR0R2eHZlNldsY1ZHTDZncVJPTmYySzhLZkNzUERfblFpRXZoLWszaXBzekNRYlE4QldKRzBEUV8zYlRMQWFUVl9XUTNUY3N0TnJXZFI0LV83UFUteC1CNmpFZ2VjNzRtM3Z4TkVuTU5QX3VwZTBVSlpfZlVuX0V3TTBwRW85RTkybTRyeGc?oc=5",
+   "source": "China Labour Bulletin",
+   "lane": "industry",
+   "published": "2026-12-28T03:00:00+00:00",
+   "tier": 0,
+   "first_seen": "2026-12-28T06:28:55.382771+00:00",
+   "cluster": "494ee3525f6a69e7",
+   "coverage": 1,
+   "heat": 2,
+   "dental": true
+  },
+  {
+   "id": "b5702e50db770c76",
+   "title": "Malaysia's Maybank restricts web banking in Singapore after cyberattack",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQY0Ztc21mZkhYVVRqREFDVm5WN29ORDBKQWZwdXdQY3U5aEpORnk4OU9uWmhHYWVuMzlOWXFZYVpGMVh1bXRERHpyQ1Q4SlhxZFptWlh4T2RjRXFyUF9GaFg5ampjdVVDVkdPalh6UjUwNW1scVNlYlM1R3h5ZWJaNzBmYVpYUWE4TlU3eXRsa2JKNTU2ZFlKcTlhU082LVJNcDRFTUcwRnJEOWg2UHVhYnh1YnpBRmdqYzRyYWxBWV9FQ2E2NnFZalpYRGxidVZadG9oYjdwX2l5RFlfMFY2Q29PVXJDNUpVUkg1MmdBTEdrWnd2UnlLYkowY1Nkd0s2ZS1hLVpIWUhvNjhX0gGSAkFVX3lxTE8xa1RpUllRaDVOX21CQ3J5aWFlUHU1dFRTSmlEY3F0MENvWlgwblpMbDZINGlFVV9ha1p1UERrZVN4MVg5RFRqejdmRjB0Y3M5M1p1cUdPY0dOYllGMUhNY0FxZE1HbUp1NWtkTGJhVGxkY1lqb1ZMSGFIYzlCbFRGV1pjdTVvMUJCaGJlTEZJeFJUTExwRGJGR3djaFBBVHAxWU9KamppY3Z4dnc3aDc1LUN2QlRVOUJwWlY3Vnl2ZlVrOEZSZTVXcDZ5dkR5bTNGOVA1c3NxbFJmNnl3WWd5SG13MXlNUjNwNGlzS3NQY3BVYnpVZXV1WVVfWTlsU2d6VW9QbGlRby1aZzdUbDI1OUE?oc=5",
+   "source": "The Economic Times",
+   "lane": "regulatory",
+   "published": "2026-12-28T02:52:26+00:00",
+   "tier": 0,
+   "first_seen": "2026-12-28T06:28:55.382771+00:00",
+   "cluster": "b5702e50db770c76",
+   "coverage": 1,
+   "heat": 1,
+   "dental": false
+  },
+  {
+   "id": "a84422d5503d139e",
+   "title": "ET Now Live TV: Business News Live TV Online, Finance & Market News Live Streaming",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBvd2FadGE2UE41MGZPci1jSGJhcFNzbUhJd0FRblJGLTA0OEVRUE1sMW1LTlNxV2M1X0MxTTRXVVQwOGNURmpPadIBTkFVX3lxTE1Zb0xqWlh3RkdWaktyM3Njem8wZFB4VFAtd0tuQklxeGM0cXI4VWVmaWVDb2hma2NNVldvUW1FM29oUFZrcElNdjVZZDZTUQ?oc=5",
+   "source": "ET Now",
+   "lane": "deals",
+   "published": "2026-12-28T02:36:19+00:00",
+   "tier": 0,
+   "first_seen": "2026-12-22T08:52:26.429442+00:00",
+   "cluster": "e35a867abcbbcb80",
+   "coverage": 1,
+   "heat": 1,
+   "dental": false
+  },
+  {
+   "id": "c599c9631e22afd0",
+   "title": "Higher EPS pension: MP asks about timelines for disposal of pending higher pension claims; government resp",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQRVFsNC1KVE9VZXBSUmhWVVhlMWlid2NFQ3FIWUlzbE15UURnNmxTeS1iellzeDUxYi1nZ25JOHRyRGNUR1AtaFZoU2R2a09yZmM4MXNiM1B6ZGlJblFsRUJEa2VzSlNVVHM3T3dQcy14M29Mc0Q0MzBIS0NFVHp3M08tZUJUWjBYcUw4NGRGYnkwRmNzaF80LXl6UHQ4cnEweXUyQ29paDhtNHdOUmlQakpMUTVwOEZjamVwOVVhMGdMWlZXMnJ4QVJXaDAxVmVPRXh0cUFFOVNRMWQ3YVF0Y1VyU3RybDc3LU9jNXZHa1lWTDI0VDYzN2FmOEIyb2o1ZXFEbmJlVHZWRml4LTlaSzBLb0F3YjFhbC1ERzNNdndlUGJJSXVR0gGsAkFVX3lxTE4ydC1ZTFhoUnZ4Y2JKdVM4UHZmdEhZbHAxU1NFa2F2SkRsY2JKcnNGclE3MGhRTzhMUDN2eENWOGtKaDhNTkJZODBEeFJJbUNzSGJOTmMtTUdpZHdsSFVHNDBncXByYW1INURIaGJVVkZVU0hjWmdYbDZESHd3UEtxdTJhbmlGX29YRy1TRUFKc0w5ajc4SWFNNFlYNXBfWVg4UTJ6OHFPRkV2NndNdzMzWjlIOEpjQzI3eFB4SUJZaHpURVhfVFNZRm5Ja3lvT0NJSnNxbFRUNnhfWG40M2xpX2JZWnFpUHhtUF91dHhTUkxzRFNJU1dub05pZzNKQkQyRDNGWDd1REljbHBKQ3p6UGVuM2tDdWtuMTRERVg5QXdLaHhYb24xWk1Gdg?oc=5",
+   "source": "The Economic Times",
+   "lane": "regulatory",
+   "published": "2026-12-28T02:30:00+00:00",
+   "tier": 0,
+   "first_seen": "2026-12-28T06:28:55.382771+00:00",
+   "cluster": "c599c9631e22afd0",
+   "coverage": 1,
+   "heat": 1,
+   "dental": false
+  },
+  {
+   "id": "84d45722c06fc1cc",
+   "title": "8th Pay Commission: 8th CPC can be meaningful boost for consumption in India, claims Mirae Asset Sharekhan",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPczdLTjUwOUJIUkdXd0NiOTQxTjhjMm1FNlN0ZTYySXpaSjZ6MmV2eGcwNFlJVDA2Z0xYZDk3TTFWYmFTZUxGT0llUE01TlNPMlpSQWRlQmxuZlZmNlVpZ29wTG80am9wSHFydUg4Zzhhd0pFZEVUbThVX0NNUXRmS2trNzJDazZGY0Q4RlVlRE1zazJRanR5NUJ2WjA3YjhIalcxWFRxandUVnhfdWcyU2ZlVVItTzVNZ0J4ZGN2RHV4TmpwaGFOZjJSY0ZkTzU4REJwbVFHdXl1WXY0cUo0MzZsdjNYMXdWMzhnckN6a01WWmJneHNoT2xfX3BFQU5QTmFOZVE1SEdhV09NV3JjSVhxS201VDVM0gGeAkFVX3lxTE5aZnBPSl9IRmRxc1pEcFlLLUUxT3lILUUzWTdjNVRPSUw4ZEhSajJXWFE3YldldXFqMEwzSjBpOTloS3ZaVU8xSWxnZExCQm9wWVhaanpTdEdWcGQ2TmNfZ1QxWTVEdXRTVjZ5dkdjQmFKZFJZN2NWQjYyMHZQaHJ2UGtUbzF6LWd4bnA2LUt5RVo2NFNrcGwzekhvSjcwdmJFci05cy1TMm5kWm5wbUtxNW9GS0NqYlpSQkktbW9PZ2ZRbjlRUVNYT1hIVUhUTFlyeDRfRUJITFIyY2VwV0stR28zQkdfT1ZCTGRPTkU0aXZ5V0V4LWlKNC1HUEEzTkRJSEdIWFNoRzZNV2JGWkwyN0UwV3NqRWoyOTNnTXc?oc=5",
+   "source": "The Economic Times",
+   "lane": "regulatory",
+   "published": "2026-12-28T02:30:00+00:00",
+   "tier": 0,
+   "first_seen": "2026-12-28T06:28:55.382771+00:00",
+   "cluster": "84d45722c06fc1cc",
+   "coverage": 1,
+   "heat": 1,
+   "dental": false
+  },
+  {
+   "id": "518f9e98dd170f08",
+   "title": "Health Insurance Claim Denial Statistics 2027: Who Denies Claims, Why, and How Often Appeals Win",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QLV9rMThuNlR3MzZLWUdmTkRRQzVaNUQ4TnpyN0FaTDFIV0x4Nk5FM2pENEdzQTBjcWF6d2NpTnVTeFRNVHVDc04xM1NyaHBlb1hzMVR3T1ZDOUR1WmRzNGNzZnFWRGZWX3EtNw?oc=5",
+   "source": "CoinLaw",
+   "lane": "regulatory",
+   "published": "2026-12-28T01:25:42+00:00",
+   "tier": 0,
+   "first_seen": "2026-12-28T06:28:55.382771+00:00",
+   "cluster": "518f9e98dd170f08",
+   "coverage": 1,
+   "heat": 1,
+   "dental": false
+  },
+  {
+   "id": "e25dfa7b08de83b1",
+   "title": "Top Five Radiology AI Content for 2026",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9UbGVGU1lNc2oyVUZYMk9La2wwTzVURzY2QzZGRW4zcVFMRklHcE1Pb1RZWGcwbXBvMEczODJOOHVuc3pEcHBxeVM1eEVpRGw0TXMzdEVjUDR6T1FxQlVYS1FlM2tZekZaQ3RlQU9ITGtsSzdpWm1HSmJ4dXZXdw?oc=5",
+   "source": "Diagnostic Imaging",
+   "lane": "regulatory",
+   "published": "2026-12-28T01:21:07+00:00",
+   "tier": 0,
+   "first_seen": "2026-12-28T06:28:55.382771+00:00",
+   "cluster": "e25dfa7b08de83b1",
+   "coverage": 1,
+   "heat": 2,
+   "dental": false
+  },
+  {
+   "id": "8121472f57864aa9",
+   "title": "Integris Medtech posts double-digit growth after listing, retains 15% growth guidance",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOdlJzZTdTYmo3UGdma1B4WHhWV2VvN0NJMUJvc19xVHN0d2ZmZFJvZ1Y5TDBXNWVQZTNwdlZjVWFPRG5tVHU5c0ZHeGI2dFhHUXVreW5fcU1ZZ1dfVVFVYnhuSm8ycUp4MTF4cWVnalZYT19qdlJxaVJQX0pYdWV1SnNZeEU4UjFOZjBMdjFfVFpheXF5LUFxa0t3MmlOQjlhbDdCRVBXNkNEYjBHSlJLa0k2REV1NXN1cWJfV3hfYUpIN2VzMVl4TFdSbVBuY2lxckMweVFkbTY5RXFFN1hSMGgzMU1yYnBrbTBsVWN5NllFeVHSAfgBQVVfeXFMT1o0cU1RRkY1RFNWVHVtb1BrQm50Q05tSGVJRnZoRnYxMU52R2NBY1RKaUVId0VtY3g3eEJacmRwNGRLOWl6NExWcXJzc3o0REVnUWtvSGNOcEVvQ0RjWFlnR0tkTHNvYmhSNEVWb0FCRlN3TnBMc0loeVlaazcyQ3Y0aUJ0ZEJwd0xLTmlRSHUzQ1NkM2oxZmVTdEdjcWU5NFhqb2ZXaWhMUVczVVpuMU92YS1JTVZWRHZWQzRXamp1WWdPa0xxYWtrZHowQUxVeEdfMWlLSmhTNDJtelFDcDl0MzM1VGFMT3VrVElEbHJBRllyUWsxVHA?oc=5",
+   "source": "The Economic Times",
+   "lane": "deals",
+   "published": "2026-12-28T01:01:31+00:00",
+   "tier": 0,
+   "first_seen": "2026-12-28T06:28:55.382771+00:00",
+   "cluster": "8121472f57864aa9",
+   "coverage": 1,
+   "heat": 1,
+   "dental": false
+  },
+  {
+   "id": "03b82f317f83acde",
+   "title": "MedLife stock sets January 8 price date for planned share issue",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLWZFZVNNYkhHX3FCYVlNUndfdHFaRkVkUW9DTjQ5MHNhZHBaMnVtWl9oYXE3X3N5eDJqMDI4S1ZsMHdRSktqZTBxbUE2aVI4UHl1OVFTcWFpY2N2S3gzcFBlbGpfVm9PRVZHZ1FaMXlQMnpKdW9pNE5rd0JiVlgwcnJoZzNaZUhwYjFab0hXTDJCbVFsV09wdjUtTDZNU3I2Qm1rQmVxRmtTWGE4cDVyNGs0NjVrU2lBUmZZcVFkaw?oc=5",
+   "source": "AD HOC NEWS",
+   "lane": "industry",
+   "published": "2026-12-28T00:39:08+00:00",
+   "tier": 0,
+   "first_seen": "2026-12-28T06:28:55.382771+00:00",
+   "cluster": "03b82f317f83acde",
+   "coverage": 1,
+   "heat": 1,
+   "dental": false
+  },
+  {
+   "id": "5ed3c1b5677207ca",
+   "title": "No receipt, just deceit",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTVZRX0FuMU5LYzVQeEJXTFFtMm5PYVlXRkZweGRiek83M2ZJTXN2REpqRU4zV3lkdGlheEtSMzJNOWVqbWt5Mlk0aGh5MFo2LWVPbDVQT0ZPSVhKZ3A5S2xZNzgwc1NxY2dlWlNzQU9HNWlydUQ0V3ZsWlA5TzB3NkNZYjNjbGtCcVE2cTBWR3ZKQ1kzREFaS0J0OXJhaWVjdFpIbEpWbmw0bWJBOWfSAbMBQVVfeXFMTTBkNXV2NFpuUzRHZDJSSWZYVGZuNTNNeXZnSmIzdDJRcy1Vei1YbVdaR2k4TFg5bm55cVVZSTJkNUh6bDh4eXQ1VTJkbnhPMWVoQ2JnRzA4a2oxcy1zTUw4aTJaX2ZOUFYtUDhabmN0YjA1VUdfQlZ5VERsTmpDbDdQcXYxUnI2anRPYlBpUXhzbVV2TXl1NUNDNkpsR1NEa1ZwZFVldDRTUVV1M3RZS3F5X0U?oc=5",
+   "source": "Bangalore Mirror",
+   "lane": "regulatory",
+   "published": "2026-12-28T00:30:00+00:00",
+   "tier": 0,
+   "first_seen": "2026-12-28T06:28:55.382771+00:00",
+   "cluster": "5ed3c1b5677207ca",
+   "coverage": 1,
+   "heat": 1,
+   "dental": false
+  },
   {
    "id": "78c8f91a29eac3a7",
    "title": "Asian markets face new cyber attacks as hackers expand targets",
@@ -261,6 +620,21 @@
    "tier": 0,
    "first_seen": "2026-12-27T23:51:28.523565+00:00",
    "cluster": "d647218d6787cd34",
+   "coverage": 1,
+   "heat": 1,
+   "dental": false
+  },
+  {
+   "id": "8741aa43d3cc8a5c",
+   "title": "How to Make Galleri and Whole-Body MRI Better Tests to Detect Cancer",
+   "summary": "Both the r ecent (15 December) FDA approval of GRAIL’s Galleri test and the popularity of whole-body MRI account for more healthy, asymptomatic people turning to these tests to detect cancer. In this edition of Ground Truths, I am going to review the pitfalls of these tests and make recommendations for how they can…",
+   "url": "https://erictopol.substack.com/p/how-to-make-galleri-and-whole-body",
+   "source": "Ground Truths (Eric Topol)",
+   "lane": "takes",
+   "published": "2026-12-27T19:44:43+00:00",
+   "tier": 0,
+   "first_seen": "2026-12-28T06:28:55.382771+00:00",
+   "cluster": "8741aa43d3cc8a5c",
    "coverage": 1,
    "heat": 1,
    "dental": false
@@ -456,6 +830,21 @@
    "tier": 0,
    "first_seen": "2026-12-22T01:23:43.895480+00:00",
    "cluster": "3244e3ca039fcd15",
+   "coverage": 1,
+   "heat": 1,
+   "dental": false
+  },
+  {
+   "id": "b53b986b9c9bf859",
+   "title": "UK's biggest telecom company Vodafone hit by cyberattack, around 25,000 people affected; company says: Ou",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOanl1QmNVWDF5TFkxT3NtaHRmV1h4bFZPOUJFVUJvUE5OaFJPQVl5NEY3dmFPOUFab3RUUzRmLXphTk1vV0JrRnVlbm5UaldmY0NqTFdZUTl3SEE2dEk2VlJKNmxINThoT2FkSmtGS3Q0WEZHWnpaWC1MYi1sckNXYlJQamQ0MkhJSzM0ekZhYTREemVCMUtlY1hObW9pY21aZXBwNHYydjVTM29qNnZBczF0UUhMQXVzNXhBQ0ZIV3BSTks2aVVBSFFKWDd0UXVTbG9VUWk3SVVpekd5aF9zWldhcHFqQnJGb2tDb0c3MFpiaUkzSEhhNE1mNDJ2dGwxdGtaY2dIcC1MWmFHTUQ3aUxoamxJYjNoMTF4X2w3WUJlbDhIZS01ckZUSTJRaEFBWXJhV3FzOGlTNTR0RVHSAcMCQVVfeXFMTXFhd2RDUm9XUkhJazFUUWhGOXZwWV95R1lzbmlrMVgzaF9Oc0JCSjdCRTVkUmNJMTBEZjV4dEtlRXhnOFFPM0NfdUUxM3RQWWNfMkFrN3B1OVJpQXhwbnlHdUV0Y1dka1pVVTcwYVlpSERvTWZVdTdYNGpmRFlVVUF5V0F6bnRjSEFta2x1ZWpIZjBjXzVNV3RsT2VDR1ZOaHpISTAtWTlqUXJFZE5ZTjZOMjI1SkpLMmRSek96dmdWQW53b0lNQ0VvOFJLeGlMeEFKQlI4djN1WDVaNkF5MjRRNmFfRjJ5TmRnckI5TkRkOVZSVG9WUjZtLUVVQUJvM2xXVHEwSzlCY2NRTm5IRXcwV25nUzVrQnNvbjFPd1lPdklNcXVkWTltYTl5T0VuTUlLX2lNX0tEU2NLMGFpUk1yUkk?oc=5",
+   "source": "The Times of India",
+   "lane": "regulatory",
+   "published": "2026-12-27T15:47:00+00:00",
+   "tier": 0,
+   "first_seen": "2026-12-28T06:28:55.382771+00:00",
+   "cluster": "b53b986b9c9bf859",
    "coverage": 1,
    "heat": 1,
    "dental": false
@@ -747,6 +1136,36 @@
    "dental": true
   },
   {
+   "id": "9f1f1f5485ae9395",
+   "title": "As Sergey Brin 'returned' to Google after the company's 'Code Red' in 2022, a phrase he reportedly used t",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNb1gteldxTjF3bHp0QTBTNzh3cWJVUGxUVzBxV2c5VjBWbkNnMkNkaUJFTWU1ZDVxakpLSTdBaWttMXpxbjVCWVB5ekhyQlFzMGNfanhCUGdFcW90QVoxQkh0QlBOa0hVTVVLRE56WWhFVGZVaFVzVVVibjR0cjJZQmllMEJqZW9leTVmMjFNUVAyYkhIVF8zcm8zcXM0WHJDVWFsVGhQME1RcldjZHhULXp0bklycjRxVnVmdHVjUGl2c1p3VVh3VFhfOFVkUW1ob2xJTGtmbkE0aEM5TDdvQnY0Q1FLNWMtUGhBY05zUzFtMklfcmxHZVlEUTNrNjlMRnFqUWNHRzBkQjFRcHdRV1J6TDBqV2ZGampYeFRxdUlJdEpOS2NicUVFYTRYNkxEOEpBaGJBdVBPY3NmUV9sMm5mSlgyU0FlQjhQb2lONjR0N2ZTbkHSAdsCQVVfeXFMTXFBM1NXY21CTU5rZXN2UlJEMDBDcmVOWkpSUEZaNFJsMDk4dHBMRXlrTURwWkFfaGJQSE9ENTdiNmpIQUJoVGNScXI1ekRHUlBSd3lyRUNkMkVucExMQy1uRG9FN3lEMEFSWnN4XzJhVFJtUzFweFBNQTFmLTBQZ1Zvb0JoZVctT1pYU3BvVVNoaE9zajRpdFFJa3JvRHhrN0d1QmtxNm9vQ01wQnV1U3l0ZkFUVHVEMkxDYlJ4RHlEUnJYYVRjaFk2Z2lLV3VMeFVCMkxUdDFfaUp5WVhNRHA2SWpRTFZseHNyY2l5RGppUzRXYkNkM1UzLUxETFVkcGhGNk9OYkNXSURIQzhRR19TbHpNVE9DbWozVFc3TnFCRG8tVE1IQm8tWG1RVVJfY3ZOTEd3VVBkSzNGLXA4RUJSUUFJeDN5dnZGb3Fackh2RW5ENUhVWHR2R1U?oc=5",
+   "source": "The Times of India",
+   "lane": "regulatory",
+   "published": "2026-12-27T09:33:00+00:00",
+   "tier": 0,
+   "first_seen": "2026-12-28T06:28:55.382771+00:00",
+   "cluster": "9f1f1f5485ae9395",
+   "coverage": 1,
+   "heat": 2,
+   "dental": false
+  },
+  {
+   "id": "6e5f1e2fe8a5b837",
+   "title": "Govt plans pilot project to introduce e-health card for 16.4 million",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sWUNBRGl5eU9PVU1HNnV4ZTNMLTY4ZTlya0w3QUoxRlNqeHlvVHNKdks2cG9GM2k4TUhuQ3NZWEZlWFcwbGVkcEM4SmVLZGg2aTNpLWVxZDNmV0XSAWhBVV95cUxNa2FNUUQ2TGVTQ1dPczZFWHI1clJaeU1tNHZUeG1YRGtUUkx3S1BaaWpNb3I1Qy1XTUd0WVlXM2l2UlZpeEpHUTlsM0R1aVhad0pwYWtzQ09QMHJwWE9LNnAwQXg5Y1ZFcA?oc=5",
+   "source": "Prothom Alo English",
+   "lane": "deals",
+   "published": "2026-12-27T09:08:31+00:00",
+   "tier": 0,
+   "first_seen": "2026-12-28T06:28:55.382771+00:00",
+   "cluster": "c596e343fefc1912",
+   "coverage": 3,
+   "heat": 2,
+   "dental": false
+  },
+  {
    "id": "a495ffeb5324f586",
    "title": "[Korean Startup Weekly News #150] Pickle Passes 1M Users, Dalpha Raises 47B Won and Korea Maps Its 2027 Money",
    "summary": "",
@@ -877,7 +1296,7 @@
    "tier": 0,
    "first_seen": "2026-12-27T07:12:56.292525+00:00",
    "cluster": "c596e343fefc1912",
-   "coverage": 2,
+   "coverage": 3,
    "heat": 2,
    "dental": false
   },
@@ -892,7 +1311,7 @@
    "tier": 0,
    "first_seen": "2026-12-27T14:34:25.802595+00:00",
    "cluster": "c596e343fefc1912",
-   "coverage": 2,
+   "coverage": 3,
    "heat": 2,
    "dental": false
   },
@@ -967,7 +1386,7 @@
    "tier": 0,
    "first_seen": "2026-12-27T07:12:56.292525+00:00",
    "cluster": "c596e343fefc1912",
-   "coverage": 2,
+   "coverage": 3,
    "heat": 2,
    "dental": false
   },
@@ -1360,21 +1779,6 @@
    "coverage": 2,
    "heat": 3,
    "dental": true
-  },
-  {
-   "id": "bc44e6224da08846",
-   "title": "Jaspreet Kaur Joins CTSI as Head of Talent Acquisition",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBoSHhGYzd5czlXSTBVRzU3YVU4TnJPSk9XNUltcFZQZW9paTMtVkhvSW5MSkt0UGtJSl80UHBlcHo5anBOOXlZS0tLLTBRUENITWdvLUg1WUdoYUo4MU1UQXNlNGE4RWVBSXlId09CR2ZWWWlXdHM2UV9pTFd2M1E?oc=5",
-   "source": "https://hrtoday.in/",
-   "lane": "deals",
-   "published": "2026-12-26T20:26:18+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-10T09:35:04.218406+00:00",
-   "cluster": "bc44e6224da08846",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
   },
   {
    "id": "bd9a836f632a0af8",
@@ -1941,7 +2345,7 @@
    "published": "2026-12-26T09:39:44+00:00",
    "tier": 0,
    "first_seen": "2026-12-24T10:20:03.574789+00:00",
-   "cluster": "a84422d5503d139e",
+   "cluster": "e35a867abcbbcb80",
    "coverage": 1,
    "heat": 1,
    "dental": false
@@ -2032,21 +2436,6 @@
    "tier": 0,
    "first_seen": "2026-12-26T16:23:16.386964+00:00",
    "cluster": "accb3fc90c448ed5",
-   "coverage": 1,
-   "heat": 1,
-   "dental": false
-  },
-  {
-   "id": "a84422d5503d139e",
-   "title": "ET Now Live TV: Business News Live TV Online, Finance & Market News Live Streaming",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBvd2FadGE2UE41MGZPci1jSGJhcFNzbUhJd0FRblJGLTA0OEVRUE1sMW1LTlNxV2M1X0MxTTRXVVQwOGNURmpPadIBTkFVX3lxTE1Zb0xqWlh3RkdWaktyM3Njem8wZFB4VFAtd0tuQklxeGM0cXI4VWVmaWVDb2hma2NNVldvUW1FM29oUFZrcElNdjVZZDZTUQ?oc=5",
-   "source": "ET Now",
-   "lane": "deals",
-   "published": "2026-12-26T07:45:35+00:00",
-   "tier": 0,
-   "first_seen": "2026-12-22T08:52:26.429442+00:00",
-   "cluster": "a84422d5503d139e",
    "coverage": 1,
    "heat": 1,
    "dental": false
@@ -3638,7 +4027,7 @@
    "first_seen": "2026-12-25T10:29:23.266681+00:00",
    "cluster": "3ffe850157de5751",
    "coverage": 6,
-   "heat": 3,
+   "heat": 2,
    "dental": false
   },
   {
@@ -3713,7 +4102,7 @@
    "first_seen": "2026-12-25T17:44:36.033371+00:00",
    "cluster": "68ee3e3512411a6f",
    "coverage": 3,
-   "heat": 3,
+   "heat": 2,
    "dental": true
   },
   {
@@ -3743,7 +4132,7 @@
    "first_seen": "2026-12-25T10:29:23.266681+00:00",
    "cluster": "7fc4a0d942a8e973",
    "coverage": 1,
-   "heat": 2,
+   "heat": 1,
    "dental": true
   },
   {
@@ -3773,7 +4162,7 @@
    "first_seen": "2026-12-24T10:20:03.574789+00:00",
    "cluster": "caf1a2be637f0a96",
    "coverage": 5,
-   "heat": 3,
+   "heat": 2,
    "dental": false
   },
   {
@@ -3803,7 +4192,7 @@
    "first_seen": "2026-12-25T10:29:23.266681+00:00",
    "cluster": "4a14942b1286f1de",
    "coverage": 1,
-   "heat": 2,
+   "heat": 1,
    "dental": false
   },
   {
@@ -3818,7 +4207,7 @@
    "first_seen": "2026-12-25T10:29:23.266681+00:00",
    "cluster": "e3f450b9a97e5cc8",
    "coverage": 1,
-   "heat": 4,
+   "heat": 3,
    "dental": false
   },
   {
@@ -3878,7 +4267,7 @@
    "first_seen": "2026-12-25T03:04:37.216535+00:00",
    "cluster": "ecb1415985261ac0",
    "coverage": 1,
-   "heat": 2,
+   "heat": 1,
    "dental": true
   },
   {
@@ -3938,7 +4327,7 @@
    "first_seen": "2026-12-22T21:56:40.034359+00:00",
    "cluster": "659806d7d79c14de",
    "coverage": 1,
-   "heat": 2,
+   "heat": 1,
    "dental": false
   },
   {
@@ -3953,7 +4342,7 @@
    "first_seen": "2026-12-25T03:04:37.216535+00:00",
    "cluster": "fd15239ed96935c0",
    "coverage": 1,
-   "heat": 2,
+   "heat": 1,
    "dental": false
   },
   {
@@ -3968,7 +4357,7 @@
    "first_seen": "2026-12-25T22:53:33.342902+00:00",
    "cluster": "3e0a884e63ee8099",
    "coverage": 2,
-   "heat": 2,
+   "heat": 1,
    "dental": false
   },
   {
@@ -4013,7 +4402,7 @@
    "first_seen": "2026-12-25T10:29:23.266681+00:00",
    "cluster": "d56563ce19271164",
    "coverage": 1,
-   "heat": 2,
+   "heat": 1,
    "dental": false
   },
   {
